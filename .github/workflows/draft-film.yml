@@ -1,0 +1,96 @@
+# A film request (an issue) becomes a pull request with a drafted recipe.
+# Nothing reaches the catalog until a maintainer merges that pull request.
+name: Draft a requested film
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: draft-film
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    # new requests, or a maintainer adding the "draft" label to try again
+    if: >-
+      (github.event.action == 'opened' &&
+        (startsWith(github.event.issue.title, 'Film request:') || contains(github.event.issue.labels.*.name, 'film-request')))
+      || (github.event.action == 'labeled' && github.event.label.name == 'draft')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      # the request text is untrusted: it is passed as data, never pasted into a command
+      ISSUE_TITLE: ${{ github.event.issue.title }}
+      ISSUE_BODY: ${{ github.event.issue.body }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Stop if too many drafts are waiting
+        id: queue
+        run: |
+          waiting=$(gh pr list --state open --label film-draft --json number --jq length)
+          if [ "$waiting" -ge 10 ]; then
+            gh issue comment "$ISSUE" --body "Thanks. There are already $waiting drafted films waiting for review, so this one is on hold. A maintainer can add the \`draft\` label later to draft it."
+            echo "full=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Draft the recipe
+        id: draft
+        if: steps.queue.outputs.full != '1'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FILMSTORE_MODEL: ${{ vars.FILMSTORE_MODEL }}
+        run: |
+          set +e
+          python3 draft_film.py "$RUNNER_TEMP/spec.json"
+          code=$?
+          if [ "$code" = 3 ]; then
+            gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/spec.json.txt"
+          elif [ "$code" != 0 ]; then
+            gh issue comment "$ISSUE" --body "The recipe could not be drafted automatically. A maintainer will take a look."
+            exit "$code"
+          else
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build the film and open a pull request
+        if: steps.draft.outputs.ok == '1'
+        run: |
+          python3 add_film.py "$RUNNER_TEMP/spec.json"
+          id=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$RUNNER_TEMP/spec.json")
+          name=$(python3 -c "import json,sys;f=json.load(open(sys.argv[1]));print(f['brand'],f['name'])" "$RUNNER_TEMP/spec.json")
+          branch="film/$ISSUE-$id"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add films.json "np3/$id.NP3"
+          git commit -m "Add film: $name"
+          git push --force origin "$branch"
+          {
+            echo "Drafted automatically from #$ISSUE. **Not tested on a camera.** Merging adds it to the catalog and publishes it."
+            echo
+            echo "> $(cat "$RUNNER_TEMP/spec.json.txt")"
+            echo
+            echo '```json'
+            cat "$RUNNER_TEMP/spec.json"
+            echo
+            echo '```'
+            echo
+            echo "To change the recipe, edit its entry in \`films.json\` on this branch and delete \`np3/$id.NP3\`; it is rebuilt when the site is published."
+            echo
+            echo "Closes #$ISSUE"
+          } > "$RUNNER_TEMP/pr.md"
+          gh label create film-draft --color BFD4F2 --description "Recipe drafted automatically, waiting for review" 2>/dev/null || true
+          url=$(gh pr create --base "${{ github.event.repository.default_branch }}" --head "$branch" --title "Add film: $name" --body-file "$RUNNER_TEMP/pr.md" --label film-draft)
+          gh issue comment "$ISSUE" --body "A recipe for **$name** has been drafted and is waiting for review: $url"
