@@ -8,6 +8,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <title>Film Store</title>
+<meta name="description" content="Choose a film before you shoot. Over a thousand film looks to browse, see live through your phone, and load into your camera. Works with film cameras too.">
+<meta property="og:title" content="Film Store">
+<meta property="og:description" content="Choose a film before you shoot. Browse film looks, see them live through your phone, and load them into your camera.">
 <!--fonts-->
 <style>
 /* Design system
@@ -365,13 +368,16 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
 .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.cmp em{position:absolute;bottom:8px;font:600 11px/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:#fff;background:rgba(0,0,0,.5);padding:5px 7px;border-radius:3px;pointer-events:none}.cmp em:first-of-type{left:8px}.cmp em:last-of-type{right:8px}
 .lesson .pull{font-size:16px;margin:16px 0 0}.lesson .seg{margin:14px 0 12px}.lesson .goal{margin-top:10px}.lesson .goal b{font:600 12.5px/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-right:6px}
 @media (prefers-reduced-motion:reduce){.ob *,.ob *::after{animation:none!important}}
+/* comfortable touch targets */
+.dtop .seg button{padding:13px 16px}.dash .more{padding:12px 0 12px 14px}.fline{padding:13px 2px}header .help{min-height:44px}
+details.nik{margin-top:18px;border-top:1px solid var(--line)}details.nik summary{cursor:pointer;padding:14px 0;font:600 13px/1.3 var(--cond);letter-spacing:.11em;text-transform:uppercase;color:var(--mute)}
 /* film cameras */
 .fcrow{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;padding:12px 0;cursor:pointer}
 .fcrow:first-of-type{border-top:0}.fcrow .t{flex:1;min-width:0}.fcrow .t b{display:block;font-weight:600;margin-bottom:5px}.fcrow .t small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4;margin-top:6px}
 .fcth{position:relative;width:68px;height:96px;flex:none;border-radius:6px;overflow:hidden;background:#000}.fcth canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .fcth.fl::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#0000 25%,#000d 75%)}
 .fcv{display:inline-block;border-radius:999px;padding:4px 10px;font:600 12px/1 var(--cond);letter-spacing:.09em;text-transform:uppercase}
-.fcv.good{background:#1f8f4e;color:#fff}.fcv.use{background:#e0a100;color:#111}.fcv.no{background:#c0392b;color:#fff}
+.fcv.good{background:#177a41;color:#fff}.fcv.use{background:#e0a100;color:#111}.fcv.no{background:#c0392b;color:#fff}
 .fcfilm{display:flex;gap:14px;align-items:center;margin:8px 0 12px}.fcfilm .box{--w:64px;flex:none}.fcfilm select{width:100%;max-width:100%}
 .fcp .spec{width:100%;border-collapse:collapse;margin:10px 0 4px}.fcp .spec td{font-size:13px}.fcp .spec th{white-space:normal}.fcp .chips{margin-top:10px}
 .lrig{display:flex;flex-direction:column;gap:8px;align-items:center;font:12px/1.2 var(--mono)}.lrig[hidden]{display:none}.lrig .seg{display:flex}.lrig .seg button{padding:8px 12px;font-size:12px}
@@ -777,7 +783,8 @@ function renderOnb(){
       <h3>Model</h3>${C.models?`<div class="chips">${Object.keys(C.models).map(m=>chip('omodel',m,m,has({brand:ob.brand,model:m}))).join('')}</div>`
         :`<div class="row"><input type="search" id="omodel" aria-label="Model" placeholder="Model (optional)" maxlength="40" style="flex:1;min-width:160px"><button class="btn" id="oadd">Add camera</button></div>
           <div class="note">${C.how} Film Store gives you each film as a LUT file instead, to apply when you edit.</div>`}
-      <h3>Your cameras</h3>${ob.kit.length?ob.kit.map(c=>`<div class="kitrow"><span class="t"><b>${esc(nameOf(c))}</b><small>${PROTO[tierOf(c)]}</small></span><button class="x" data-orm="${esc(keyOf(c))}" aria-label="Remove ${esc(nameOf(c))}">×</button></div>`).join(''):'<p class="sub">None yet. Pick a model above.</p>'}`;
+      <h3>Your cameras</h3>${ob.kit.length?ob.kit.map(c=>`<div class="kitrow"><span class="t"><b>${esc(nameOf(c))}</b><small>${PROTO[tierOf(c)]}</small></span><button class="x" data-orm="${esc(keyOf(c))}" aria-label="Remove ${esc(nameOf(c))}">×</button></div>`).join(''):'<p class="sub">None yet. Pick a model above.</p>'}
+      ${ob.first?'<div class="note" style="margin-top:16px">Only shooting film, on a Kodak Ektar or a Pentax 17? You do not need any of this. <button class="help" id="ofilm" style="padding:0">Go to film cameras</button></div>':''}`;
     foot=`${ob.first?back:''}<button class="help" id="oskip">${ob.first?'Skip for now':'Cancel'}</button><button class="btn primary" id="onext" ${ob.kit.length?'':'disabled'}>Continue</button>`;
   }else if(st==='shoot'){
     h=`${head('Your shooting')}<h2 id="onbt">What do you shoot?</h2><p class="sub">Film Store uses this to put a starter set of films in each bag. You can change every film later.</p>
@@ -863,6 +870,7 @@ function render(){
 
 // ---- dashboard: what is loaded, what you use most, and ways into the catalog
 function renderHome(){
+  const FCP=`<div class="panel"><h2>Film cameras</h2><p class="sub">Shooting real film on a Kodak Ektar H35, H35N or Pentax 17? See which light works with which film, and try it on the phone before the camera comes out.</p><div class="row"><button class="btn" data-go="#/cameras">Open film cameras</button></div></div>`;
   const r=S.roll, f=r&&film(r.film), favs=S.favs.map(film).filter(Boolean), seen=recent.map(film).filter(Boolean), H=S.history;
   const tile=x=>`<button class="tile" data-film="${x.id}" title="${esc(x.look)}">${box(x,'mid')}<b>${esc(x.name)}</b><small>${esc(x.brand)}</small></button>`;
   const more=(hash,label)=>`<button class="more" data-go="${hash}">${label}</button>`;
@@ -884,6 +892,7 @@ function renderHome(){
     ${fresh&&cam?`<div class="panel"><h2>Start here</h2><p class="sub">Photography begins long before we press the shutter. Film Store is for that part: choosing a film, learning how it sees, and loading it in your camera. Three steps:</p>
       <ol class="steps"><li><b>Pick films.</b> Browse the catalog and star the ones you like.</li><li><b>Fill the camera bag</b> with up to ${cap()}, or load a single film as a roll.</li><li><b>Prepare the card</b> and load the looks in the camera.</li></ol>
       <div class="row"><button class="btn primary" data-go="#/films">Browse the films</button><button class="btn" id="help2">How it works</button></div></div>`:''}
+    ${store.get('filmonly')?FCP:''}
     ${camPanel()}
     <div class="panel c5"><h2>Roll${r?more('#/roll','Open'):''}</h2>
       ${r?`<div class="hero">${box(f,'big')}<div style="flex:1;min-width:0"><p class="sub">${esc(f.brand)} ${esc(f.name)}<br>${r.finished?'Finished':'Loaded '+new Date(r.loaded_at*1000).toLocaleDateString()}</p>
@@ -896,9 +905,9 @@ function renderHome(){
       <div class="row"><button class="btn ${bag.length?'primary':''}" data-go="${bag.length?'#/bag':'#/films'}">${bag.length?(usesLut()?'Get the LUT files':'Prepare the card'):'Pick films'}</button></div></div>
     <div class="panel"><h2>Favourites<small>${favs.length||''}</small>${more('#/films','All films')}</h2>
       ${favs.length?`<div class="tiles">${favs.map(tile).join('')}</div>`:'<p class="sub">Star a film with ☆ and it shows up here.</p>'}</div>
-    ${deck.length?`<div class="panel"><h2>Discover<small>today's pick</small></h2><p class="sub hint">Swipe sideways to look through them. Slide a film up, or tap ☆, to add it to your favourites.</p><div class="deck" id="deck">${deck.map(card).join('')}</div></div>`:''}
+    ${deck.length?`<div class="panel"><h2>Discover<small>today's pick</small></h2><p class="sub">Swipe sideways to look through them. Slide a film up, or tap ☆, to add it to your favourites.</p><div class="deck" id="deck">${deck.map(card).join('')}</div></div>`:''}
     <div class="panel"><h2>Why Film Store exists</h2><p class="pull" style="margin:10px 0 14px">What if we could use today’s technology to teach the philosophy of yesterday’s photography?</p><div class="row"><button class="btn" id="story">Read the story</button><button class="btn" id="tour">Take the tour</button></div></div>
-    <div class="panel"><h2>Film cameras</h2><p class="sub">Shooting real film on a Kodak Ektar H35, H35N or Pentax 17? See which light works with which film, and try it on the phone before the camera comes out.</p><div class="row"><button class="btn" data-go="#/cameras">Open film cameras</button></div></div>
+    ${store.get('filmonly')?'':FCP}
     ${seen.length?`<div class="panel"><h2>Recently viewed</h2><div class="tiles">${seen.map(tile).join('')}</div></div>`:''}
     <div class="panel c6"><h2>Browse<small>${S.fresh.length} films</small></h2><div class="browse">${browse.map(([k,v,l,c])=>`<button data-browse="${k}" data-v="${esc(v)}">${esc(l)}<small>${c}</small></button>`).join('')}</div></div>
     <div class="panel c6"><h2>Your shooting</h2>
@@ -975,8 +984,8 @@ function renderRoll(){
   if(!r){
     const pick=rollPick&&film(rollPick)?rollPick:'';
     h+=`<div class="panel"><h2>Load a roll</h2><p class="sub">One film, a fixed number of frames. No changing until the counter runs out.</p>
-      <div class="row"><select id="rfilm"><option value="">Choose a film…</option>${pick&&film(pick).expired?`<option value="${pick}" selected>${esc(film(pick).brand)} — ${esc(film(pick).name)}</option>`:''}${[...new Set(S.fresh.map(f=>f.brand))].map(b=>`<optgroup label="${esc(b)}">${S.fresh.filter(f=>f.brand===b).map(f=>`<option value="${f.id}" ${f.id===pick?'selected':''}>${esc(f.name)}${f.has_np3?'':' (no file yet)'}</option>`).join('')}</optgroup>`).join('')}</select>
-      <select id="rframes"><option value="36">36 frames</option><option value="24">24 frames</option><option value="12">12 frames</option></select></div>
+      <div class="row"><select id="rfilm" aria-label="Film for the roll"><option value="">Choose a film…</option>${pick&&film(pick).expired?`<option value="${pick}" selected>${esc(film(pick).brand)} — ${esc(film(pick).name)}</option>`:''}${[...new Set(S.fresh.map(f=>f.brand))].map(b=>`<optgroup label="${esc(b)}">${S.fresh.filter(f=>f.brand===b).map(f=>`<option value="${f.id}" ${f.id===pick?'selected':''}>${esc(f.name)}${f.has_np3?'':' (no file yet)'}</option>`).join('')}</optgroup>`).join('')}</select>
+      <select id="rframes" aria-label="Number of frames"><option value="36">36 frames</option><option value="24">24 frames</option><option value="12">12 frames</option></select></div>
       ${usesLut()?'':`<div style="margin:12px 0">${cardPicker('rcard')}</div>`}
       <button class="btn primary" id="loadroll">Load roll</button></div>`;
   }
@@ -1021,14 +1030,14 @@ function renderDetail(id){
     ${fits(f)?'':`<div class="note warn">${esc(whyNot(f))}</div>`}
     ${f.expired?'<div class="note">The expired version imitates this film years past its date and stored warm: weaker contrast, a colour cast, more grain. Real expired film is unpredictable, so this is one typical outcome, not the only one.</div>':''}
     ${f.hard?'<div class="note warn">Hard to match: this film relies on hue swaps or optical effects, so expect a partial version of the look.</div>':''}
-    <h3>Set on the camera · not in the file</h3>
+    ${!cam||usesLut()?'<details class="nik"><summary>For Nikon cameras: settings, recipe and file</summary>':''}<h3>Set on the camera · not in the file</h3>
     <table class="spec"><tr><th>Film grain</th><td>${esc(grain)}</td></tr><tr><th>White balance</th><td>${esc(c.wb)}</td></tr><tr><th>Active D-Lighting</th><td>${esc(c.adl)}</td></tr><tr><th>ISO</th><td>${esc(c.iso)}</td></tr><tr><th>High ISO NR</th><td>${esc(c.nr)}</td></tr></table>
     <h3>${f.in_camera?'Recipe · enter in the camera':'Recipe · in the Picture Control file'}</h3><table class="spec">${rec}</table>
     ${f.in_camera?'<div class="note">These recipes use built-in Creative Picture Controls. Enter them once in the camera, then use Manage Picture Control → Load/save → Copy to card to get a file you can attach here.</div>':'<div class="note">Untested starting values. Tune them in NX Studio against real scans, export as NP3, then replace the file below.</div>'}
     <h3>Picture Control file</h3>
     <div class="row s-${st}"><span style="flex:1;min-width:140px"><i class="dot"></i>${f.own?'Your own NP3 file':f.has_np3?'NP3 file attached':'No NP3 file yet'}</span>${S.remote?'':`<label class="btn small">${f.has_np3?'Replace':'Attach NP3 file'}<input type="file" id="np3file" accept=".np3,.NP3" hidden></label>
       ${(S.web?f.own:f.has_np3)?`<button class="btn small" id="rmnp3">${S.web?'Remove my file':'Remove'}</button>`:''}`}</div>
-    <h3>LUT file · for other cameras and for editing</h3>${LUT.hasLut(f)?`<div class="row"><span style="flex:1;min-width:140px">A .cube file of this look, for Lumix cameras and for any editor that reads LUTs. An approximation of the recipe.</span><button class="btn small" data-lut="${f.id}">Download LUT</button></div>`:'<p class="sub">Not available: this look is built on a Nikon-only effect.</p>'}</div>
+    ${!cam||usesLut()?'</details>':''}<h3>LUT file · for other cameras and for editing</h3>${LUT.hasLut(f)?`<div class="row"><span style="flex:1;min-width:140px">A .cube file of this look, for Lumix cameras and for any editor that reads LUTs. An approximation of the recipe.</span><button class="btn small" data-lut="${f.id}">Download LUT</button></div>`:'<p class="sub">Not available: this look is built on a Nikon-only effect.</p>'}</div>
     <div class="dfoot"><button class="btn step" data-step="-1" aria-label="Previous film">‹</button><button class="btn" id="tobag">${inbag?'Remove from bag':'Add to camera bag'}</button><button class="btn primary" id="asroll">Load as roll</button><button class="btn step" data-step="1" aria-label="Next film">›</button></div>`;
   $('#dbody').scrollTop=keep;
   lastOpen=id; const modal=!wide(); $('#detail').inert=false; document.body.classList.toggle('has-detail',modal); $('main').inert=$('header').inert=modal;
@@ -1419,7 +1428,11 @@ function help(){
     <li><b>Pick films.</b> Open a film to see sample photos and its recipe. Add up to ${cap()} to the camera bag, or load a single one as a roll.</li>
     <li><b>Put them on the memory card.</b> In Camera bag, choose Prepare package. ${S.web?(S.can_write?'This browser can write the files straight to the card; you can also download them as a zip.':'The files download as a zip that you unpack and copy to the card, with a card reader if you are on a phone.'):'On a computer the files go straight to the card or into a folder. On a phone they download as a zip that you copy with a card reader.'}</li>
     <li><b>Load them in the camera.</b> ${LOAD}. Grain, white balance and ISO are set by hand; the cheat sheet that comes with every package lists them.</li></ol>
-    ${cam?`<p class="sub" style="margin-top:10px">Set up for: ${esc(camName())}. Change it with the camera button at the top.</p>`:''}<h3>Words used here</h3><dl><dt>Picture Control</dt><dd>Nikon's name for a saved look.</dd><dt>NP3 file</dt><dd>A Picture Control saved as a file.</dd><dt>C-1 to C-9</dt><dd>The nine custom slots in the camera.</dd><dt>Roll</dt><dd>One film for 12, 24 or 36 frames, with no switching until it is finished.</dd><dt>Package</dt><dd>The files for the card plus a cheat sheet.</dd></dl>
+    ${cam?`<p class="sub" style="margin-top:10px">Set up for: ${esc(camName())}. Change it with the camera button at the top.</p>`:''}<h3>Words used here</h3><dl><dt>Picture Control</dt><dd>Nikon's name for a saved look.</dd><dt>NP3 file</dt><dd>A Picture Control saved as a file.</dd><dt>C-1 to C-9</dt><dd>The nine custom slots in the camera.</dd><dt>Roll</dt><dd>One film for 12, 24 or 36 frames, with no switching until it is finished.</dd><dt>Package</dt><dd>The files for the card plus a cheat sheet.</dd><dt>Loadout</dt><dd>A set of films for the bag, saved under a name so you can bring it back.</dd><dt>LUT</dt><dd>A small file that holds a colour look. Lumix cameras and most photo and video editors can apply one.</dd>
+    <dt>Aperture</dt><dd>How wide the lens opens, written f/2, f/8 and so on. A smaller number lets in more light and blurs the background more.</dd><dt>Shutter speed</dt><dd>How long the film or sensor sees the light, such as 1/125 of a second. Slower lets in more light but blurs movement.</dd>
+    <dt>ISO</dt><dd>How sensitive a film is. ISO 100 wants bright sun, ISO 400 handles cloud and shade, ISO 800 and up is for dim light.</dd><dt>Stop</dt><dd>One step of light: twice as much, or half.</dd><dt>EV</dt><dd>A number for how bright the scene is. Bright sun is about 15, a lit room about 8.</dd>
+    <dt>Push</dt><dd>Shooting a film as if it were faster than it is, then asking the lab to develop it longer. More grain and contrast.</dd><dt>Negative and slide</dt><dd>Negative film forgives exposure mistakes. Slide film gives stronger colour but needs the exposure right.</dd>
+    <dt>Half frame</dt><dd>A camera that takes two upright pictures in the space of one, so a roll of 36 gives 72.</dd><dt>Expired</dt><dd>Film used years past its date: faded, with a colour cast and more grain.</dd></dl>
     <div class="note warn">The files are starting points built from published recipes. They have not been checked on a camera, so judge them by eye and adjust.</div>
     <p class="sub" style="margin-top:12px">Not on a Nikon? Choose your camera at the top. Lumix cameras load the films as LUT files; for every other camera the LUT is applied when you edit.</p>${S.web?'<p class="sub" style="margin-top:12px">Your favourites, bag, loadouts and rolls are kept in this browser on this device only. Film Store is not affiliated with Nikon or with any film maker; film names belong to their owners.</p>':''}`);
 }
@@ -1518,6 +1531,7 @@ document.addEventListener('click',async e=>{
       if(t.id==='oskip'){const walk=!ob.tour&&!store.get('guided');store.set('onboarded','1');closeOnb();if(walk)guide.start();return}
       if(t.id==='ofull'){ob.full=true;renderOnb();$('#onb').scrollTop=0;return}
       if(t.id==='odone'){finishOnb();return}
+      if(t.id==='ofilm'){store.set('onboarded','1');store.set('filmonly','1');closeOnb();go('#/cameras');toast('How it works, at the top, walks you through the rest.');return}
       return;
     }
     if(t.id==='introx'){store.set('intro','1');renderShelf();return}
