@@ -103,7 +103,7 @@ details.sec summary{cursor:pointer;padding:12px 0 6px;font:600 13px/1 var(--cond
 .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .fline{display:flex;gap:8px;width:100%;text-align:left;border:0;background:none;color:var(--ink);font:12.5px/1.3 var(--mono);padding:6px 2px;cursor:pointer}
 .fline b{color:var(--accent);letter-spacing:.1em}.fline span{flex:1}.fline i{font-style:normal;color:var(--mute)}
-#fpanel{display:grid;gap:10px;padding:2px 0 6px}#fpanel[hidden]{display:none}
+#fpanel{display:grid;gap:8px;padding:2px 0 6px}.frow{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;align-items:start}.frow>b{font:600 12px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;color:var(--mute);padding-top:10px}.chip:disabled{opacity:.35;cursor:default}#fpanel[hidden]{display:none}
 .filters{margin-bottom:4px}
 .shelfh{position:sticky;top:var(--hh,0px);z-index:2;background:var(--bg);display:flex;justify-content:space-between;margin:14px 0 0;padding:9px 2px 7px;font:600 13px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;color:var(--mute)}
 .shelfh small{font:inherit}
@@ -144,6 +144,7 @@ table.spec{width:100%;border-collapse:collapse}
   .toast{bottom:calc(76px + env(safe-area-inset-bottom));width:max-content}
   input[type=search],select{font-size:16px;min-height:44px}
   .chip{padding:9px 14px;font-size:14px}
+  .frow{grid-template-columns:1fr;gap:2px}.frow>b{padding-top:4px}.frow .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:2px 16px;scrollbar-width:none}
   .btn{min-height:44px}.btn.small{padding:8px 14px;font-size:14px}
   .x{min-width:44px;min-height:44px}
   .dbody{padding:14px 16px 20px}.dhead{padding-left:16px;padding-top:calc(10px + env(safe-area-inset-top))}.dfoot{padding-left:16px;padding-right:16px}
@@ -266,7 +267,10 @@ select.chip{appearance:auto;max-width:190px}
 .lrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
 #live .seg{border-color:#fff5}#live .seg button{background:#0008;color:#fff}#live .seg button.on{background:#fff;color:#000}
 .lbot label{display:grid;grid-template-columns:76px 1fr 44px;align-items:center;gap:10px;font:600 12px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase}
-.lbot output{font:12px/1 var(--mono);text-align:right}.lbot input{width:100%;accent-color:#fff;touch-action:pan-x}
+.lbot output{text-transform:none;font:12px/1 var(--mono);text-align:right}.lbot input{width:100%;accent-color:#fff;touch-action:pan-x}
+.lpane{display:flex;flex-direction:column;gap:8px}.lpane[hidden]{display:none}.ltabs{align-self:center}
+.lmeter{display:flex;align-items:center;gap:10px;font:12px/1 var(--mono)}.lmeter b{flex:1;text-align:center;font:600 14px/1 var(--mono)}.lmeter b.off{color:#ffb020}.lmeter .lreset{padding:8px 0;text-decoration:underline}
+.lbot select{font:inherit;background:#0008;color:#fff;border:1px solid #fff5;border-radius:var(--r2);padding:7px 8px;min-width:0}
 .lreset{align-self:center;border:0;background:none;color:#fff;opacity:.8;font:600 12px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;padding:8px;cursor:pointer}
 #lmsg{position:absolute;left:24px;right:24px;top:38%;text-align:center;font-size:16px;line-height:1.45}
 /* controls and surfaces */
@@ -314,7 +318,7 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
     <div class="filters">
       <input type="search" id="q" placeholder="Search films, brands or looks…" aria-label="Search films">
       <button class="fline" id="fline" aria-controls="fpanel"></button>
-      <div id="fpanel" hidden><div class="chips" id="cbrand"></div><div class="chips" id="cmore"></div></div>
+      <div id="fpanel" hidden></div>
     </div>
     <div id="grid"></div>
   </section>
@@ -332,11 +336,19 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
   <p id="lmsg" hidden></p>
   <div class="lbot">
     <div class="lrow"><button class="lbtn" id="lprev" aria-label="Previous film in bag">‹</button><div class="seg" id="lseg"><button data-lx="0">Fresh</button><button data-lx="1">Expired</button></div><button class="lbtn" id="lnext" aria-label="Next film in bag">›</button></div>
-    <label>Exposure<input type="range" id="lev" min="-2" max="2" step="0.1" value="0"><output id="levo">0</output></label>
+    <div class="seg ltabs"><button data-lt="cam" class="on">Camera</button><button data-lt="light">Light</button></div>
+    <div id="lcam" class="lpane">
+      <div class="lmeter"><span id="liso"></span><b id="lmet"></b><button class="lreset" id="lmatch" title="Set the shutter speed the meter asks for">Match meter</button></div>
+      <label>Aperture<input type="range" id="lap" min="0" max="8" step="1" value="4"><output id="lapo"></output></label>
+      <label>Shutter<input type="range" id="lsh" min="0" max="12" step="1" value="7"><output id="lsho"></output></label>
+      <label>Scene<select id="lscene"></select><span></span></label>
+    </div>
+    <div id="llight" class="lpane" hidden>
     <label>Warmth<input type="range" id="lwb" min="-1" max="1" step="0.05" value="0"><output id="lwbo">0</output></label>
     <label>Tint<input type="range" id="ltint" min="-1" max="1" step="0.05" value="0"><output id="ltinto">0</output></label>
     <label>Grain<input type="range" id="lgr" min="0" max="2" step="0.1" value="1"><output id="lgro">film</output></label>
     <button class="lreset" id="lreset">Reset light</button>
+    </div>
   </div>
 </div>
 <div id="onb" role="dialog" aria-modal="true" aria-labelledby="onbt" hidden></div>
@@ -381,7 +393,20 @@ function box(f,size){
 const bare=f=>f.expired?film(f.of).name:f.name;   // an expired film's box carries the film's own name, with a stamp
 const KIND={bw:'B&W',neg:'Color neg',slide:'Slide',special:'Special',recipe:'Recipe'};
 const PHOTOS={};
-const FLT={brand:'',kind:'',col:'',exp:false}, PAGE=150; let limit=PAGE;
+const FLT={brand:'',kind:'',fam:'',iso:'',era:'',st:'',look:'',col:'',sort:'',exp:false}, PAGE=150; let limit=PAGE;
+const clearFilters=()=>{for(const k in FLT)FLT[k]=k==='exp'?false:''};
+// the words film is described by. Each entry: [value, label, test]
+const FAM=[['instant','Instant',f=>/Instax|peel-apart|Instant/.test(f._rule)],['cine','Motion picture',f=>/^Cinema/.test(f._rule)||f.collections.includes('Cinema')],
+  ['tung','Tungsten balanced',f=>/\d+T\b|tungsten|Type [ABL]\b/i.test(f.name)],['ir','Infrared',f=>/infrared/i.test(f._rule+f.name)],
+  ['c41bw','Chromogenic B&W',f=>/Chromogenic/.test(f._rule)],['ortho','Orthochromatic',f=>/ortho/i.test(f.name)]];
+const ISOS=[['50','ISO 50 and slower',0,50],['125','64 to 125',51,125],['250','160 to 250',126,250],['500','320 to 500',251,500],['1000','640 to 1000',501,1000],['fast','1250 and faster',1001,1e9]].map(([v,l,a,b])=>[v,l,f=>f.iso>=a&&f.iso<=b]);
+const ERAS=[['1930','Before 1940',0,1939],...[1940,1950,1960,1970,1980,1990,2000,2010,2020].map(d=>[''+d,d+'s',d,d+9])].map(([v,l,a,b])=>[v,l,f=>f._y0&&f._y0<=b&&f._y1>=a]);
+const STS=[['current','Still made',f=>f.status==='current'],['discontinued','Discontinued',f=>f.status==='discontinued']];
+const num=x=>parseFloat(x)||0;
+const LOOKS=[['fine','Fine grain',f=>f.camera.grain_intensity<=1],['grainy','Heavy grain',f=>f.camera.grain_intensity>=4],['soft','Soft contrast',f=>num(f.recipe.contrast)<=-1],['punchy','High contrast',f=>num(f.recipe.contrast)>=2],
+  ['muted','Muted colour',f=>f.kind!=='bw'&&num(f.recipe.saturation)<=-1],['vivid','Vivid colour',f=>num(f.recipe.saturation)>=2],['warm','Warm',f=>/shift A|Cloudy|Shade/.test(f.camera.wb||'')],['cool','Cool',f=>/shift B|Incandescent/.test(f.camera.wb||'')]];
+const SORTS=[['','By brand'],['name','Name, A to Z'],['iso','ISO, slow to fast'],['isod','ISO, fast to slow'],['old','Oldest first'],['new','Newest first']];
+const FACET={fam:FAM,iso:ISOS,era:ERAS,st:STS,look:LOOKS};
 const COLS=[['@fits','Works on my camera'],['@fav','Favourites'],['Brown & Black skin tones','Brown & Black skin tones'],['Class of 1984','Class of 1984'],['Cinema','Cinema'],['@current','Still made'],['@discontinued','Discontinued'],['@nofile','No file yet']];
 const mq=matchMedia('(min-width:900px)'), wide=()=>mq.matches;
 let fopen=false;
@@ -537,7 +562,15 @@ async function api(path,body,raw){
 }
 async function refresh(){S=await api('/api/state'); index(); bag=bag.filter(id=>film(id)); render()}
 // S.films holds every look, fresh and expired; S.fresh is the catalog proper, one entry per film
-function index(){S.byId=new Map(S.films.map(f=>[f.id,f]));S.fresh=S.films.filter(f=>!f.expired)}
+function index(){
+  S.byId=new Map(S.films.map(f=>[f.id,f]));S.fresh=S.films.filter(f=>!f.expired);
+  const now=new Date().getFullYear();
+  for(const f of S.films){
+    const tw=f.expired?f:S.byId.get(f.id+'-expired'), y=(f.years||'').match(/\d{4}s?/g)||[];
+    f._rule=tw&&tw.rule||''; f._y0=y[0]?parseInt(y[0]):0;
+    f._y1=y[1]?parseInt(y[1])+(y[1].endsWith('s')?9:0):!f._y0?0:/-\s*$/.test(f.years)||f.status==='current'?now:f._y0+(y[0].endsWith('s')?9:0);
+  }
+}
 function saveBag(){if(cam){bags[keyOf(cam)]=bag;store.set('bags',JSON.stringify(bags))}else store.set('bag',JSON.stringify(bag))}
 
 function render(){
@@ -604,26 +637,41 @@ function renderShelf(){
   const q=$('#q').value.trim().toLowerCase(), fb=FLT.brand, fk=FLT.kind, fc=FLT.col, favs=S.favs;
   const inCol=(f,c)=>c==='@fits'?fits(f):c==='@fav'?favs.includes(f.id):c==='@nofile'?!f.has_np3:c[0]==='@'?f.status===c.slice(1):f.collections.includes(c);
   const pool=FLT.exp?S.films.filter(f=>f.expired):S.fresh;
-  const list=pool.filter(f=>(!q||(f.name+' '+f.brand+' '+f.look+' '+(f.years||'')).toLowerCase().includes(q))&&(!fb||f.brand===fb)&&(!fk||f.kind===fk)&&(!fc||inCol(f,fc)));
-  const chip=(k,v,label,n)=>`<button class="chip ${FLT[k]===v?'on':''}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${FLT[k]===v}">${esc(label)}${n===undefined?'':`<small>${n}</small>`}</button>`;
+  const tests={q:f=>!q||(f.name+' '+f.brand+' '+f.look+' '+(f.years||'')+' ISO '+(f.iso||'')).toLowerCase().includes(q),brand:f=>!fb||f.brand===fb,kind:f=>!fk||f.kind===fk,col:f=>!fc||inCol(f,fc)};
+  for(const k in FACET){const o=FACET[k].find(x=>x[0]===FLT[k]); tests[k]=o?o[2]:()=>true}
+  // what would be left if this one filter were changed: every other filter still applied
+  const but=k=>{const ts=Object.keys(tests).filter(x=>x!==k).map(x=>tests[x]);return pool.filter(f=>ts.every(t=>t(f)))};
+  const list=but('');
+  const chip=(k,v,label,n)=>`<button class="chip ${FLT[k]===v?'on':''}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${FLT[k]===v}" ${n===0&&FLT[k]!==v?'disabled':''}>${esc(label)}${n===undefined?'':`<small>${n}</small>`}</button>`;
+  const frow=(label,html)=>`<div class="frow"><b>${label}</b><div class="chips">${html}</div></div>`;
+  const facet=k=>{const rest=but(k);return FACET[k].map(([v,l,t])=>chip(k,v,l,rest.filter(t).length)).join('')};
   // the biggest makers as chips, the rest in a list
   const per={}; S.fresh.forEach(f=>per[f.brand]=(per[f.brand]||0)+1);
   const brands=Object.keys(per).sort((a,b)=>per[b]-per[a]||a.localeCompare(b)), top=brands.slice(0,8), rest=brands.slice(8).sort((a,b)=>a.localeCompare(b));
-  $('#cbrand').innerHTML=chip('brand','','All brands',S.fresh.length)+top.map(b=>chip('brand',b,b,per[b])).join('')
-    +(rest.length?`<select id="bsel" class="chip ${rest.includes(fb)?'on':''}" aria-label="More brands"><option value="">${rest.length} more brands…</option>${rest.map(b=>`<option value="${esc(b)}" ${b===fb?'selected':''}>${esc(b)} (${per[b]})</option>`).join('')}</select>`:'');
-  $('#cmore').innerHTML=`<button class="chip ${FLT.exp?'on':''}" id="fexp" aria-pressed="${FLT.exp}" title="Show each film as it looks years past its date">Expired versions</button><i></i>`
-    +Object.keys(KIND).map(k=>chip('kind',k,KIND[k])).join('')+'<i></i>'
-    +COLS.filter(([v])=>(v!=='@fits'||tier()==='classic')&&S.fresh.some(f=>inCol(f,v))).map(([v,l])=>chip('col',v,l)).join('')
-    +(q||fb||fk||fc||FLT.exp?'<button class="chip clear" id="clearf">Clear filters</button>':'');
-  const on=[FLT.exp&&'Expired',fb,fk&&KIND[fk],fc&&COLS.find(c=>c[0]===fc)[1]].filter(Boolean);
+  const nb={}; but('brand').forEach(f=>nb[f.brand]=(nb[f.brand]||0)+1); const nk={}; but('kind').forEach(f=>nk[f.kind]=(nk[f.kind]||0)+1); const pc=but('col');
+  const cols=COLS.filter(([v])=>v!=='@current'&&v!=='@discontinued'&&(v!=='@fits'||tier()==='classic')&&S.fresh.some(f=>inCol(f,v)));
+  const any=q||FLT.exp||Object.keys(FLT).some(k=>k!=='exp'&&k!=='sort'&&FLT[k]);
+  $('#fpanel').innerHTML=
+    frow('Brand',chip('brand','','All brands')+top.map(b=>chip('brand',b,b,nb[b]||0)).join('')
+      +(rest.length?`<select id="bsel" class="chip ${rest.includes(fb)?'on':''}" aria-label="More brands"><option value="">${rest.length} more brands…</option>${rest.map(b=>`<option value="${esc(b)}" ${b===fb?'selected':''}>${esc(b)} (${nb[b]||0})</option>`).join('')}</select>`:''))
+    +frow('Type',Object.keys(KIND).map(k=>chip('kind',k,KIND[k],nk[k]||0)).join('')+'<i></i>'+facet('fam'))
+    +frow('Speed',facet('iso'))
+    +frow('Made in',facet('era'))
+    +frow('Status',facet('st')+`<i></i><button class="chip ${FLT.exp?'on':''}" id="fexp" aria-pressed="${FLT.exp}" title="Show each film as it looks years past its date">Expired versions</button>`)
+    +frow('Look',facet('look'))
+    +(cols.length?frow('Lists',cols.map(([v,l])=>chip('col',v,l,pc.filter(f=>inCol(f,v)).length)).join('')):'')
+    +frow('Sort',`<select id="fsort" class="chip ${FLT.sort?'on':''}" aria-label="Sort films">${SORTS.map(([v,l])=>`<option value="${v}" ${FLT.sort===v?'selected':''}>${l}</option>`).join('')}</select>`+(any?'<button class="chip clear" id="clearf">Clear filters</button>':''));
+  const lab=k=>{const o=FACET[k].find(x=>x[0]===FLT[k]);return o&&o[1]};
+  const on=[FLT.exp&&'Expired',fb,fk&&KIND[fk],...Object.keys(FACET).map(lab),fc&&(COLS.find(c=>c[0]===fc)||[])[1],FLT.sort&&SORTS.find(x=>x[0]===FLT.sort)[1]].filter(Boolean);
   $('#fline').innerHTML=`<b>FILTER</b><span>${esc(on.join(', ')||'All')}</span><i>${fopen?'Done':'Change'}</i>`;
   $('#fline').setAttribute('aria-expanded',fopen); $('#fpanel').hidden=!fopen;
   $('#count').textContent=list.length===S.fresh.length&&!FLT.exp?`${S.fresh.length} films`:`${list.length} of ${S.fresh.length} films`;
   const row=f=>{const fav=favs.includes(f.id), slot=bag.indexOf(f.id);
     return `<div class="film ${open===f.id?'sel':''}" role="button" tabindex="0" data-id="${f.id}" title="${esc(f.look)}">${box(f,'mini')}<span class="t"><b>${esc(f.name)}</b><small>${esc([f.brand,f.iso&&'ISO '+f.iso,f.years,f.has_np3?'':STAT[stat(f)],fits(f)?'':'Not for '+camName()].filter(Boolean).join(' · '))}</small></span>${slot>=0?`<span class="inb" title="In the camera bag">${slotName(slot)}</span>`:''}<button class="star ${fav?'on':''}" data-fav="${f.id}" aria-label="Favourite" aria-pressed="${fav}">${fav?'★':'☆'}</button></div>`};
   // one screenful at a time: the catalog is long
-  const starred=list.filter(f=>favs.includes(f.id)), others=list.filter(f=>!favs.includes(f.id)).sort((a,b)=>brands.indexOf(a.brand)-brands.indexOf(b.brand)), cut=others.slice(0,Math.max(0,limit-starred.length));
-  const groups=[['Favourites',starred,starred.length],...[...new Set(cut.map(f=>f.brand))].map(b=>[b,cut.filter(f=>f.brand===b),others.filter(f=>f.brand===b).length])].filter(g=>g[1].length);
+  const starred=list.filter(f=>favs.includes(f.id)), by={name:(a,b)=>a.name.localeCompare(b.name),iso:(a,b)=>(a.iso||1e9)-(b.iso||1e9),isod:(a,b)=>(b.iso||0)-(a.iso||0),old:(a,b)=>(a._y0||1e9)-(b._y0||1e9),new:(a,b)=>(b._y0||0)-(a._y0||0)}[FLT.sort],
+    others=list.filter(f=>!favs.includes(f.id)).sort(by||((a,b)=>brands.indexOf(a.brand)-brands.indexOf(b.brand))), cut=others.slice(0,Math.max(0,limit-starred.length));
+  const groups=[['Favourites',starred,starred.length],...(by?[[SORTS.find(x=>x[0]===FLT.sort)[1],cut,others.length]]:[...new Set(cut.map(f=>f.brand))].map(b=>[b,cut.filter(f=>f.brand===b),others.filter(f=>f.brand===b).length]))].filter(g=>g[1].length);
   const left=others.length-cut.length;
   const intro=store.get('intro')?'':`<div class="intro"><div><b>New here?</b> Pick films, put them on your memory card, then load them in the camera.<br><button class="btn small" id="help2">How it works</button></div><button class="x" id="introx" aria-label="Dismiss">×</button></div>`;
   $('#grid').innerHTML=intro+(groups.map(([name,fs,n])=>`<h2 class="shelfh">${esc(name)}<small>${n}</small></h2>${fs.map(row).join('')}`).join('')+(left>0?`<p class="empty"><button class="btn" id="morefilms">Show ${Math.min(PAGE,left)} more</button><br><small>${left} more films in this list</small></p>`:'')
@@ -731,29 +779,47 @@ function hideDetail(){open=null;const a=$('#detail');a.classList.remove('open');
 // ---- live preview: the camera through a film's LUT. It only shows; nothing here can take or keep a picture.
 const live=(()=>{
   const VS='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
-  const FS=`precision highp float;varying vec2 v;uniform sampler2D cam,lut;uniform vec2 fit;uniform float flip,ev,warm,tint,grain,gsize,t,N;uniform vec2 px;
+  const FS=`precision highp float;varying vec2 v;uniform sampler2D cam,lut;uniform vec2 fit;uniform float flip,ev,warm,tint,grain,gsize,t,N,blur,vig;
 float h(vec2 c){return fract(sin(dot(c,vec2(12.9898,78.233))+t)*43758.5453);}
 vec3 slice(vec3 c,float z){return texture2D(lut,vec2((z*N+.5+c.r*(N-1.))/(N*N),(.5+c.g*(N-1.))/N)).rgb;}
 void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
- vec3 c=pow(texture2D(cam,u).rgb,vec3(2.2))*exp2(ev);
+ // a wide aperture: softer away from the centre, where focus is assumed, and darker corners
+ float d=length(v-.5),r=blur*smoothstep(.12,.7,d);vec3 c=texture2D(cam,u).rgb;
+ if(r>.0005){for(int i=0;i<8;i++){float a=float(i)*2.39996,q=sqrt((float(i)+.5)/8.);c+=texture2D(cam,u+vec2(cos(a),sin(a))*q*r).rgb;}c/=9.;}
+ c=pow(c,vec3(2.2))*exp2(ev)*(1.-vig*d*d*2.);
  c*=vec3(1.+.28*warm+.1*tint,1.-.14*tint,1.-.28*warm+.1*tint);
  c=pow(clamp(c,0.,1.),vec3(1./2.2));
  float z=c.b*(N-1.),z0=floor(z);c=mix(slice(c,z0),slice(c,min(z0+1.,N-1.)),z-z0);
  float y=dot(c,vec3(.2126,.7152,.0722));
  c+=(h(floor(gl_FragCoord.xy/gsize))-.5)*grain*(1.-.6*y);
  gl_FragColor=vec4(c,1.);}`;
-  let gl,U={},stream,raf,cur,facing='environment',set={ev:0,warm:0,tint:0,grain:1};
+  const APS=[1.4,2,2.8,4,5.6,8,11,16,22], SHS=[1,1/2,1/4,1/8,1/15,1/30,1/60,1/125,1/250,1/500,1/1000,1/2000,1/4000];
+  // how bright the scene is, as the exposure value a light meter would read at ISO 100
+  const SCENES=[['auto','Auto (from the phone)',null],['sun','Bright sun',15],['cloud','Cloudy',13],['shade','Open shade',11],['in','Indoors, bright',8],['dim','Indoors, dim',6],['night','Street at night',4]];
+  let gl,U={},stream,raf,cur,first=true,facing='environment',last=0,phoneEV=null,set={ap:4,sh:7,scene:'cloud',warm:0,tint:0,grain:1};
   const el=id=>document.getElementById(id);
   function init(){
-    gl=el('lcv').getContext('webgl',{antialias:false,preserveDrawingBuffer:false}); if(!gl) throw new Error('This browser cannot draw the preview.');
+    gl=el('lcv').getContext('webgl',{antialias:false,alpha:false,preserveDrawingBuffer:true}); if(!gl) throw new Error('This browser cannot draw the preview.');
     const sh=(type,src)=>{const o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));return o};
     const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
     gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
     const a=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
-    for(const n of ['cam','lut','fit','flip','ev','warm','tint','grain','gsize','t','N'])U[n]=gl.getUniformLocation(pr,n);
+    for(const n of ['cam','lut','fit','flip','ev','warm','tint','grain','gsize','t','N','blur','vig'])U[n]=gl.getUniformLocation(pr,n);
     const tex=unit=>{const x=gl.createTexture();gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,x);
       for(const [k,val] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,val)};
     tex(0);tex(1);gl.uniform1i(U.cam,0);gl.uniform1i(U.lut,1);gl.uniform1f(U.N,LUT.SIZE);
+    gl.enable(gl.BLEND);gl.blendFunc(gl.CONSTANT_ALPHA,gl.ONE_MINUS_CONSTANT_ALPHA);
+  }
+  const iso=()=>(film(cur.of||cur.id).iso)||100;
+  const sceneEV=()=>{const v=SCENES.find(x=>x[0]===set.scene)[2];return v===null?(phoneEV===null?13:phoneEV):v};
+  // stops over (+) or under (-) what the film needs: the scene's light, the film's speed, and the aperture and time chosen
+  const error=()=>sceneEV()+Math.log2(iso()/100)-Math.log2(APS[set.ap]*APS[set.ap]/SHS[set.sh]);
+  function match(){const want=Math.log2(APS[set.ap]*APS[set.ap])-sceneEV()-Math.log2(iso()/100);let best=0;SHS.forEach((x,i)=>{if(Math.abs(Math.log2(x)-want)<Math.abs(Math.log2(SHS[best])-want))best=i});set.sh=best}
+  // Chrome on Android reports the exposure the phone itself chose, which says how bright the scene is. Other browsers do not.
+  function readPhone(){
+    const tr=stream&&stream.getVideoTracks()[0], g=tr&&tr.getSettings?tr.getSettings():{};
+    const ev=g.exposureTime&&g.iso?Math.log2(1.8*1.8/(g.exposureTime/10000))-Math.log2(g.iso/100):null;
+    phoneEV=ev!==null&&isFinite(ev)?Math.max(-2,Math.min(17,ev)):null;
   }
   // the film's LUT as one strip of slices, blue running along the strip
   function load(f){
@@ -764,15 +830,24 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     el('lname').textContent=f.brand+' '+f.name; el('lseg').hidden=!twin;
     el('lseg').children[0].className=f.expired?'':'on'; el('lseg').children[1].className=f.expired?'on':'';
     el('lprev').style.visibility=el('lnext').style.visibility=b.length>1?'visible':'hidden';
+    el('liso').textContent='ISO '+iso()+' film';
     sliders();
   }
   const bagFilms=()=>bag.map(film).filter(f=>f&&LUT.hasLut(f));
   function sliders(){
     const g=cur.camera||{}, sign=x=>(x>0?'+':'')+x;
-    el('lev').value=set.ev;el('lwb').value=set.warm;el('ltint').value=set.tint;el('lgr').value=set.grain;
-    el('levo').textContent=sign(+set.ev.toFixed(1));el('lwbo').textContent=sign(Math.round(set.warm*20));el('ltinto').textContent=sign(Math.round(set.tint*20));
+    el('lap').value=set.ap;el('lsh').value=set.sh;el('lwb').value=set.warm;el('ltint').value=set.tint;el('lgr').value=set.grain;
+    el('lapo').textContent='f/'+APS[set.ap];el('lsho').textContent=SHS[set.sh]>=1?SHS[set.sh]+'s':'1/'+Math.round(1/SHS[set.sh]);
+    el('lwbo').textContent=sign(Math.round(set.warm*20));el('ltinto').textContent=sign(Math.round(set.tint*20));
     el('lgro').textContent=set.grain===1?'film':set.grain===0?'off':'×'+set.grain.toFixed(1);
-    gl.uniform1f(U.ev,set.ev);gl.uniform1f(U.warm,set.warm);gl.uniform1f(U.tint,set.tint);
+    if(!el('lscene').options.length||(phoneEV===null)===!!el('lscene').querySelector('[value=auto]'))
+      el('lscene').innerHTML=SCENES.filter(x=>x[2]!==null||phoneEV!==null).map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');
+    el('lscene').value=set.scene;
+    const e=Math.round(error()*3)/3, m=el('lmet'); m.className=Math.abs(e)<.2?'':'off';
+    m.textContent=Math.abs(e)<.2?'Correct exposure':sign(+e.toFixed(1))+(e>0?' stops over':' stops under');
+    const N=APS[set.ap];
+    gl.uniform1f(U.ev,Math.max(-6,Math.min(6,error())));gl.uniform1f(U.warm,set.warm);gl.uniform1f(U.tint,set.tint);
+    gl.uniform1f(U.blur,.024*1.4/N);gl.uniform1f(U.vig,.45*(1.4/N)*(1.4/N));
     gl.uniform1f(U.grain,(g.grain_intensity||0)*.022*set.grain);
     gl.uniform1f(U.gsize,({Small:1,Medium:1.6,Large:2.3}[g.grain_size]||1)*Math.min(devicePixelRatio||1,2));
   }
@@ -782,6 +857,9 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     if(c.width!==w||c.height!==h){c.width=w;c.height=h;gl.viewport(0,0,w,h)}
     const ar=(w/h)/(v.videoWidth/v.videoHeight); gl.uniform2f(U.fit,ar<1?ar:1,ar<1?1:1/ar);   // fill the screen, cropping the camera picture
     gl.uniform1f(U.flip,facing==='user'?1:0);gl.uniform1f(U.t,(now%1000)/1000);
+    // a slow shutter: each new frame is laid over the ones before, so movement smears
+    const dt=Math.min(.1,(now-last)/1000||.033); last=now; gl.blendColor(0,0,0,Math.max(.06,Math.min(1,dt/SHS[set.sh])));
+    if(set.scene==='auto'&&Math.floor(now/1000)!==Math.floor((now-dt*1000)/1000)){const was=phoneEV;readPhone();if(was!==phoneEV)sliders()}
     gl.activeTexture(gl.TEXTURE0);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,v);
     gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
   }
@@ -792,7 +870,9 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
       if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia) throw new Error(isSecureContext?'This browser has no camera access.':'The camera only works on a secure (https) page. Open the web version of Film Store on this phone, or use this Mac\'s own browser.');
       stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:facing,width:{ideal:1280},height:{ideal:720}}});
       if(el('live').hidden){stop();return}
-      const v=el('lvid'); v.srcObject=stream; await v.play(); raf=requestAnimationFrame(frame);
+      const v=el('lvid'); v.srcObject=stream; await v.play(); readPhone();
+      if(first){first=false;set.scene=phoneEV===null?'cloud':'auto';match()} else if(phoneEV===null&&set.scene==='auto')set.scene='cloud';
+      sliders(); raf=requestAnimationFrame(frame);
     }catch(err){m.hidden=false;m.textContent=err.name==='NotAllowedError'?'Camera access was refused. Allow the camera for this page in the browser settings, then open the preview again.':err.name==='NotFoundError'?'No camera found on this device.':err.message}
   }
   return {
@@ -801,13 +881,16 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     flip(){facing=facing==='user'?'environment':'user'; start()},
     expired(want){const id=want?(cur.expired?cur.id:cur.id+'-expired'):(cur.of||cur.id); if(film(id)) load(film(id))},
     step(d){const b=bagFilms(); if(!b.length) return; const base=cur.of||cur.id, i=b.findIndex(f=>(f.of||f.id)===base); load(b[(Math.max(i,0)+d+b.length)%b.length])},
-    reset(){set={ev:0,warm:0,tint:0,grain:1}; sliders()},
-    input(){set={ev:+el('lev').value,warm:+el('lwb').value,tint:+el('ltint').value,grain:+el('lgr').value}; sliders()},
+    reset(){Object.assign(set,{warm:0,tint:0,grain:1}); sliders()},
+    match(){match(); sliders()},
+    tab(k){el('lcam').hidden=k!=='cam';el('llight').hidden=k==='cam';for(const b of document.querySelectorAll('[data-lt]'))b.className=b.dataset.lt===k?'on':''},
+    input(){Object.assign(set,{ap:+el('lap').value,sh:+el('lsh').value,scene:el('lscene').value||set.scene,warm:+el('lwb').value,tint:+el('ltint').value,grain:+el('lgr').value}); sliders()},
     pause(){if(!el('live').hidden){if(document.hidden)stop();else start()}},
     get on(){return !el('live').hidden}
   };
 })();
 document.getElementById('live').addEventListener('input',()=>live.input());
+document.getElementById('live').addEventListener('change',e=>{if(e.target.id==='lscene')live.input()});
 document.getElementById('live').addEventListener('contextmenu',e=>e.preventDefault());
 document.addEventListener('visibilitychange',()=>live.pause());
 function route(){
@@ -924,6 +1007,8 @@ document.addEventListener('click',async e=>{
     if(t.id==='lprev'||t.id==='lnext'){live.step(t.id==='lnext'?1:-1);return}
     if(t.dataset.lx){live.expired(t.dataset.lx==='1');return}
     if(t.id==='lreset'){live.reset();return}
+    if(t.id==='lmatch'){live.match();return}
+    if(t.dataset.lt){live.tab(t.dataset.lt);return}
     if(t.id==='dlgx'){dlg.close();return}
     if(t.id==='help'||t.id==='help2'){help();return}
     if(t.id==='cam'||t.id==='cam2'){camSheet();return}
@@ -961,10 +1046,10 @@ document.addEventListener('click',async e=>{
     if(t.dataset.step){step(+t.dataset.step);return}
     if(t.dataset.go){go(t.dataset.go);scrollTo(0,0);return}
     if(t.dataset.film){go('#/films/'+t.dataset.film);return}
-    if(t.dataset.browse){FLT.brand=FLT.kind=FLT.col='';FLT.exp=false;limit=PAGE;$('#q').value='';FLT[t.dataset.browse]=t.dataset.v;go('#/films');scrollTo(0,0);return}
+    if(t.dataset.browse){clearFilters();limit=PAGE;$('#q').value='';FLT[t.dataset.browse]=t.dataset.v;go('#/films');scrollTo(0,0);return}
     if(t.dataset.tab){go('#/'+({shelf:'films',home:''}[t.dataset.tab]??t.dataset.tab));return}
     if(t.dataset.f){FLT[t.dataset.f]=FLT[t.dataset.f]===t.dataset.v?'':t.dataset.v;limit=PAGE;renderShelf();return}
-    if(t.id==='clearf'){FLT.brand=FLT.kind=FLT.col='';FLT.exp=false;limit=PAGE;$('#q').value='';renderShelf();return}
+    if(t.id==='clearf'){clearFilters();limit=PAGE;$('#q').value='';renderShelf();return}
     if(t.id==='fexp'){FLT.exp=!FLT.exp;limit=PAGE;renderShelf();return}
     if(t.id==='morefilms'){limit+=PAGE;renderShelf();return}
     if(t.id==='fline'){fopen=!fopen;renderShelf();return}
@@ -994,6 +1079,7 @@ document.addEventListener('click',async e=>{
   }catch(err){toast(err.message)}
 });
 document.addEventListener('change',async e=>{
+  if(e.target.id==='fsort'){FLT.sort=e.target.value;limit=PAGE;renderShelf();return}
   if(e.target.id==='bsel'){FLT.brand=e.target.value;limit=PAGE;renderShelf();return}
   if(e.target.id==='np3file'&&e.target.files[0]){
     try{await api('/api/np3?id='+encodeURIComponent(open),await e.target.files[0].arrayBuffer(),true);await refresh();toast('File attached. This film is ready.')}catch(err){toast(err.message)}

@@ -82,6 +82,14 @@ Every film also comes in an expired version, which is not stored: `expired.py` d
 
 ## Live preview
 
-A film's page has a Live preview button: it shows the device camera through that film's LUT, with sliders for exposure, warmth, tint and grain, a Fresh / Expired switch, and arrows to step through the films in the camera bag. It is a viewfinder only. There is no shutter and nothing is recorded or saved.
+A film's page has a Live preview button: it shows the device camera through that film's LUT, with a Fresh / Expired switch and arrows to step through the films in the camera bag. It is a viewfinder only. There is no shutter and nothing is recorded or saved.
+
+The Camera tab has the manual settings: aperture (f/1.4 to f/22), shutter speed (1s to 1/4000) and how bright the scene is. The film's ISO is fixed, as it is with a real roll. A meter reads how many stops over or under the settings are, and the picture brightens or darkens to match. A wide aperture softens and darkens the edges; a slow shutter smears movement. Both are simulated on the picture: a web page cannot set a phone's real aperture, and the phone keeps exposing automatically underneath. The Light tab has warmth, tint and grain.
+
+Scene brightness is picked from a list (bright sun to street at night). On Android Chrome, when the phone reports its own exposure, an Auto option reads it from that instead.
 
 Browsers give a page the camera only over https or on localhost. So it works in the web build once that is hosted on https, and in the Mac's own browser, but not on a phone that opens the Mac app over the home network (plain http).
+
+## Finding films
+
+The filter panel on the Films page narrows the catalog by brand, type (colour negative, slide, B&W, instant, motion picture, tungsten, infrared, chromogenic, orthochromatic), speed, the decade a film was on sale, whether it is still made, and look (grain, contrast, colour, warm or cool). Filters combine, each chip shows how many films it would leave, and the list can be sorted by name, ISO or year. The type and look groups are worked out from each film's name and recipe, so a few films may be missing from a group.
