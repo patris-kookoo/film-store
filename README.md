@@ -86,6 +86,16 @@ Film Store opens with the story of why it was built, "The Art of Seeing Before S
 
 The three photos in the onboarding are from Unsplash, used under the Unsplash licence: Nicola Perantoni (camera), London Scout (street), Benjamin Combs (portrait).
 
+## The guided walk
+
+**How it works** (top right) starts a step-by-step walk through the real app: it moves from screen to screen and points at one thing at a time (your camera, the films, a film page, live preview, the bag, the roll, film cameras). Next, Back and Skip, or the arrow keys and Esc. It starts by itself once, right after the first-run welcome.
+
+## Film cameras
+
+For people shooting actual film. Pick a camera (Kodak Ektar H35, Ektar H35N, Pentax 17), set its switches (flash, star filter, bulb) and pick the film that is loaded. For each kind of light the page says whether that pair copes (good, with care, or not), shows roughly how light or dark the frame comes out, and says what to do instead. **Try it on the phone** opens the live preview locked to that camera: fixed aperture and shutter, half-frame lines, and the same verdict from the light meter.
+
+The Ektars are fixed at 1/100 s (f/9.5 on the H35; f/11, or f/8 with flash, on the H35N). The Pentax 17 sets exposure itself; its smallest aperture is assumed to be f/16. The verdicts use rule-of-thumb film latitude (colour negative about 1 stop under to 3 over), so treat them as guidance.
+
 ## Live preview
 
 A film's page has a Live preview button: it shows the device camera through that film's LUT, with a Fresh / Expired switch and arrows to step through the films in the camera bag. It is a viewfinder only. There is no shutter and nothing is recorded or saved.

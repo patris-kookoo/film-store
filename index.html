@@ -365,6 +365,29 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
 .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.cmp em{position:absolute;bottom:8px;font:600 11px/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:#fff;background:rgba(0,0,0,.5);padding:5px 7px;border-radius:3px;pointer-events:none}.cmp em:first-of-type{left:8px}.cmp em:last-of-type{right:8px}
 .lesson .pull{font-size:16px;margin:16px 0 0}.lesson .seg{margin:14px 0 12px}.lesson .goal{margin-top:10px}.lesson .goal b{font:600 12.5px/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-right:6px}
 @media (prefers-reduced-motion:reduce){.ob *,.ob *::after{animation:none!important}}
+/* film cameras */
+.fcrow{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;padding:12px 0;cursor:pointer}
+.fcrow:first-of-type{border-top:0}.fcrow .t{flex:1;min-width:0}.fcrow .t b{display:block;font-weight:600;margin-bottom:5px}.fcrow .t small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4;margin-top:6px}
+.fcth{position:relative;width:68px;height:96px;flex:none;border-radius:6px;overflow:hidden;background:#000}.fcth canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fcth.fl::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#0000 25%,#000d 75%)}
+.fcv{display:inline-block;border-radius:999px;padding:4px 10px;font:600 12px/1 var(--cond);letter-spacing:.09em;text-transform:uppercase}
+.fcv.good{background:#1f8f4e;color:#fff}.fcv.use{background:#e0a100;color:#111}.fcv.no{background:#c0392b;color:#fff}
+.fcfilm{display:flex;gap:14px;align-items:center;margin:8px 0 12px}.fcfilm .box{--w:64px;flex:none}.fcfilm select{width:100%;max-width:100%}
+.fcp .spec{width:100%;border-collapse:collapse;margin:10px 0 4px}.fcp .spec td{font-size:13px}.fcp .spec th{white-space:normal}.fcp .chips{margin-top:10px}
+.lrig{display:flex;flex-direction:column;gap:8px;align-items:center;font:12px/1.2 var(--mono)}.lrig[hidden]{display:none}.lrig .seg{display:flex}.lrig .seg button{padding:8px 12px;font-size:12px}
+.lbot label[hidden]{display:none}
+#lframe{position:absolute;left:50%;top:36%;transform:translate(-50%,-50%);aspect-ratio:17/24;height:min(50vh,calc(84vw*24/17));border:1.5px solid #fffc;border-radius:4px;box-shadow:0 0 0 100vmax #0008;pointer-events:none}#lframe[hidden]{display:none}
+/* the guided walk */
+#guide{position:fixed;inset:0;z-index:70}#guide[hidden]{display:none}
+#ghole{position:absolute;border-radius:12px;box-shadow:0 0 0 200vmax rgba(0,0,0,.66),0 0 0 3px var(--accent);transition:left .3s,top .3s,width .3s,height .3s;cursor:pointer}
+#ghole::after{content:"";position:absolute;inset:-3px;border-radius:14px;border:2px solid var(--accent);animation:gpulse 1.6s ease-out infinite}
+@keyframes gpulse{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.18)}}
+#gcard{position:absolute;width:min(350px,calc(100vw - 24px));background:var(--panel);color:var(--ink);border-radius:var(--r3);padding:16px 18px 14px;box-shadow:0 12px 40px rgba(0,0,0,.45);transition:left .3s,top .3s}
+#gcard small{font:600 12px/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}#gcard h3{margin:8px 0 6px;font-size:20px}#gcard p{margin:0;font-size:15px;line-height:1.45}
+#gcard .row{margin-top:14px;align-items:center;gap:8px;flex-wrap:nowrap}#gcard .row span{flex:1}
+.gbar{display:flex;gap:3px;margin-top:12px}.gbar i{flex:1;height:3px;border-radius:2px;background:var(--line)}.gbar i.on{background:var(--accent)}
+@media (prefers-reduced-motion:reduce){#ghole::after{animation:none}}
+@media (max-width:640px){nav button span:not(.pill){white-space:nowrap}nav button{font-size:10.5px!important;letter-spacing:.04em!important}}
 .kitrow{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
 .kitrow .t{flex:1;min-width:0}.kitrow b{display:block;font-weight:600}.kitrow small{color:var(--mute);font-size:13px}
 .ob .tile{cursor:default}
@@ -378,6 +401,7 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
     <button data-tab="shelf"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Films</span></button>
     <button data-tab="roll"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/></svg><span>Roll</span><span class="pill" id="rollpill" hidden></span></button>
     <button data-tab="bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Camera bag</span><span class="pill" id="bagpill" hidden></span></button>
+    <button data-tab="fcam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l1.5-2.5h5L16 7"/></svg><span>Film cameras</span></button>
   </nav>
 </header>
 <main>
@@ -394,14 +418,15 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
 
   <section id="roll" hidden></section>
   <section id="bag" hidden></section>
+  <section id="fcam" hidden></section>
 </main>
 <div class="scrim" id="scrim"></div>
 <aside id="detail" aria-label="Film details" inert></aside>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <dialog id="dlg" aria-labelledby="dlgt"></dialog>
 <div id="live" role="dialog" aria-modal="true" aria-label="Live preview" hidden>
-  <canvas id="lcv"></canvas><video id="lvid" playsinline muted hidden></video>
-  <div class="ltop"><button class="lbtn" id="lclose" aria-label="Close preview">✕</button><div class="lname"><b id="lname"></b><small>Preview only · tap the picture to meter a spot</small></div><button class="lbtn" id="lflip" aria-label="Switch camera">⟲</button></div>
+  <canvas id="lcv"></canvas><div id="lframe" hidden></div><video id="lvid" playsinline muted hidden></video>
+  <div class="ltop"><button class="lbtn" id="lclose" aria-label="Close preview">✕</button><div class="lname"><b id="lname"></b><small id="lsub">Preview only · tap the picture to meter a spot</small></div><button class="lbtn" id="lflip" aria-label="Switch camera">⟲</button></div>
   <p id="lmsg" hidden></p><button id="lspot" hidden aria-label="Spot meter: tap to go back to the whole picture"></button>
   <div class="lbot">
     <div class="lrow"><button class="lbtn" id="lprev" aria-label="Previous film in bag">‹</button><div class="seg" id="lseg"><button data-lx="0">Fresh</button><button data-lx="1">Expired</button></div><button class="lbtn" id="lnext" aria-label="Next film in bag">›</button></div>
@@ -409,10 +434,11 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
     <div id="lcam" class="lpane">
       <div class="lmeter"><span id="liso"></span><div class="lscale" aria-hidden="true"><u></u><i id="lneedle"></i></div><b id="lmet"></b></div>
       <div class="ladv"><p id="ladv"></p><button class="lbtn2" id="luse">Set this</button></div>
-      <label>Aperture<input type="range" id="lap" min="0" max="8" step="1" value="4"><output id="lapo"></output></label>
-      <label>Shutter<input type="range" id="lsh" min="0" max="12" step="1" value="7"><output id="lsho"></output></label>
+      <div class="lrig" id="lrig" hidden></div>
+      <label id="lapl">Aperture<input type="range" id="lap" min="0" max="8" step="1" value="4"><output id="lapo"></output></label>
+      <label id="lshl">Shutter<input type="range" id="lsh" min="0" max="12" step="1" value="7"><output id="lsho"></output></label>
       <label>Light<select id="lscene"></select><span></span></label>
-      <label>Develop<div class="seg" id="lpush"><button data-lp="0">Box speed</button><button data-lp="1">Push +1</button><button data-lp="2">Push +2</button></div><span></span></label>
+      <label id="lpushl">Develop<div class="seg" id="lpush"><button data-lp="0">Box speed</button><button data-lp="1">Push +1</button><button data-lp="2">Push +2</button></div><span></span></label>
     </div>
     <div id="llight" class="lpane" hidden>
     <label>Warmth<input type="range" id="lwb" min="-1" max="1" step="0.05" value="0"><output id="lwbo">0</output></label>
@@ -423,6 +449,7 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
   </div>
 </div>
 <div id="onb" role="dialog" aria-modal="true" aria-labelledby="onbt" hidden></div>
+<div id="guide" hidden><div id="ghole"></div><div id="gcard" role="dialog" aria-modal="true" aria-labelledby="gt"></div></div>
 
 <!--lut-->
 <!--backend-->
@@ -773,7 +800,7 @@ function renderOnb(){
 const obGo=d=>{const b=d>0?($('#onext')||$('#oshoot')):$('#oback'); if(b&&!b.disabled) b.click()};
 function finishOnb(){
   const plan=obPlan(), was=cam&&keyOf(cam); kit=ob.kit; prefs={subjects:ob.subjects,mode:ob.mode}; bags={}; plan.forEach(p=>bags[keyOf(p.c)]=p.ids);
-  cam=kit.find(c=>keyOf(c)===was)||kit[0]; bag=[...bags[keyOf(cam)]]; saveKit(); store.set('onboarded','1'); FLT.col=''; const n=kit.length; closeOnb(); render();
+  cam=kit.find(c=>keyOf(c)===was)||kit[0]; bag=[...bags[keyOf(cam)]]; saveKit(); store.set('onboarded','1'); FLT.col=''; const n=kit.length; const walk=!store.get('guided'); closeOnb(); render(); if(walk)guide.start();
   toast(n===1?'Your bag for the '+camName()+' is ready.':n+' camera bags are ready.');
 }
 // ---- LUT packages: built in the browser, whatever is behind the page
@@ -823,13 +850,13 @@ function saveBag(){if(cam){bags[keyOf(cam)]=bag;store.set('bags',JSON.stringify(
 function render(){
   const ready=S.films.filter(f=>f.has_np3).length;
   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
-  ['home','shelf','roll','bag'].forEach(t=>$('#'+t).hidden=t!==tab);
+  ['home','shelf','roll','bag','fcam'].forEach(t=>$('#'+t).hidden=t!==tab);
   const r=S.roll, rp=$('#rollpill'), bp=$('#bagpill');
   rp.hidden=!r; if(r) rp.textContent=r.finished?'done':`${r.shot||0}/${r.frames}`;
   bp.hidden=!bag.length; bp.textContent=bag.length;
   document.body.dataset.tab=tab; document.documentElement.style.setProperty('--hh',$('header').offsetHeight+'px');
   $('#cam').textContent=cam?(kit.length>1?(cam.model||cam.brand)+' +'+(kit.length-1):camName()):'Set up cameras';$('#cam').title=cam?kit.map(nameOf).join(', '):'';
-  renderHome(); renderShelf(); renderRoll(); renderBag(); qr();
+  renderHome(); renderShelf(); renderRoll(); renderBag(); renderFcam(); qr();
   if(!open&&wide()&&tab==='shelf'){const first=$('#grid .film'); open=lastOpen&&film(lastOpen)?lastOpen:first?first.dataset.id:null}
   if(open) renderDetail(open);
 }
@@ -871,6 +898,7 @@ function renderHome(){
       ${favs.length?`<div class="tiles">${favs.map(tile).join('')}</div>`:'<p class="sub">Star a film with ☆ and it shows up here.</p>'}</div>
     ${deck.length?`<div class="panel"><h2>Discover<small>today's pick</small></h2><p class="sub hint">Swipe sideways to look through them. Slide a film up, or tap ☆, to add it to your favourites.</p><div class="deck" id="deck">${deck.map(card).join('')}</div></div>`:''}
     <div class="panel"><h2>Why Film Store exists</h2><p class="pull" style="margin:10px 0 14px">What if we could use today’s technology to teach the philosophy of yesterday’s photography?</p><div class="row"><button class="btn" id="story">Read the story</button><button class="btn" id="tour">Take the tour</button></div></div>
+    <div class="panel"><h2>Film cameras</h2><p class="sub">Shooting real film on a Kodak Ektar H35, H35N or Pentax 17? See which light works with which film, and try it on the phone before the camera comes out.</p><div class="row"><button class="btn" data-go="#/cameras">Open film cameras</button></div></div>
     ${seen.length?`<div class="panel"><h2>Recently viewed</h2><div class="tiles">${seen.map(tile).join('')}</div></div>`:''}
     <div class="panel c6"><h2>Browse<small>${S.fresh.length} films</small></h2><div class="browse">${browse.map(([k,v,l,c])=>`<button data-browse="${k}" data-v="${esc(v)}">${esc(l)}<small>${c}</small></button>`).join('')}</div></div>
     <div class="panel c6"><h2>Your shooting</h2>
@@ -987,7 +1015,7 @@ function renderDetail(id){
   const rec=Object.entries(f.recipe).map(([k,v])=>`<tr><th>${esc(k.replace(/_/g,' '))}</th><td>${esc(v).split(' · ').join('<br>')}</td></tr>`).join('');
   const grain=c.grain_intensity?`${c.grain_size}, intensity ${c.grain_intensity} of 6`:'Off';
   $('#detail').innerHTML=`<div class="dhead"><button class="x" id="closed" aria-label="Back to the list">‹</button><span class="ttl">${esc(f.name.startsWith(f.brand)?f.name:f.brand+' '+f.name)}</span><button class="star ${fav?'on':''}" data-fav="${f.id}" aria-label="Favourite" aria-pressed="${fav}">${fav?'★':'☆'}</button></div>
-    <div class="dbody" id="dbody"><div class="dtop">${twin?`<div class="seg" role="group" aria-label="Fresh or expired"><button class="${f.expired?'':'on'}" data-film="${f.expired?f.of:f.id}" aria-pressed="${!f.expired}">Fresh</button><button class="${f.expired?'on':''}" data-film="${f.expired?f.id:twin}" aria-pressed="${!!f.expired}">Expired</button></div>`:''}${LUT.hasLut(f)?'<button class="btn small" id="golive">Live preview</button>':''}</div><h3>Samples${f.expired?' · of the fresh film':''}</h3><div id="photos">${photosHTML(f)}</div>
+    <div class="dbody" id="dbody"><div class="dtop">${twin?`<div class="seg" role="group" aria-label="Fresh or expired"><button class="${f.expired?'':'on'}" data-film="${f.expired?f.of:f.id}" aria-pressed="${!f.expired}">Fresh</button><button class="${f.expired?'on':''}" data-film="${f.expired?f.id:twin}" aria-pressed="${!!f.expired}">Expired</button></div>`:''}${LUT.hasLut(f)?'<button class="btn small" id="golive">Live preview</button><button class="btn small" id="tofcam">Try in a film camera</button>':''}</div><h3>Samples${f.expired?' · of the fresh film':''}</h3><div id="photos">${photosHTML(f)}</div>
     <p class="look">${esc(f.look)}</p>
     <div class="row" style="gap:6px">${f.iso?`<span class="iso">ISO ${f.iso}</span>`:''}<span class="tag">${KIND[f.kind]}</span><span class="tag">${f.status==='current'?'Still made':'Discontinued'}</span>${f.years?`<span class="tag">${esc(f.years.replace(/-$/,' to today').replace('-','–'))}</span>`:''}${f.expired?'<span class="tag">Expired</span>':''}${f.collections.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>
     ${fits(f)?'':`<div class="note warn">${esc(whyNot(f))}</div>`}
@@ -1025,6 +1053,126 @@ function go(hash,replace){history[replace?'replaceState':'pushState']({inapp:!re
 function back(){if(history.state&&history.state.inapp)history.back();else go('#/films',true)}
 function hideDetail(){open=null;const a=$('#detail');a.classList.remove('open');a.inert=true;$('main').inert=$('header').inert=false;document.body.classList.remove('has-detail')}
 // ---- live preview: the camera through a film's LUT. It only shows; nothing here can take or keep a picture.
+// ---- film cameras: what a real film camera does with a film in a given light
+const FCAMS=[
+  {id:'h35',brand:'Kodak',name:'Ektar H35',lens:'22mm, two acrylic elements',ap:'f/9.5, fixed',sh:'1/100, fixed',focus:'Fixed: sharp from 1 m to infinity',N:9.5,t:1/100,sw:['flash'],
+   note:'No meter and nothing to set: every picture is f/9.5 at 1/100. The film you load and the flash are the only choices, so the film has to match the light.'},
+  {id:'h35n',brand:'Kodak',name:'Ektar H35N',lens:'22mm, one glass and one acrylic element',ap:'f/11, or f/8 with the flash on',sh:'1/100, fixed, plus bulb',focus:'Fixed: sharp from 1 m to infinity',N:11,Nf:8,t:1/100,sw:['flash','star','bulb'],
+   note:'Like the H35, with a sharper lens, a star filter and a bulb setting for long exposures on a tripod.'},
+  {id:'p17',brand:'Pentax',name:'17',lens:'25mm f/3.5, like 37mm on full frame',ap:'Set by the camera',sh:'4 s to 1/350, set by the camera',focus:'Six zones you set by hand: 0.25, 0.5, 1.2, 1.7, 3 m and infinity',auto:true,gn:6,sw:['flash'],
+   note:'The camera meters the light and sets the exposure itself. You set the film speed (ISO 50 to 3200) and the focus zone.'}];
+const FSC=[['sun','Bright sun',15],['cloud','Cloudy',13],['shade','Open shade',11],['in','Indoors, bright',8],['dim','Indoors, dim',6],['night','Street at night',4]];
+const FCSW={flash:'Flash',star:'Star filter',bulb:'Bulb'};
+const FCOMMON=['kodak-gold-200','kodak-colorplus-200','kodak-ultramax-400','kodak-portra-400','kodak-portra-800','kodak-ektar-100','fujifilm-superia-x-tra-400','cinestill-cinestill-800t','kodak-tri-x-400','ilford-hp5-plus-400','kodak-t-max-p3200','ilford-delta-3200'];
+// stops a film takes under and over before it looks wrong: good from..to, usable from..to
+const LAT={neg:[-1,3,-2,4],bw:[-1,2,-2,3],slide:[-.5,.5,-1,1]};
+let fc={cam:'h35',film:'kodak-gold-200',flash:false,star:false,bulb:false}; try{Object.assign(fc,JSON.parse(store.get('fcam')||'{}'))}catch(e){}
+const fcSave=()=>store.set('fcam',JSON.stringify(fc));
+const fcCam=()=>FCAMS.find(c=>c.id===fc.cam)||FCAMS[0];
+const fcFilm=()=>{const f=film(fc.film);return f&&LUT.hasLut(f)?f:film('kodak-gold-200')||S.fresh.find(x=>LUT.hasLut(x))};
+const near=(v,a)=>a.reduce((b,x)=>Math.abs(Math.log(x/v))<Math.abs(Math.log(b/v))?x:b);
+const fnum=N=>'f/'+near(N,[3.5,4,5.6,8,9.5,11,16]), ftime=t=>t>=.75?(t<10?Math.round(t*2)/2:Math.round(t))+' s':'1/'+near(1/t,[2,4,8,15,30,60,100,125,250,350]);
+const fcSwitches=(c,cls)=>cls==='seg'?`<div class="seg">${c.sw.map(k=>`<button data-fcsw="${k}" class="${fc[k]?'on':''}" aria-pressed="${!!fc[k]}">${FCSW[k]}</button>`).join('')}</div>`
+  :`<div class="chips">${c.sw.map(k=>`<button class="chip ${fc[k]?'on':''}" data-fcsw="${k}" aria-pressed="${!!fc[k]}">${FCSW[k]} ${fc[k]?'on':'off'}</button>`).join('')}</div>`;
+// the aperture and time the camera ends up with in a light of ev (as metered at ISO 100), how far off the film that is, and what to make of it
+function fcExpo(ev,c=fcCam(),f=fcFilm()){
+  const iso=f.iso||200, need=ev+Math.log2(iso/100), lat=LAT[f.kind]||LAT.neg, on=k=>c.sw.includes(k)&&fc[k], flash=on('flash'), bulb=on('bulb');
+  const reach=c.gn?` It reaches about ${+(c.gn*Math.sqrt(iso/100)/3.5).toFixed(1)} m with this film.`:' It only reaches a few steps.';
+  let N,t;
+  if(c.auto){N=3.5;t=1/125;const e=Math.log2(N*N/t);
+    if(need>e){N=Math.min(16,3.5*2**((need-e)/2));const e2=Math.log2(N*N/t);if(need>e2+.01)t=Math.max(1/350,t/2**(need-e2))}
+    else t=Math.min(4,t*2**(e-need))}
+  else{N=flash&&c.Nf?c.Nf:c.N;t=bulb?Math.max(.5,N*N/2**need):c.t}
+  const err=need-Math.log2(N*N/t), n=Math.abs(Math.round(err*2)/2), stops=n+(n===1?' stop':' stops'), slow=t>1/30+1e-6;
+  const std=[25,50,100,200,400,800,1600,3200], fix=c.auto?0:Math.log2(N*N/c.t)-ev;
+  const up=std.find(x=>x>=100*2**(fix+lat[0])*.99), down=[...std].reverse().find(x=>x<=100*2**(fix+lat[1])*1.01);
+  let st,label,tip;
+  if(bulb){
+    if(N*N/2**need<.5){st='no';label='Too bright for bulb';tip='Nobody can time less than half a second by hand. Switch bulb off here.'}
+    else{st='use';label='Tripod only';tip=`Camera on a tripod, cable release in: hold the shutter open about ${ftime(t)}. Anything that moves will smear.`}}
+  else if(err<lat[2]){
+    if(flash){st='use';label='Flash only';tip='Too dark for the film alone. The flash lights what is close and everything behind goes black.'+reach}
+    else{st='no';label='Too dark';tip=c.auto?'Even four seconds is not enough. Use the flash for close subjects, or bulb on a tripod.'
+      :`About ${stops} short of light. `+(up?`Load ISO ${up}${up<3200?' or faster':''}, or turn on the flash for close subjects.`:'No film is fast enough: use the flash for close subjects'+(c.sw.includes('bulb')?', or bulb on a tripod.':'.'))}}
+  else if(err>lat[3]){st='no';label='Too bright';tip=c.auto?'More light than the camera can shut out with this film. Load a slower film.':`About ${stops} too much light. `+(down?`Load ISO ${down} or slower.`:'Find some shade.')}
+  else if(err<lat[0]){st='use';label='A bit dark';tip=`About ${stops} under: heavy shadows and more grain.`+(flash?' The flash helps with anything close.'+reach:' The flash helps up close.')}
+  else if(err>lat[1]){st='use';label='A bit bright';tip=`About ${stops} over: pale highlights and softer colour. ${f.kind==='slide'?'Slide film does not forgive this.':'Negative film copes.'}`}
+  else{st='good';label='Good to shoot';tip=c.auto?`The camera picks about ${fnum(N)} at ${ftime(t)}.`:err>1?'A little extra light, which negative film likes.':err<-.4?'Slightly dark, still fine.':'Right on.';if(flash)tip+=' Flash on: faces close by get a lift.'}
+  if(c.auto&&slow&&st!=='no'){st='use';if(flash){label='Flash';tip='The flash lights what is close; the background stays dark.'+reach}
+    else{label='Slow shutter';tip=`The camera holds the shutter open about ${ftime(t)}. Brace it on something, or turn on the flash.`}}
+  if(on('star')&&st!=='no')tip+=' Star filter: lamps and reflections grow four-point stars.';
+  return {N,t,err,st,label,tip,flashOnly:label==='Flash only'||label==='Flash'};
+}
+function fcList(){
+  const f=fcFilm(), seen=new Set(), opt=x=>{seen.add(x.id);return `<option value="${x.id}" ${x.id===f.id?'selected':''}>${esc(x.brand+' '+x.name)}${x.iso?' · ISO '+x.iso:''}</option>`};
+  const grp=(l,ids)=>{const xs=ids.map(film).filter(x=>x&&!x.expired&&LUT.hasLut(x)&&!seen.has(x.id));return xs.length?`<optgroup label="${l}">${xs.map(opt).join('')}</optgroup>`:''};
+  const easy=grp('Easy to find in shops',FCOMMON), mine=grp('In your camera bag',bag), favs=grp('Your favourites',S.favs);
+  return (seen.has(f.id)?'':opt(f))+mine+favs+easy;
+}
+function renderFcam(){
+  const c=fcCam(), f=fcFilm(), rows=FSC.map(([k,l,ev])=>({k,l,x:fcExpo(ev,c,f)})), by=st=>rows.filter(r=>r.x.st===st).map(r=>({in:'bright rooms',dim:'dim rooms',night:'the street at night'})[r.k]||r.l.toLowerCase());
+  const list=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0], good=by('good'), use=by('use'), no=by('no');
+  $('#fcam').innerHTML=`<div class="dash fcp">
+    <div class="panel"><p class="epi" style="margin:0">I have this camera and this film. Which light works, and what will I see?</p></div>
+    <div class="panel c6"><h2>1 · The camera</h2>
+      <div class="chips">${FCAMS.map(x=>`<button class="chip ${x===c?'on':''}" data-fcam="${x.id}">${esc(x.brand+' '+x.name)}</button>`).join('')}</div>
+      <table class="spec"><tr><th>Lens</th><td>${c.lens}</td></tr><tr><th>Aperture</th><td>${c.ap}</td></tr><tr><th>Shutter</th><td>${c.sh}</td></tr><tr><th>Focus</th><td>${c.focus}</td></tr><tr><th>Pictures</th><td>Half frame: 72 on a roll of 36, 48 on a roll of 24</td></tr></table>
+      <p class="sub">${c.note}</p><h3 style="margin-top:14px">Its switches</h3>${fcSwitches(c)}</div>
+    <div class="panel c6"><h2>2 · The film</h2>
+      <div class="fcfilm">${box(f,'mid')}<div style="flex:1;min-width:0"><select id="fcfilm" aria-label="Film in the camera">${fcList()}</select><p class="sub" style="margin:8px 0 0">${f.iso?'ISO '+f.iso+' · ':''}${KIND[f.kind]||''}</p></div></div>
+      <p class="sub">${esc(f.look)}</p><p class="sub">Any other film: open it under Films and choose <b>Try in a film camera</b>.</p>
+      <h3 style="margin-top:14px">The recipe</h3><ol class="steps">
+        <li><b>Shoot freely</b> in ${good.length?list(good):'no light at all with this pair'}.</li>
+        ${use.length?`<li><b>With care</b> in ${list(use)}: read the note for each below.</li>`:''}
+        ${no.length?`<li><b>Leave it</b> in ${list(no)}.</li>`:''}
+        <li>Held the normal way the camera takes upright pictures. Turn it on its side for a wide one.</li></ol>
+      <div class="row"><button class="btn primary" id="fclive">Try it on the phone</button></div></div>
+    <div class="panel"><h2>3 · The light<small>tap one to see it live</small></h2>
+      ${rows.map(r=>`<button class="fcrow" data-fclive="${r.k}"><span class="fcth ${r.x.flashOnly?'fl':''}" data-e="${(r.x.flashOnly?Math.max(r.x.err,-1):r.x.err).toFixed(2)}"></span><span class="t"><b>${r.l}</b><span class="fcv ${r.x.st}">${r.x.label}</span><small>${r.x.tip}</small></span></button>`).join('')}
+      <p class="sub" style="margin-top:10px">The small pictures are a guide to how light or dark the frame comes out, not a promise. Cameras, labs and scanners all vary.</p></div>
+  </div>`;
+  if(tab==='fcam') for(const th of document.querySelectorAll('#fcam .fcth')){const e=Math.max(-5,Math.min(5,+th.dataset.e));
+    th.style.filter=`brightness(${(1.37**e).toFixed(3)}) contrast(${e>0?(1-.07*e).toFixed(2):1})`; pix.paint(th,'kid',f)}
+}
+// ---- the guided walk: one thing at a time, pointed at on the real screen
+const guide=(()=>{
+  let i=-1, steps=[], timer;
+  const make=()=>{const f=film('kodak-portra-400')||S.fresh.find(x=>LUT.hasLut(x)); return [
+    {go:'#/',sel:'nav [data-tab=home]',t:'Welcome in',p:'This is the dashboard: your roll, your camera bag and your favourites at a glance. Let us walk through the app, one stop at a time.'},
+    {sel:'#cam',t:'Your camera',p:`Everything here is set up for ${esc(camName())}. Tap this to add another camera or switch between them.`},
+    {go:'#/films',sel:'nav [data-tab=shelf]',t:'The films',p:`${S.fresh.length} films, from the ones in the shops today to the ones long gone. Each also has an expired version.`},
+    {sel:'.filters',t:'Find a look',p:'Search by name, or open the filters to narrow by type, brand, speed, era and mood.'},
+    {go:'#/films/'+f.id,sel:'#photos',t:'Meet a film',p:'Open any film to see how it draws: sample pictures, its character in a sentence, and the recipe behind it.'},
+    {sel:'#golive',t:'See through it',p:'Live preview turns the phone into a viewfinder with this film in it. Set aperture and shutter, read the light meter. It never takes the picture: that is the camera’s job.'},
+    {sel:'#tobag',t:'Pack it',p:`Add up to ${cap()} films to the camera bag. That is what goes on the memory card.`},
+    {sel:'#asroll',t:'Or commit to one',p:'Load a single film as a roll of 12, 24 or 36 frames. No switching until the roll is finished, just like film.'},
+    {go:'#/roll',sel:'nav [data-tab=roll]',t:'The roll',p:'Your loaded roll lives here, with its frame counter. Finish it before you choose the next film.'},
+    {go:'#/bag',sel:'nav [data-tab=bag]',t:'The camera bag',p:(usesLut()?'The films you packed. From here you get the LUT files':'The films you packed. From here you prepare the card')+' and the cheat sheet with what to set on the camera by hand.'},
+    {go:'#/cameras',sel:'nav [data-tab=fcam]',t:'Real film cameras',p:'Shooting actual film? Pick a camera such as the Kodak Ektar H35 and the film you loaded.'},
+    {sel:'#fcam .fcrow',t:'Which light works',p:'For each kind of light you see whether that camera and film will cope, what the picture will look like, and what to do when they will not. Tap one to try it live on the phone.'},
+    {go:'#/',sel:'#help',t:'That is the walk',p:'Take it again any time from How it works. Now go and choose a film.',end:true}]};
+  function place(){
+    const s=steps[i]; if(!s) return; const el=[...document.querySelectorAll(s.sel)].find(x=>x.getClientRects().length), h=$('#ghole'), c=$('#gcard'), vw=innerWidth, vh=innerHeight;
+    if(el&&!el.closest('nav,header')) el.scrollIntoView({block:'center'});
+    let r=el?el.getBoundingClientRect():{left:vw/2,top:vh/2,width:0,height:0,right:vw/2,bottom:vh/2};
+    const top=Math.max(6,r.top-6), bot=Math.min(vh-6,r.bottom+6), left=Math.max(6,r.left-6), right=Math.min(vw-6,r.right+6);
+    h.style.cssText=el?`left:${left}px;top:${top}px;width:${right-left}px;height:${Math.min(bot-top,vh*.5)}px`:`left:${vw/2}px;top:${vh/2}px;width:0;height:0;box-shadow:0 0 0 200vmax rgba(0,0,0,.66)`;
+    const hb=el?top+Math.min(bot-top,vh*.5):vh/2, ch=c.offsetHeight, cw=c.offsetWidth;
+    const y=!el?vh/2-ch/2:vh-hb>ch+24?hb+14:top>ch+24?top-ch-14:vh-ch-14;
+    c.style.left=Math.max(12,Math.min(vw-cw-12,(left+right)/2-cw/2))+'px'; c.style.top=Math.max(12,y)+'px';
+  }
+  function show(n){
+    i=n; const s=steps[i]; if(!s){stop();return}
+    if(dlg.open)dlg.close(); if(s.go&&location.hash!==s.go&&!(s.go==='#/'&&!location.hash)) go(s.go,true);
+    $('#gcard').innerHTML=`<small>${i+1} of ${steps.length}</small><h3 id="gt">${s.t}</h3><p>${s.p}</p><div class="gbar">${steps.map((_,k)=>`<i class="${k<=i?'on':''}"></i>`).join('')}</div>
+      <div class="row">${s.end?'<button class="help" id="gmore" style="padding:0">Words and details</button>':'<button class="help" id="gskip" style="padding:0">Skip</button>'}<span></span>${i?'<button class="btn" id="gback">Back</button>':''}<button class="btn primary" id="gnext">${s.end?'Done':'Next'}</button></div>`;
+    place(); clearTimeout(timer); timer=setTimeout(()=>{place();const b=$('#gnext');if(b)b.focus({preventScroll:true})},s.go?340:40);
+  }
+  function stop(){clearTimeout(timer);i=-1;$('#guide').hidden=true;store.set('guided','1')}
+  addEventListener('resize',()=>{if(i>=0)place()});
+  return {start(){if(!S||ob) return; if(live.on)live.close(); steps=make(); $('#guide').hidden=false; show(0)},
+    next(){show(i+1)}, back(){if(i>0)show(i-1)}, stop(){const end=i>=0; stop(); if(end&&location.hash&&location.hash!=='#/')go('#/',true)}, get on(){return i>=0}};
+})();
 const live=(()=>{
   const VS='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
   const FS=`precision highp float;varying vec2 v;uniform sampler2D cam,lut;uniform vec2 fit;uniform float flip,ev,warm,tint,grain,gsize,t,N,blur,vig,con;
@@ -1045,7 +1193,7 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
   const APS=[1.4,2,2.8,4,5.6,8,11,16,22], SHS=[1,1/2,1/4,1/8,1/15,1/30,1/60,1/125,1/250,1/500,1/1000,1/2000,1/4000];
   // how bright the scene is, as the exposure value a light meter would read at ISO 100
   const SCENES=[['auto','Auto (from the phone)',null],['sun','Bright sun',15],['cloud','Cloudy',13],['shade','Open shade',11],['in','Indoors, bright',8],['dim','Indoors, dim',6],['night','Street at night',4]];
-  let gl,U={},stream,raf,cur,first=true,facing='environment',last=0,phoneEV=null,spot=null,mt={off:0,range:0,at:0},adv=null,mcv,set={ap:4,sh:7,push:0,scene:'cloud',warm:0,tint:0,grain:1};
+  let gl,U={},stream,raf,cur,first=true,facing='environment',last=0,phoneEV=null,spot=null,mt={off:0,range:0,at:0},adv=null,mcv,rig=false,rx=null,set={ap:4,sh:7,push:0,scene:'cloud',warm:0,tint:0,grain:1};
   const el=id=>document.getElementById(id);
   function init(){
     gl=el('lcv').getContext('webgl',{antialias:false,alpha:false,preserveDrawingBuffer:true}); if(!gl) throw new Error('This browser cannot draw the preview.');
@@ -1066,7 +1214,8 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
   const meterEV=()=>sceneEV()+(spot?mt.off:0);
   const setEV=(a,t)=>Math.log2(APS[a]*APS[a]/SHS[t]);
   // stops over (+) or under (-) what the film needs: the light, the speed the film is rated at, and the aperture and time chosen
-  const error=()=>meterEV()+Math.log2(ei()/100)-setEV(set.ap,set.sh);
+  // a film camera sets, or fixes, the aperture and time itself
+  const error=()=>rig?(rx=fcExpo(meterEV(),fcCam(),base())).err:meterEV()+Math.log2(ei()/100)-setEV(set.ap,set.sh);
   const shName=i=>SHS[i]>=1?SHS[i]+'s':'1/'+Math.round(1/SHS[i]);
   // a sensible handheld setting for this light at a given push: f/8 if the shutter stays at 1/125 or faster, otherwise open up, down to f/2 and 1/60
   function pick(push){
@@ -1126,6 +1275,7 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     el('lname').textContent=f.brand+' '+f.name; el('lseg').hidden=!twin;
     el('lseg').children[0].className=f.expired?'':'on'; el('lseg').children[1].className=f.expired?'on':'';
     el('lprev').style.visibility=el('lnext').style.visibility=b.length>1?'visible':'hidden';
+    if(rig){fc.film=f.of||f.id;fcSave()}
     sliders();
   }
   const bagFilms=()=>bag.map(film).filter(f=>f&&LUT.hasLut(f));
@@ -1142,10 +1292,14 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     m.textContent=Math.abs(e)<.2?'Correct':sign(+e.toFixed(1))+(e>0?' over':' under');
     el('lneedle').style.left=(50+Math.max(-3,Math.min(3,e))/6*100)+'%';
     el('liso').textContent=`ISO ${ei()} · EV ${Math.round(meterEV())}${spot?' spot':''}`;
-    adv=advise(); el('ladv').innerHTML=adv.t; el('luse').hidden=adv.r.ap===set.ap&&adv.r.sh===set.sh&&adv.r.push===set.push;
+    for(const k of ['lapl','lshl','lpushl'])el(k).hidden=rig; el('lframe').hidden=el('lrig').hidden=!rig;
+    el('lsub').textContent=rig?'Inside the frame is what the camera sees, roughly':'Preview only · tap the picture to meter a spot';
+    if(rig){const c=fcCam(); el('ladv').innerHTML=`<b>${rx.label}.</b> ${rx.tip}`; el('luse').hidden=true;
+      el('lrig').innerHTML=`<span>${esc(c.brand+' '+c.name)} · ${fnum(rx.N)} · ${ftime(rx.t)}</span>`+fcSwitches(c,'seg')}
+    else{adv=advise(); el('ladv').innerHTML=adv.t; el('luse').hidden=adv.r.ap===set.ap&&adv.r.sh===set.sh&&adv.r.push===set.push}
     [...el('lpush').children].forEach(b=>b.className=+b.dataset.lp===set.push?'on':'');
     const sp=el('lspot'); sp.hidden=!spot; if(spot){sp.style.left=spot.x*100+'%';sp.style.top=spot.y*100+'%'}
-    const N=APS[set.ap];
+    const N=rig?rx.N:APS[set.ap];
     gl.uniform1f(U.ev,Math.max(-6,Math.min(6,error())));gl.uniform1f(U.warm,set.warm);gl.uniform1f(U.tint,set.tint);
     gl.uniform1f(U.blur,.024*1.4/N);gl.uniform1f(U.vig,.45*(1.4/N)*(1.4/N));
     gl.uniform1f(U.grain,(g.grain_intensity||0)*.022*set.grain*(1+.5*set.push));gl.uniform1f(U.con,1+.16*set.push);
@@ -1158,7 +1312,7 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     const ar=(w/h)/(v.videoWidth/v.videoHeight); gl.uniform2f(U.fit,ar<1?ar:1,ar<1?1:1/ar);   // fill the screen, cropping the camera picture
     gl.uniform1f(U.flip,facing==='user'?1:0);gl.uniform1f(U.t,(now%1000)/1000);
     // a slow shutter: each new frame is laid over the ones before, so movement smears
-    const dt=Math.min(.1,(now-last)/1000||.033); last=now; gl.blendColor(0,0,0,Math.max(.06,Math.min(1,dt/SHS[set.sh])));
+    const dt=Math.min(.1,(now-last)/1000||.033); last=now; gl.blendColor(0,0,0,Math.max(.06,Math.min(1,dt/(rig?rx.t:SHS[set.sh]))));
     if(set.scene==='auto'&&Math.floor(now/1000)!==Math.floor((now-dt*1000)/1000)){const was=phoneEV;readPhone();if(was!==phoneEV)sliders()}
     if(now-mt.at>400){mt.at=now;try{measure(v)}catch(e){}}
     gl.activeTexture(gl.TEXTURE0);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,v);
@@ -1173,13 +1327,14 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
       stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:facing,width:{ideal:1280},height:{ideal:720}}});
       if(el('live').hidden){stop();return}
       const v=el('lvid'); v.srcObject=stream; await v.play(); readPhone();
-      if(first){first=false;set.scene=phoneEV===null?'cloud':'auto';use()} else if(phoneEV===null&&set.scene==='auto')set.scene='cloud';
+      if(first&&!rig){first=false;set.scene=phoneEV===null?'cloud':'auto';use()} else if(phoneEV===null&&set.scene==='auto')set.scene='cloud';
       sliders(); raf=requestAnimationFrame(frame);
     }catch(err){m.hidden=false;m.textContent=err.name==='NotAllowedError'?'Camera access was refused. Allow the camera for this page in the browser settings, then open the preview again.':err.name==='NotFoundError'?'No camera found on this device.':err.message}
   }
   return {
-    async open(id){const f=film(id); if(!f||!LUT.hasLut(f)) return; if(!gl) init(); el('live').hidden=false; load(f); await start()},
-    close(){stop(); el('live').hidden=true},
+    // scene: open as the chosen film camera, in that light
+    async open(id,scene){const f=film(id); if(!f||!LUT.hasLut(f)) return; if(!gl) init(); rig=!!scene; if(rig){set.push=0;spot=null;if(scene!==true)set.scene=scene} el('live').hidden=false; load(f); await start()},
+    close(){stop(); el('live').hidden=true; if(rig){rig=false;render()}},
     flip(){facing=facing==='user'?'environment':'user'; start()},
     expired(want){const id=want?(cur.expired?cur.id:cur.id+'-expired'):(cur.of||cur.id); if(film(id)) load(film(id))},
     step(d){const b=bagFilms(); if(!b.length) return; const base=cur.of||cur.id, i=b.findIndex(f=>(f.of||f.id)===base); load(b[(Math.max(i,0)+d+b.length)%b.length])},
@@ -1194,6 +1349,8 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
   };
 })();
 document.getElementById('live').addEventListener('input',()=>live.input());
+document.getElementById('ghole').addEventListener('click',()=>guide.next());
+document.getElementById('fcam').addEventListener('change',e=>{if(e.target.id==='fcfilm'){fc.film=e.target.value;fcSave();render()}});
 document.getElementById('live').addEventListener('change',e=>{if(e.target.id==='lscene')live.input()});
 document.getElementById('live').addEventListener('contextmenu',e=>e.preventDefault());
 document.getElementById('lcv').addEventListener('click',e=>{const r=e.target.getBoundingClientRect();live.spot((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)});
@@ -1202,14 +1359,14 @@ function route(){
   if(live.on) live.close();
   if(!S) return;
   const [,sec,id]=location.hash.split('/'), prev=open;
-  tab=sec==='films'?'shelf':sec==='roll'?'roll':sec==='bag'?'bag':'home';
+  tab=sec==='films'?'shelf':sec==='roll'?'roll':sec==='bag'?'bag':sec==='cameras'?'fcam':'home';
   const want=tab==='shelf'&&film(id)?id:null;
   if(!want) hideDetail(); open=want;
   if(want&&recent[0]!==want){recent=[want,...recent.filter(x=>x!==want)].slice(0,10);store.set('recent',JSON.stringify(recent))}
   render();
   if(open&&open!==want) history.replaceState(history.state,'','#/films/'+open);  // wide layout picked a film itself
   const f=open&&film(open);
-  document.title=(tab==='roll'?'Roll · ':tab==='bag'?'Camera bag · ':f?f.brand+' '+f.name+' · ':'')+'Film Store';
+  document.title=(tab==='roll'?'Roll · ':tab==='bag'?'Camera bag · ':tab==='fcam'?'Film cameras · ':f?f.brand+' '+f.name+' · ':'')+'Film Store';
   if(!wide()){
     if(want&&want!==prev&&$('#closed')) $('#closed').focus();
     if(want&&!store.get('swipe')&&matchMedia('(pointer:coarse)').matches){store.set('swipe','1');toast('Swipe left or right for the next film. Swipe up on the bottom bar to favourite it.')}
@@ -1258,7 +1415,7 @@ function sheet(title,body,actions,close){
 }
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 function help(){
-  sheet('How Film Store works',`<p class="sub">Film Store is about what happens before the shutter: choosing a film and learning how it sees. <button class="help" id="tour" style="padding:0">Take the tour</button> · <button class="help" id="story" style="padding:0">Read the story</button></p><ol class="steps">
+  sheet('How Film Store works',`<p class="sub">Film Store is about what happens before the shutter: choosing a film and learning how it sees. <button class="help" id="walk" style="padding:0">Walk through the app</button> · <button class="help" id="tour" style="padding:0">Take the tour</button> · <button class="help" id="story" style="padding:0">Read the story</button></p><ol class="steps">
     <li><b>Pick films.</b> Open a film to see sample photos and its recipe. Add up to ${cap()} to the camera bag, or load a single one as a roll.</li>
     <li><b>Put them on the memory card.</b> In Camera bag, choose Prepare package. ${S.web?(S.can_write?'This browser can write the files straight to the card; you can also download them as a zip.':'The files download as a zip that you unpack and copy to the card, with a card reader if you are on a phone.'):'On a computer the files go straight to the card or into a folder. On a phone they download as a zip that you copy with a card reader.'}</li>
     <li><b>Load them in the camera.</b> ${LOAD}. Grain, white balance and ISO are set by hand; the cheat sheet that comes with every package lists them.</li></ol>
@@ -1317,7 +1474,15 @@ document.addEventListener('click',async e=>{
     if(t.dataset.lp){live.push(+t.dataset.lp);return}
     if(t.dataset.lt){live.tab(t.dataset.lt);return}
     if(t.id==='dlgx'){dlg.close();return}
-    if(t.id==='help'||t.id==='help2'){help();return}
+    if(t.id==='gnext'){guide.next();return}
+    if(t.id==='gback'){guide.back();return}
+    if(t.id==='gskip'){guide.stop();return}
+    if(t.id==='gmore'){guide.stop();help();return}
+    if(t.id==='help'||t.id==='help2'||t.id==='walk'){if(dlg.open)dlg.close();guide.start();return}
+    if(t.dataset.fcam){fc.cam=t.dataset.fcam;fcSave();render();return}
+    if(t.dataset.fcsw){const k=t.dataset.fcsw;fc[k]=!fc[k];if(fc[k]&&k==='bulb')fc.flash=false;if(fc[k]&&k==='flash')fc.bulb=false;fcSave();if(live.on)live.input();else render();return}
+    if(t.id==='fclive'||t.dataset.fclive){live.open(fcFilm().id,t.dataset.fclive||true);return}
+    if(t.id==='tofcam'){fc.film=film(open).of||open;fcSave();go('#/cameras');return}
     if(t.id==='tour'||t.id==='story'){if(dlg.open)dlg.close();onboard(true);if(t.id==='story'){ob.full=true;renderOnb()}return}
     if(t.id==='cam'||t.id==='cam2'){camSheet();return}
     if(t.id==='lutagain'&&lastLut){lutPackage(lastLut.title,lastLut.ids,lastLut.frames,lastLut.t);return}
@@ -1350,7 +1515,7 @@ document.addEventListener('click',async e=>{
       if(t.id==='oclick'){ob.shots=Math.min(36,ob.shots+1);rollSync();if(navigator.vibrate)navigator.vibrate(8);return}
       if(t.dataset.ojump){ob.step=ob.flow.indexOf(t.dataset.ojump);ob.tab='why';renderOnb();return}
       if(t.id==='ofullx'){ob.full=false;ob.shown=null;renderOnb();return}
-      if(t.id==='oskip'){store.set('onboarded','1');closeOnb();return}
+      if(t.id==='oskip'){const walk=!ob.tour&&!store.get('guided');store.set('onboarded','1');closeOnb();if(walk)guide.start();return}
       if(t.id==='ofull'){ob.full=true;renderOnb();$('#onb').scrollTop=0;return}
       if(t.id==='odone'){finishOnb();return}
       return;
@@ -1366,7 +1531,7 @@ document.addEventListener('click',async e=>{
     if(t.dataset.go){go(t.dataset.go);scrollTo(0,0);return}
     if(t.dataset.film){go('#/films/'+t.dataset.film);return}
     if(t.dataset.browse){clearFilters();limit=PAGE;$('#q').value='';FLT[t.dataset.browse]=t.dataset.v;go('#/films');scrollTo(0,0);return}
-    if(t.dataset.tab){go('#/'+({shelf:'films',home:''}[t.dataset.tab]??t.dataset.tab));return}
+    if(t.dataset.tab){go('#/'+({shelf:'films',home:'',fcam:'cameras'}[t.dataset.tab]??t.dataset.tab));return}
     if(t.dataset.f){FLT[t.dataset.f]=FLT[t.dataset.f]===t.dataset.v?'':t.dataset.v;limit=PAGE;renderShelf();return}
     if(t.id==='clearf'){clearFilters();limit=PAGE;$('#q').value='';renderShelf();return}
     if(t.id==='fexp'){FLT.exp=!FLT.exp;limit=PAGE;renderShelf();return}
@@ -1419,6 +1584,7 @@ $('#onb').addEventListener('input',e=>{const t=e.target; if(!ob) return;
   o.addEventListener('touchstart',e=>{const t=e.touches[0]; sw=e.touches.length===1&&!e.target.closest('.toy,input,.chips,.tiles,.picks,.foot')?{x:t.clientX,y:t.clientY}:null},{passive:true});
   o.addEventListener('touchend',e=>{if(!sw||!ob||ob.full) return; const t=e.changedTouches[0], dx=t.clientX-sw.x, dy=t.clientY-sw.y; sw=null; if(Math.abs(dx)>70&&Math.abs(dy)<50) obGo(dx<0?1:-1)},{passive:true})}
 document.addEventListener('keydown',e=>{
+  if(guide.on){if(e.key==='Escape')guide.stop();else if(e.key==='ArrowRight')guide.next();else if(e.key==='ArrowLeft')guide.back();else return;e.preventDefault();return}
   if(ob){if(e.key==='Enter'&&e.target.id==='omodel'){e.preventDefault();$('#oadd').click()}
     else if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&!ob.full&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();obGo(e.key==='ArrowRight'?1:-1)}return}
   if(dlg.open) return;
