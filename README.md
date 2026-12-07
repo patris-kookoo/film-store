@@ -82,7 +82,9 @@ Every film also comes in an expired version, which is not stored: `expired.py` d
 
 ## The story and the tour
 
-Film Store opens with the story of why it was built, "The Art of Seeing Before Shooting", then asks which cameras you use and walks through five short lessons written for those cameras: the film shelf, the live preview, the camera bag, the roll, and leaving room for surprise. Each lesson says why that part exists, what it is for, how to use it, and the idea behind it. The story and the tour can be replayed from the dashboard ("Why Film Store exists") or from "How it works".
+Film Store opens with the story of why it was built, "The Art of Seeing Before Shooting", told as five short scenes with something to play with in each: a viewfinder with a needle to centre and a frame to choose, a negative to develop, and a photo to look at through different films. It then asks which cameras you use and gives a lesson for each part of the app, written for those cameras: the film shelf, the live preview, the camera bag, the roll, and leaving room for surprise. Each lesson has a small demo and three tabs: why it exists, how to use it, and the idea behind it. Swipe or use the arrow keys to move between pages. The story and the tour can be replayed from the dashboard ("Why Film Store exists") or from "How it works".
+
+The three photos in the onboarding are from Unsplash, used under the Unsplash licence: Nicola Perantoni (camera), London Scout (street), Benjamin Combs (portrait).
 
 ## Live preview
 
