@@ -270,6 +270,13 @@ select.chip{appearance:auto;max-width:190px}
 .lbot output{text-transform:none;font:12px/1 var(--mono);text-align:right}.lbot input{width:100%;accent-color:#fff;touch-action:pan-x}
 .lpane{display:flex;flex-direction:column;gap:8px}.lpane[hidden]{display:none}.ltabs{align-self:center}
 .lmeter{display:flex;align-items:center;gap:10px;font:12px/1 var(--mono)}.lmeter b{flex:1;text-align:center;font:600 14px/1 var(--mono)}.lmeter b.off{color:#ffb020}.lmeter .lreset{padding:8px 0;text-decoration:underline}
+.lscale{flex:1;position:relative;height:16px;background:repeating-linear-gradient(90deg,#fff8 0 1px,#0000 1px calc(100%/6)) no-repeat;border-right:1px solid #fff8}
+.lscale u{position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;margin-left:-1px;background:#fff}.lscale i{position:absolute;top:2px;bottom:2px;width:6px;margin-left:-3px;background:#ffb020;border-radius:2px;transition:left .15s}
+.lmeter b{flex:none!important;min-width:118px;text-align:right!important;font-size:12.5px!important}
+.ladv{display:flex;gap:10px;align-items:center;background:#000a;border:1px solid #fff3;border-radius:var(--r2);padding:8px 10px}.ladv p{flex:1;margin:0;font-size:13px;line-height:1.35}.ladv p b{font-weight:700}
+.lbtn2{flex:none;border:1px solid #fff;background:#fff;color:#000;border-radius:999px;padding:8px 12px;font:600 12px/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.lbtn2[hidden]{display:none}
+#lpush{display:flex}#lpush button{flex:1;padding:7px 4px;font-size:11.5px}
+#lspot{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:2px solid #ffb020;background:none;box-shadow:0 0 0 1px #0008;cursor:pointer}#lspot[hidden]{display:none}
 .lbot select{font:inherit;background:#0008;color:#fff;border:1px solid #fff5;border-radius:var(--r2);padding:7px 8px;min-width:0}
 .lreset{align-self:center;border:0;background:none;color:#fff;opacity:.8;font:600 12px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;padding:8px;cursor:pointer}
 #lmsg{position:absolute;left:24px;right:24px;top:38%;text-align:center;font-size:16px;line-height:1.45}
@@ -332,16 +339,18 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
 <dialog id="dlg" aria-labelledby="dlgt"></dialog>
 <div id="live" role="dialog" aria-modal="true" aria-label="Live preview" hidden>
   <canvas id="lcv"></canvas><video id="lvid" playsinline muted hidden></video>
-  <div class="ltop"><button class="lbtn" id="lclose" aria-label="Close preview">✕</button><div class="lname"><b id="lname"></b><small>Preview only · nothing is saved</small></div><button class="lbtn" id="lflip" aria-label="Switch camera">⟲</button></div>
-  <p id="lmsg" hidden></p>
+  <div class="ltop"><button class="lbtn" id="lclose" aria-label="Close preview">✕</button><div class="lname"><b id="lname"></b><small>Preview only · tap the picture to meter a spot</small></div><button class="lbtn" id="lflip" aria-label="Switch camera">⟲</button></div>
+  <p id="lmsg" hidden></p><button id="lspot" hidden aria-label="Spot meter: tap to go back to the whole picture"></button>
   <div class="lbot">
     <div class="lrow"><button class="lbtn" id="lprev" aria-label="Previous film in bag">‹</button><div class="seg" id="lseg"><button data-lx="0">Fresh</button><button data-lx="1">Expired</button></div><button class="lbtn" id="lnext" aria-label="Next film in bag">›</button></div>
     <div class="seg ltabs"><button data-lt="cam" class="on">Camera</button><button data-lt="light">Light</button></div>
     <div id="lcam" class="lpane">
-      <div class="lmeter"><span id="liso"></span><b id="lmet"></b><button class="lreset" id="lmatch" title="Set the shutter speed the meter asks for">Match meter</button></div>
+      <div class="lmeter"><span id="liso"></span><div class="lscale" aria-hidden="true"><u></u><i id="lneedle"></i></div><b id="lmet"></b></div>
+      <div class="ladv"><p id="ladv"></p><button class="lbtn2" id="luse">Set this</button></div>
       <label>Aperture<input type="range" id="lap" min="0" max="8" step="1" value="4"><output id="lapo"></output></label>
       <label>Shutter<input type="range" id="lsh" min="0" max="12" step="1" value="7"><output id="lsho"></output></label>
-      <label>Scene<select id="lscene"></select><span></span></label>
+      <label>Light<select id="lscene"></select><span></span></label>
+      <label>Develop<div class="seg" id="lpush"><button data-lp="0">Box speed</button><button data-lp="1">Push +1</button><button data-lp="2">Push +2</button></div><span></span></label>
     </div>
     <div id="llight" class="lpane" hidden>
     <label>Warmth<input type="range" id="lwb" min="-1" max="1" step="0.05" value="0"><output id="lwbo">0</output></label>
@@ -779,7 +788,7 @@ function hideDetail(){open=null;const a=$('#detail');a.classList.remove('open');
 // ---- live preview: the camera through a film's LUT. It only shows; nothing here can take or keep a picture.
 const live=(()=>{
   const VS='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
-  const FS=`precision highp float;varying vec2 v;uniform sampler2D cam,lut;uniform vec2 fit;uniform float flip,ev,warm,tint,grain,gsize,t,N,blur,vig;
+  const FS=`precision highp float;varying vec2 v;uniform sampler2D cam,lut;uniform vec2 fit;uniform float flip,ev,warm,tint,grain,gsize,t,N,blur,vig,con;
 float h(vec2 c){return fract(sin(dot(c,vec2(12.9898,78.233))+t)*43758.5453);}
 vec3 slice(vec3 c,float z){return texture2D(lut,vec2((z*N+.5+c.r*(N-1.))/(N*N),(.5+c.g*(N-1.))/N)).rgb;}
 void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
@@ -790,13 +799,14 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
  c*=vec3(1.+.28*warm+.1*tint,1.-.14*tint,1.-.28*warm+.1*tint);
  c=pow(clamp(c,0.,1.),vec3(1./2.2));
  float z=c.b*(N-1.),z0=floor(z);c=mix(slice(c,z0),slice(c,min(z0+1.,N-1.)),z-z0);
+ c=(c-.5)*con+.5;   // pushed film: harder contrast
  float y=dot(c,vec3(.2126,.7152,.0722));
  c+=(h(floor(gl_FragCoord.xy/gsize))-.5)*grain*(1.-.6*y);
  gl_FragColor=vec4(c,1.);}`;
   const APS=[1.4,2,2.8,4,5.6,8,11,16,22], SHS=[1,1/2,1/4,1/8,1/15,1/30,1/60,1/125,1/250,1/500,1/1000,1/2000,1/4000];
   // how bright the scene is, as the exposure value a light meter would read at ISO 100
   const SCENES=[['auto','Auto (from the phone)',null],['sun','Bright sun',15],['cloud','Cloudy',13],['shade','Open shade',11],['in','Indoors, bright',8],['dim','Indoors, dim',6],['night','Street at night',4]];
-  let gl,U={},stream,raf,cur,first=true,facing='environment',last=0,phoneEV=null,set={ap:4,sh:7,scene:'cloud',warm:0,tint:0,grain:1};
+  let gl,U={},stream,raf,cur,first=true,facing='environment',last=0,phoneEV=null,spot=null,mt={off:0,range:0,at:0},adv=null,mcv,set={ap:4,sh:7,push:0,scene:'cloud',warm:0,tint:0,grain:1};
   const el=id=>document.getElementById(id);
   function init(){
     gl=el('lcv').getContext('webgl',{antialias:false,alpha:false,preserveDrawingBuffer:true}); if(!gl) throw new Error('This browser cannot draw the preview.');
@@ -804,7 +814,7 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
     gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
     const a=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
-    for(const n of ['cam','lut','fit','flip','ev','warm','tint','grain','gsize','t','N','blur','vig'])U[n]=gl.getUniformLocation(pr,n);
+    for(const n of ['cam','lut','fit','flip','ev','warm','tint','grain','gsize','t','N','blur','vig','con'])U[n]=gl.getUniformLocation(pr,n);
     const tex=unit=>{const x=gl.createTexture();gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,x);
       for(const [k,val] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,val)};
     tex(0);tex(1);gl.uniform1i(U.cam,0);gl.uniform1i(U.lut,1);gl.uniform1f(U.N,LUT.SIZE);
@@ -812,9 +822,56 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
   }
   const iso=()=>(film(cur.of||cur.id).iso)||100;
   const sceneEV=()=>{const v=SCENES.find(x=>x[0]===set.scene)[2];return v===null?(phoneEV===null?13:phoneEV):v};
-  // stops over (+) or under (-) what the film needs: the scene's light, the film's speed, and the aperture and time chosen
-  const error=()=>sceneEV()+Math.log2(iso()/100)-Math.log2(APS[set.ap]*APS[set.ap]/SHS[set.sh]);
-  function match(){const want=Math.log2(APS[set.ap]*APS[set.ap])-sceneEV()-Math.log2(iso()/100);let best=0;SHS.forEach((x,i)=>{if(Math.abs(Math.log2(x)-want)<Math.abs(Math.log2(SHS[best])-want))best=i});set.sh=best}
+  const base=()=>film(cur.of||cur.id), ei=()=>iso()*2**set.push;
+  // the light the meter reads: the whole picture, or the tapped spot against it
+  const meterEV=()=>sceneEV()+(spot?mt.off:0);
+  const setEV=(a,t)=>Math.log2(APS[a]*APS[a]/SHS[t]);
+  // stops over (+) or under (-) what the film needs: the light, the speed the film is rated at, and the aperture and time chosen
+  const error=()=>meterEV()+Math.log2(ei()/100)-setEV(set.ap,set.sh);
+  const shName=i=>SHS[i]>=1?SHS[i]+'s':'1/'+Math.round(1/SHS[i]);
+  // a sensible handheld setting for this light at a given push: f/8 if the shutter stays at 1/125 or faster, otherwise open up, down to f/2 and 1/60
+  function pick(push){
+    const need=meterEV()+Math.log2(iso()*2**push/100), near=a=>{const want=Math.log2(APS[a]*APS[a])-need;let b=0;SHS.forEach((x,i)=>{if(Math.abs(Math.log2(x)-want)<Math.abs(Math.log2(SHS[b])-want))b=i});return b};
+    let a=5; while(a<8&&setEV(a,10)<need-.5)a++;            // brighter than f/8 at 1/1000: stop down
+    while(a>1&&setEV(a,7)>need+.5)a--;                      // darker than 1/125: open up
+    const short=a===1?Math.max(0,setEV(1,6)-need):0; let t=near(a); if(a===1&&short<=.5)t=Math.max(t,6);
+    return {ap:a,sh:t,push,short};   // short: stops missing at f/2 and 1/60
+  }
+  function advise(){
+    const f=base(), ev=meterEV(), inst=/Instax|peel-apart|Instant/.test(f._rule), maxPush=inst?0:f.kind==='slide'?1:2, now=pick(set.push), box=pick(0);
+    const band=ev>=14?[25,200]:ev>=12?[100,400]:ev>=9?[200,800]:ev>=6?[800,3200]:[1600,6400];
+    const better=bagFilms().find(x=>x.id!==f.id&&x.iso>=band[0]&&x.iso<=band[1]);
+    const suits=ei()<band[0]||ei()>band[1]?` This light suits ISO ${band[0]} to ${band[1]} film${better?`: ${better.name} in your bag fits better`:''}.`:'';
+    const at=r=>`<b>f/${APS[r.ap]} at ${shName(r.sh)}</b>`;
+    let r=now, t;
+    if(now.short<=.5){
+      if(set.push&&box.short<=.5){r=box;t=`No need to push here: at box speed ${at(box)} works, with finer grain.`}
+      else t=`${at(now)}. `+(now.ap>=5?(ev>=14.5?'Bright sun: the Sunny 16 rule, f/16 at 1/ISO, gives the same exposure.':'Plenty of light, so a small aperture keeps more in focus.')
+        :now.sh<=6?'1/60 is about the slowest speed to hold by hand. Brace yourself.':'Less light, so the lens opens up to keep the shutter fast enough to hold by hand.')
+        +(set.push?` Meter the whole roll at ISO ${ei()} and ask the lab to push +${set.push}.`:'');
+    }else{
+      let p=set.push; while(p<maxPush&&pick(p).short>.5)p++;
+      r=pick(p);
+      if(r.short<=.5&&p>set.push)t=`Too dark for ISO ${ei()} by hand. <b>Push ${p} stop${p>1?'s':''}</b>: meter the whole roll at ISO ${iso()*2**p}, ${at(r)}, and ask the lab to push +${p}. Expect more contrast and grain.`;
+      else t=`Too dark to hold by hand${inst?'; instant film cannot be pushed':maxPush===1?'; slide film should not be pushed past one stop':', even pushed'}. Use a tripod or flash: ${at(r)}.`;
+    }
+    if(mt.range>=5.5&&f.kind==='slide')t+=` About ${Math.round(mt.range)} stops of contrast; slide film holds about 5, so tap the highlights and expose for them.`;
+    else if(mt.range>=6.5&&!spot)t+=' High contrast: tap the shadows to meter them. Negative film forgives extra light.';
+    return {t:t+suits,r};
+  }
+  // read the picture itself: how the tapped spot compares with the whole frame, and how many stops the scene spans
+  function measure(v){
+    const n=32; if(!mcv){mcv=document.createElement('canvas');mcv.width=mcv.height=n} const c=el('lcv'),ca=c.clientWidth/c.clientHeight,va=v.videoWidth/v.videoHeight;
+    const sw=ca<va?v.videoHeight*ca:v.videoWidth, sh=ca<va?v.videoHeight:v.videoWidth/ca, g=mcv.getContext('2d',{willReadFrequently:true});
+    g.drawImage(v,(v.videoWidth-sw)/2,(v.videoHeight-sh)/2,sw,sh,0,0,n,n);
+    const d=g.getImageData(0,0,n,n).data, L=new Float32Array(n*n); let sum=0;
+    for(let i=0;i<n*n;i++){const y=(.2126*d[i*4]+.7152*d[i*4+1]+.0722*d[i*4+2])/255;sum+=L[i]=Math.max(.002,y**2.2)}
+    let off=0; if(spot){const x=Math.round((facing==='user'?1-spot.x:spot.x)*(n-1)),y=Math.round(spot.y*(n-1));let a=0,k=0;
+      for(let j=Math.max(0,y-1);j<=Math.min(n-1,y+1);j++)for(let i=Math.max(0,x-1);i<=Math.min(n-1,x+1);i++){a+=L[j*n+i];k++}
+      off=Math.max(-4,Math.min(4,Math.log2(a/k/(sum/(n*n)))))}
+    const q=Array.from(L).sort((a,b)=>a-b), range=Math.log2(q[Math.floor(n*n*.97)]/q[Math.floor(n*n*.03)]);
+    if(Math.abs(off-mt.off)>.15||Math.abs(range-mt.range)>.5){mt.off=off;mt.range=range;sliders()}
+  }
   // Chrome on Android reports the exposure the phone itself chose, which says how bright the scene is. Other browsers do not.
   function readPhone(){
     const tr=stream&&stream.getVideoTracks()[0], g=tr&&tr.getSettings?tr.getSettings():{};
@@ -830,25 +887,29 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     el('lname').textContent=f.brand+' '+f.name; el('lseg').hidden=!twin;
     el('lseg').children[0].className=f.expired?'':'on'; el('lseg').children[1].className=f.expired?'on':'';
     el('lprev').style.visibility=el('lnext').style.visibility=b.length>1?'visible':'hidden';
-    el('liso').textContent='ISO '+iso()+' film';
     sliders();
   }
   const bagFilms=()=>bag.map(film).filter(f=>f&&LUT.hasLut(f));
   function sliders(){
     const g=cur.camera||{}, sign=x=>(x>0?'+':'')+x;
     el('lap').value=set.ap;el('lsh').value=set.sh;el('lwb').value=set.warm;el('ltint').value=set.tint;el('lgr').value=set.grain;
-    el('lapo').textContent='f/'+APS[set.ap];el('lsho').textContent=SHS[set.sh]>=1?SHS[set.sh]+'s':'1/'+Math.round(1/SHS[set.sh]);
+    el('lapo').textContent='f/'+APS[set.ap];el('lsho').textContent=shName(set.sh);
     el('lwbo').textContent=sign(Math.round(set.warm*20));el('ltinto').textContent=sign(Math.round(set.tint*20));
     el('lgro').textContent=set.grain===1?'film':set.grain===0?'off':'×'+set.grain.toFixed(1);
     if(!el('lscene').options.length||(phoneEV===null)===!!el('lscene').querySelector('[value=auto]'))
       el('lscene').innerHTML=SCENES.filter(x=>x[2]!==null||phoneEV!==null).map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');
     el('lscene').value=set.scene;
     const e=Math.round(error()*3)/3, m=el('lmet'); m.className=Math.abs(e)<.2?'':'off';
-    m.textContent=Math.abs(e)<.2?'Correct exposure':sign(+e.toFixed(1))+(e>0?' stops over':' stops under');
+    m.textContent=Math.abs(e)<.2?'Correct':sign(+e.toFixed(1))+(e>0?' over':' under');
+    el('lneedle').style.left=(50+Math.max(-3,Math.min(3,e))/6*100)+'%';
+    el('liso').textContent=`ISO ${ei()} · EV ${Math.round(meterEV())}${spot?' spot':''}`;
+    adv=advise(); el('ladv').innerHTML=adv.t; el('luse').hidden=adv.r.ap===set.ap&&adv.r.sh===set.sh&&adv.r.push===set.push;
+    [...el('lpush').children].forEach(b=>b.className=+b.dataset.lp===set.push?'on':'');
+    const sp=el('lspot'); sp.hidden=!spot; if(spot){sp.style.left=spot.x*100+'%';sp.style.top=spot.y*100+'%'}
     const N=APS[set.ap];
     gl.uniform1f(U.ev,Math.max(-6,Math.min(6,error())));gl.uniform1f(U.warm,set.warm);gl.uniform1f(U.tint,set.tint);
     gl.uniform1f(U.blur,.024*1.4/N);gl.uniform1f(U.vig,.45*(1.4/N)*(1.4/N));
-    gl.uniform1f(U.grain,(g.grain_intensity||0)*.022*set.grain);
+    gl.uniform1f(U.grain,(g.grain_intensity||0)*.022*set.grain*(1+.5*set.push));gl.uniform1f(U.con,1+.16*set.push);
     gl.uniform1f(U.gsize,({Small:1,Medium:1.6,Large:2.3}[g.grain_size]||1)*Math.min(devicePixelRatio||1,2));
   }
   function frame(now){
@@ -860,9 +921,11 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     // a slow shutter: each new frame is laid over the ones before, so movement smears
     const dt=Math.min(.1,(now-last)/1000||.033); last=now; gl.blendColor(0,0,0,Math.max(.06,Math.min(1,dt/SHS[set.sh])));
     if(set.scene==='auto'&&Math.floor(now/1000)!==Math.floor((now-dt*1000)/1000)){const was=phoneEV;readPhone();if(was!==phoneEV)sliders()}
+    if(now-mt.at>400){mt.at=now;try{measure(v)}catch(e){}}
     gl.activeTexture(gl.TEXTURE0);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,v);
     gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
   }
+  function use(){const r=advise().r;set.ap=r.ap;set.sh=r.sh;set.push=r.push}
   function stop(){cancelAnimationFrame(raf);if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;el('lvid').srcObject=null}
   async function start(){
     stop(); const m=el('lmsg'); m.hidden=true;
@@ -871,7 +934,7 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
       stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:facing,width:{ideal:1280},height:{ideal:720}}});
       if(el('live').hidden){stop();return}
       const v=el('lvid'); v.srcObject=stream; await v.play(); readPhone();
-      if(first){first=false;set.scene=phoneEV===null?'cloud':'auto';match()} else if(phoneEV===null&&set.scene==='auto')set.scene='cloud';
+      if(first){first=false;set.scene=phoneEV===null?'cloud':'auto';use()} else if(phoneEV===null&&set.scene==='auto')set.scene='cloud';
       sliders(); raf=requestAnimationFrame(frame);
     }catch(err){m.hidden=false;m.textContent=err.name==='NotAllowedError'?'Camera access was refused. Allow the camera for this page in the browser settings, then open the preview again.':err.name==='NotFoundError'?'No camera found on this device.':err.message}
   }
@@ -882,7 +945,9 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     expired(want){const id=want?(cur.expired?cur.id:cur.id+'-expired'):(cur.of||cur.id); if(film(id)) load(film(id))},
     step(d){const b=bagFilms(); if(!b.length) return; const base=cur.of||cur.id, i=b.findIndex(f=>(f.of||f.id)===base); load(b[(Math.max(i,0)+d+b.length)%b.length])},
     reset(){Object.assign(set,{warm:0,tint:0,grain:1}); sliders()},
-    match(){match(); sliders()},
+    use(){use(); sliders()},
+    push(n){set.push=n; sliders()},
+    spot(x,y){spot=x===null?null:{x,y}; mt.off=0; mt.at=0; sliders()},
     tab(k){el('lcam').hidden=k!=='cam';el('llight').hidden=k==='cam';for(const b of document.querySelectorAll('[data-lt]'))b.className=b.dataset.lt===k?'on':''},
     input(){Object.assign(set,{ap:+el('lap').value,sh:+el('lsh').value,scene:el('lscene').value||set.scene,warm:+el('lwb').value,tint:+el('ltint').value,grain:+el('lgr').value}); sliders()},
     pause(){if(!el('live').hidden){if(document.hidden)stop();else start()}},
@@ -892,6 +957,7 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
 document.getElementById('live').addEventListener('input',()=>live.input());
 document.getElementById('live').addEventListener('change',e=>{if(e.target.id==='lscene')live.input()});
 document.getElementById('live').addEventListener('contextmenu',e=>e.preventDefault());
+document.getElementById('lcv').addEventListener('click',e=>{const r=e.target.getBoundingClientRect();live.spot((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)});
 document.addEventListener('visibilitychange',()=>live.pause());
 function route(){
   if(live.on) live.close();
@@ -1007,7 +1073,9 @@ document.addEventListener('click',async e=>{
     if(t.id==='lprev'||t.id==='lnext'){live.step(t.id==='lnext'?1:-1);return}
     if(t.dataset.lx){live.expired(t.dataset.lx==='1');return}
     if(t.id==='lreset'){live.reset();return}
-    if(t.id==='lmatch'){live.match();return}
+    if(t.id==='luse'){live.use();return}
+    if(t.id==='lspot'){live.spot(null);return}
+    if(t.dataset.lp){live.push(+t.dataset.lp);return}
     if(t.dataset.lt){live.tab(t.dataset.lt);return}
     if(t.id==='dlgx'){dlg.close();return}
     if(t.id==='help'||t.id==='help2'){help();return}
