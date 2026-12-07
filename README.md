@@ -80,6 +80,10 @@ Drafts come from what the model knows about the film and the request text. It do
 
 Every film also comes in an expired version, which is not stored: `expired.py` derives it from the fresh recipe, by rules for each film type and maker (run `python3 expired.py` to see the count per rule). It imitates film long past its date and stored warm: lower contrast and colour, a cast that differs between shadows and highlights, more grain, and in LUTs a lifted black. Only the general behaviour is documented by makers; which cast a maker's film takes rests on photographers' reports, which often disagree.
 
+## The story and the tour
+
+Film Store opens with the story of why it was built, "The Art of Seeing Before Shooting", then asks which cameras you use and walks through five short lessons written for those cameras: the film shelf, the live preview, the camera bag, the roll, and leaving room for surprise. Each lesson says why that part exists, what it is for, how to use it, and the idea behind it. The story and the tour can be replayed from the dashboard ("Why Film Store exists") or from "How it works".
+
 ## Live preview
 
 A film's page has a Live preview button: it shows the device camera through that film's LUT, with a Fresh / Expired switch and arrows to step through the films in the camera bag. It is a viewfinder only. There is no shutter and nothing is recorded or saved.

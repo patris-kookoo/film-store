@@ -304,6 +304,12 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
 .ob .foot::before{content:"";display:block}
 .ob .foot .help{margin:0}.ob .foot .btn.primary{margin-left:auto;min-width:150px}
 .ob .body{padding-bottom:28px}
+.story p{font-size:17px;line-height:1.6;margin:0 0 14px}.story h3{margin-top:30px}
+.story blockquote,.pull{margin:18px 0;padding:4px 0 4px 16px;border-left:3px solid var(--accent);font:italic 500 19px/1.45 var(--sans)}
+.story blockquote span{display:block}.pull{margin-top:22px;color:var(--ink)}.pull small{display:block;margin-top:6px;font:600 12px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;font-style:normal;color:var(--mute)}
+.story .q{font:600 22px/1.3 var(--sans);margin:22px 0}
+.lesson p{margin:0 0 4px;line-height:1.5}.lesson ol{margin:0;padding-left:20px;line-height:1.5}.lesson li{margin-bottom:6px}.lesson h3{margin:22px 0 8px}.lesson .story p{font-size:16px}
+.epi{margin:0 0 12px;font:italic 500 15px/1.4 var(--sans);color:var(--mute)}
 .kitrow{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
 .kitrow .t{flex:1;min-width:0}.kitrow b{display:block;font-weight:600}.kitrow small{color:var(--mute);font-size:13px}
 .ob .tile{cursor:default}
@@ -323,6 +329,7 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
   <section id="home"></section>
   <section id="shelf" hidden>
     <div class="filters">
+      <p class="epi" style="margin:0">Choose a film before you leave the house. Get to know how it sees.</p>
       <input type="search" id="q" placeholder="Search films, brands or looks…" aria-label="Search films">
       <button class="fline" id="fline" aria-controls="fpanel"></button>
       <div id="fpanel" hidden></div>
@@ -496,29 +503,97 @@ function starter(c,subs){
   return out;
 }
 let ob=null;
-function onboard(){
+// ---- the story behind Film Store, in its maker's words, and a lesson for each part of the app
+const STORY=[[null,['Photography has been part of my life for as long as I can remember.','My father is a photographer, and growing up, there was always beautiful camera equipment around the house. At seven or eight years old, I started borrowing his cameras. He would load a roll of film into an Olympus OM-1, hand it to me, and give me a few simple instructions:',
+  ['rules'],
+  'That was my introduction to photography. No instant feedback, no digital screen, no opportunity to see whether I had captured what I imagined. Just a camera, a roll of film, a few rules, and the freedom to explore the world.','I fell in love with it. I have never really put a camera down since.',
+  'As technology evolved, so did my curiosity. My father was always exploring the latest photographic equipment, which gave me access to the early generations of digital cameras. I remember discovering those early Sony cameras, being able to manually focus, manipulate image settings, and experiment with how the camera interpreted the world.','Digital photography opened another dimension of creativity for me.',
+  'Over the years, through different cameras and systems, including Pentax, I eventually found myself returning to film. I fell in love with Ilford, expired film stocks, experimental emulsions, unpredictable colors, grain, and imperfections.','But more than anything, I fell in love with the process.',
+  'There was something magical about misplacing a roll of film, finding it years later, developing it, and suddenly reconnecting with a moment in my life that I had almost forgotten.','A photograph was no longer simply an image. It was a memory waiting to be rediscovered.']],
+ ['Rediscovering photography',['Recently, I started shooting more intentionally again with my Nikon Zf. It brought me back to the tactile experience of photography, to physical controls, deliberate decisions, and the pleasure of creating an image rather than simply capturing one.','It also made me think about my daughters, and how I could introduce them to photography the way my father introduced me.',
+  'Their world, however, is different from the one I grew up in. They have access to extraordinary digital tools, instant previews, and technologies that allow them to experiment in ways I never could at their age.','I began asking myself a question:','?What if we could use today’s technology to teach the philosophy of yesterday’s photography?',
+  'Not to replace film. Not to eliminate its unpredictability. Not to accelerate the development process.','But to enrich everything that happens before the shutter is released.']],
+ ['Learning to see in film',['That is where the idea for this app was born.','I wanted to create a living collection of photographic films. A space where photographers could discover different film stocks, build their own collections, explore their characteristics, understand their colors, and develop a relationship with each photographic medium.',
+  'Through digital tools and live previews, they could begin to understand how a particular film might interpret light, shadows, skin tones, landscapes, and everyday life.','Imagine choosing a roll of film before leaving the house. Understanding its character. Exploring its color palette. Looking at the world through its particular visual language.','Eventually, you no longer need the preview.','You begin to see the world in those colors with your own eyes.',
+  'You start recognizing light differently. You compose differently. You anticipate contrasts, textures, and emotions. You make creative decisions before taking the photograph.','The digital experience becomes an instrument of education and imagination, rather than simply a tool for correcting an image afterward.','And when the film is finally developed, there is still room for surprise.','That anticipation is part of the beauty.']],
+ ['From one generation to the next',['Ultimately, I am building this app for my daughters.','I want to give them what my father gave me: the curiosity to observe, the freedom to experiment, and the ability to express themselves through photography.','I want them to understand that photography is not only about what a camera can do, but about what they can see.',
+  'I also want to share that experience with my friends, fellow photographers, and anyone who finds joy in the deliberate process of making photographs.','This app is a meeting point between analog photography and digital innovation. Between knowledge and intuition. Between anticipation and discovery. Between the photography I inherited and the photography I hope to pass on.',
+  'My father gave me a camera, a roll of film, and a few simple instructions.','Today, I am building something that I hope will carry that same spirit into another generation.','Because photography begins long before we press the shutter.','It begins with the way we see.']]];
+const RULES='<blockquote><span>You can play with these controls.</span><span>Keep the needle in the middle.</span><span>Pay attention to what you put inside the frame.</span></blockquote>';
+const storyHTML=()=>STORY.map(([h,ps])=>(h?`<h3>${h}</h3>`:'')+ps.map(x=>Array.isArray(x)?RULES:x[0]==='?'?`<p class="q">${x.slice(1)}</p>`:`<p>${x}</p>`).join('')).join('');
+// the five lessons, worded for the cameras chosen
+function lessons(cams){
+  const one=cams[0], nm=one?nameOf(one):'your camera', each=fn=>cams.map(c=>fn(esc(nameOf(c)),tierOf(c),c)), n=S.fresh.length;
+  const fit=each((x,t)=>t==='full'?`Every film on the shelf works on the ${x}.`:t==='classic'?`On the ${x}, the black-and-white and special films load in the camera. The colour films need a newer body.`:t==='lut'?`On the ${x}, films load as LUT files and show while you shoot.`:`The ${x} cannot load a look from a file, so each film comes as a LUT file to apply when you edit, and as a live preview on your phone.`);
+  const after=each((x,t)=>t==='edit'?`With the ${x}, keep the phone beside you as the film's eye, then apply the same film when you edit.`:`Then load the same film in the ${x} and compare what you imagined with what you get.`);
+  const pack=cams.length?each((x,t,c)=>t==='full'||t==='classic'?`<b>${x}:</b> up to ${capOf(c)} films go on the memory card as Picture Controls, C-1 to C-${capOf(c)}. In the camera: ${LOAD}.${t==='classic'?' This bag is black and white.':''}`
+    :t==='lut'?`<b>${x}:</b> up to ${capOf(c)} films go on the card as LUT files. In the camera: ${LUTLOAD}.`:`<b>${x}:</b> the bag gives you LUT files. Shoot as usual and apply a film when you edit.`):['Set up a camera and its bag is prepared the way that camera loads a look.'];
+  return [
+   {tab:'The film shelf',q:'Imagine choosing a roll of film before leaving the house. Understanding its character.',t:'A living collection of film',
+    why:`Every film sees the world in its own way. The shelf holds ${n} of them, from films still made to films long gone, each in a fresh and an expired version, so you can get to know a film before you commit to it.`,
+    goal:'Not to know them all. To find the few you love, and learn how each one treats light, shadow, skin and colour.',
+    how:['Open <b>Films</b> and narrow the shelf by brand, type, speed, decade or look.','Open a film to read its character, see sample photos, and switch between Fresh and Expired.','Star the ones that speak to you. They become your own collection.',...fit],
+    idea:'<p>A film is not a filter you add afterwards. It is a decision you make first, and then live with.</p>'},
+   {tab:'Learning to see',q:'Eventually, you no longer need the preview. You begin to see the world in those colors with your own eyes.',t:'Look through a film before you shoot it',
+    why:'This is the heart of Film Store: today’s technology teaching yesterday’s photography. The live preview shows the world through a film on your phone, with the controls of a manual camera.',
+    goal:'To train your eye until you can predict what a film and an exposure will do, and put the phone away.',
+    how:['Open any film and tap <b>Live preview</b>.','Play with the aperture and the shutter, and keep the needle in the middle. The advice line explains each setting and says when a film needs pushing.','Tap the picture to meter the shadows or the highlights.','There is no shutter button, on purpose. The phone is for seeing. The photograph belongs to the camera.',...after,'With a film camera, it is your light meter and your rehearsal.'],
+    idea:'<p>Three instructions were enough to start a lifetime of photography:</p>'+RULES},
+   {tab:'The camera bag',q:'You make creative decisions before taking the photograph.',t:'Pack a few films, not all of them',
+    why:'A real bag holds a handful of rolls. Choosing them at home is the first creative decision of the day.',
+    goal:'To leave the house with a small set of films you know well, loaded and ready.',
+    how:['Add films to the bag from any film’s page.',...pack,'In <b>Camera bag</b>, prepare the package. It comes with a cheat sheet for the settings a file cannot carry, such as grain, white balance and ISO.'],
+    idea:`<p>Limits are a gift. With a few films instead of ${n}, you stop browsing and start looking.</p>`},
+   {tab:'The roll',q:'Just a camera, a roll of film, a few rules, and the freedom to explore the world.',t:'One film, a fixed number of frames',
+    why:'A roll is a commitment: one film for 12, 24 or 36 frames, with no switching until it is finished. That is how a film camera works, and it changes how you shoot.',
+    goal:'To make each frame count, and to stay with one film long enough to understand it.',
+    how:['Open a film and choose <b>Load as roll</b>, then pick 12, 24 or 36 frames.',`Shoot. On ${one?'the '+esc(nm):nm}, that film is the only look you use until the last frame.`,'Update the frame count as you go. The bag stays closed until the roll is finished.'],
+    idea:'<p>Pay attention to what you put inside the frame. When frames are few, you look longer before you press.</p>'},
+   {tab:'The surprise',q:'And when the film is finally developed, there is still room for surprise. That anticipation is part of the beauty.',t:'Leave room for surprise',
+    why:'Film Store is not here to replace film, remove its unpredictability, or speed up the wait. Its looks are starting points, and the expired versions exist because imperfection is part of the love.',
+    goal:'To enjoy the gap between what you imagined and what you got, and to learn from it.',
+    how:['Try the Expired version of a film you know.','Come back to the <b>Dashboard</b> for your roll, your favourites, and a film to discover each day.','Judge the results by eye and adjust. Nothing here has the last word.','Pass it on: open Film Store on a phone and hand it to someone you want to teach.'],
+    idea:'<p>My father gave me a camera, a roll of film, and a few simple instructions. This is my way of passing them on.</p><p>Photography begins long before we press the shutter. It begins with the way we see.</p>'}];
+}
+function onboard(tour){
   if(cam) bags[keyOf(cam)]=bag;
-  ob={step:0,kit:kit.map(c=>({...c})),subjects:[...prefs.subjects],mode:prefs.mode,brand:cam?cam.brand:'Nikon',first:!kit.length};
+  const first=!kit.length&&!tour;
+  ob={step:0,kit:kit.map(c=>({...c})),subjects:[...prefs.subjects],mode:prefs.mode,brand:cam?cam.brand:'Nikon',first,tour:!!tour,full:false,
+    flow:tour?['story','l0','l1','l2','l3','l4']:first?['story','cams','shoot','l0','l1','l2','l3','l4','bags']:['cams','shoot','bags']};
   $('#onb').hidden=false; $('main').inert=$('header').inert=true; document.body.style.overflow='hidden'; renderOnb();
 }
 function closeOnb(){ob=null;$('#onb').hidden=true;$('main').inert=$('header').inert=false;document.body.style.overflow=''}
 const obPlan=()=>ob.kit.map((c,i)=>{const had=(bags[keyOf(c)]||(!kit.length&&i===0?bag:[])).filter(id=>film(id)&&fitsOn(film(id),c)).slice(0,capOf(c));
   return {c,kept:had.length>0,ids:had.length?had:starter(c,ob.subjects)}});
 function renderOnb(){
-  const head=(i,t)=>`<div class="eyebrow"><span>Step ${i} of 3</span><i><b style="width:${Math.round(i*100/3)}%"></b></i><span>${t}</span></div>`;
+  const st=ob.flow[ob.step], last=ob.step===ob.flow.length-1;
+  const head=(i,t)=>`<div class="eyebrow"><span>${ob.step+1} of ${ob.flow.length}</span><i><b style="width:${Math.round((ob.step+1)*100/ob.flow.length)}%"></b></i><span>${t}</span></div>`;
   const chip=(attr,v,label,on)=>`<button class="chip ${on?'on':''}" data-${attr}="${esc(v)}" aria-pressed="${!!on}">${esc(label)}</button>`;
   const has=c=>ob.kit.some(x=>keyOf(x)===keyOf(c));
   let h, foot;
-  if(ob.step===0){
+  if(st==='story'){
+    h=`${head(0,'The story')}<div class="story"><h2 id="onbt">The Art of Seeing Before Shooting</h2><p class="sub">A story of photography, curiosity, and transmission.</p>
+      ${ob.full?storyHTML():`<p style="margin-top:18px">My father is a photographer. At seven or eight years old, I started borrowing his cameras. He would load a roll of film into an Olympus OM-1, hand it to me, and give me a few simple instructions:</p>${RULES}
+      <p>No instant feedback, no digital screen. Just a camera, a roll of film, a few rules, and the freedom to explore the world. I have never really put a camera down since.</p>
+      <p>Now I want to give my daughters what my father gave me. So I began asking myself a question:</p><p class="q">What if we could use today’s technology to teach the philosophy of yesterday’s photography?</p>
+      <p>Not to replace film, but to enrich everything that happens before the shutter is released. That is where the idea for this app was born.</p>
+      <button class="help" id="ofull" style="margin:0">Read the whole story</button>`}</div>`;
+    foot=`<button class="help" id="oskip">${ob.tour?'Close':'Skip for now'}</button><button class="btn primary" id="onext">${ob.tour?'Take the tour':'Begin'}</button>`;
+  }else if(st[0]==='l'){
+    const L=lessons(ob.kit)[+st[1]];
+    h=`${head(0,L.tab)}<div class="lesson"><p class="pull">${L.q}<small>From the story</small></p><h2 id="onbt">${L.t}</h2>
+      <h3>Why it is here</h3><p>${L.why}</p><h3>The goal</h3><p>${L.goal}</p><h3>How to</h3><ol>${L.how.map(x=>`<li>${x}</li>`).join('')}</ol><h3>The idea behind it</h3><div class="story">${L.idea}</div></div>`;
+    foot=`<button class="btn" id="oback">Back</button>${!ob.tour&&!last?'<button class="help" id="ojump">Skip the tour</button>':''}<button class="btn primary" id="${last?'oskip':'onext'}">${last?'Done':'Continue'}</button>`;
+  }else if(st==='cams'){
     const C=CAMS[ob.brand];
-    h=`${head(1,'Cameras')}<h2 id="onbt">Which cameras do you shoot with?</h2><p class="sub">Choose every camera you use. Each one gets its own bag, set up for the way that camera loads a look.</p>
+    h=`${head(1,'Your cameras')}<h2 id="onbt">Which cameras do you shoot with?</h2><p class="sub">Choose every camera you use. Each one gets its own bag, set up for the way that camera loads a look, and the tour that follows is written for them.</p>
       <h3>Brand</h3><div class="chips">${Object.keys(CAMS).map(b=>chip('obrand',b,b,b===ob.brand)).join('')}</div>
       <h3>Model</h3>${C.models?`<div class="chips">${Object.keys(C.models).map(m=>chip('omodel',m,m,has({brand:ob.brand,model:m}))).join('')}</div>`
         :`<div class="row"><input type="search" id="omodel" aria-label="Model" placeholder="Model (optional)" maxlength="40" style="flex:1;min-width:160px"><button class="btn" id="oadd">Add camera</button></div>
           <div class="note">${C.how} Film Store gives you each film as a LUT file instead, to apply when you edit.</div>`}
       <h3>Your cameras</h3>${ob.kit.length?ob.kit.map(c=>`<div class="kitrow"><span class="t"><b>${esc(nameOf(c))}</b><small>${PROTO[tierOf(c)]}</small></span><button class="x" data-orm="${esc(keyOf(c))}" aria-label="Remove ${esc(nameOf(c))}">×</button></div>`).join(''):'<p class="sub">None yet. Pick a model above.</p>'}`;
-    foot=`<button class="help" id="oskip">${ob.first?'Skip for now':'Cancel'}</button><button class="btn primary" id="onext" ${ob.kit.length?'':'disabled'}>Continue</button>`;
-  }else if(ob.step===1){
+    foot=`${ob.first?'<button class="btn" id="oback">Back</button>':''}<button class="help" id="oskip">${ob.first?'Skip for now':'Cancel'}</button><button class="btn primary" id="onext" ${ob.kit.length?'':'disabled'}>Continue</button>`;
+  }else if(st==='shoot'){
     h=`${head(2,'Your shooting')}<h2 id="onbt">What do you shoot?</h2><p class="sub">Film Store uses this to put a starter set of films in each bag. You can change every film later.</p>
       <h3>Subjects · choose any</h3><div class="chips">${Object.entries(SUBJ).map(([k,v])=>chip('osub',k,v[0],ob.subjects.includes(k))).join('')}</div>
       <h3>How do you finish your photos?</h3><div class="chips">${Object.entries(MODES).map(([k,v])=>chip('omode',k,v,ob.mode===k)).join('')}</div>
@@ -616,7 +691,7 @@ function renderHome(){
     ...['Brown & Black skin tones','Class of 1984','Cinema'].map(c=>['col',c,c,n(x=>x.collections.includes(c))]),
     ...(tier()==='classic'?[['col','@fits','Works on my camera',n(fits)]]:[]),['col','@current','Still made',n(x=>x.status==='current')],['col','@discontinued','Discontinued',n(x=>x.status==='discontinued')]].filter(b=>b[3]);
   $('#home').innerHTML=`<div class="dash">
-    ${fresh&&cam?`<div class="panel"><h2>Start here</h2><p class="sub">Film Store turns classic film stocks into looks for your camera. Three steps:</p>
+    ${fresh&&cam?`<div class="panel"><h2>Start here</h2><p class="sub">Photography begins long before we press the shutter. Film Store is for that part: choosing a film, learning how it sees, and loading it in your camera. Three steps:</p>
       <ol class="steps"><li><b>Pick films.</b> Browse the catalog and star the ones you like.</li><li><b>Fill the camera bag</b> with up to ${cap()}, or load a single film as a roll.</li><li><b>Prepare the card</b> and load the looks in the camera.</li></ol>
       <div class="row"><button class="btn primary" data-go="#/films">Browse the films</button><button class="btn" id="help2">How it works</button></div></div>`:''}
     ${camPanel()}
@@ -632,6 +707,7 @@ function renderHome(){
     <div class="panel"><h2>Favourites<small>${favs.length||''}</small>${more('#/films','All films')}</h2>
       ${favs.length?`<div class="tiles">${favs.map(tile).join('')}</div>`:'<p class="sub">Star a film with ☆ and it shows up here.</p>'}</div>
     ${deck.length?`<div class="panel"><h2>Discover<small>today's pick</small></h2><p class="sub hint">Swipe sideways to look through them. Slide a film up, or tap ☆, to add it to your favourites.</p><div class="deck" id="deck">${deck.map(card).join('')}</div></div>`:''}
+    <div class="panel"><h2>Why Film Store exists</h2><p class="pull" style="margin:10px 0 14px">What if we could use today’s technology to teach the philosophy of yesterday’s photography?</p><div class="row"><button class="btn" id="story">Read the story</button><button class="btn" id="tour">Take the tour</button></div></div>
     ${seen.length?`<div class="panel"><h2>Recently viewed</h2><div class="tiles">${seen.map(tile).join('')}</div></div>`:''}
     <div class="panel c6"><h2>Browse<small>${S.fresh.length} films</small></h2><div class="browse">${browse.map(([k,v,l,c])=>`<button data-browse="${k}" data-v="${esc(v)}">${esc(l)}<small>${c}</small></button>`).join('')}</div></div>
     <div class="panel c6"><h2>Your shooting</h2>
@@ -714,7 +790,7 @@ function renderRoll(){
       <button class="btn primary" id="loadroll">Load roll</button></div>`;
   }
   if(S.history.length) h+=`<div class="panel"><h2>Rolls shot</h2><div class="hist">${S.history.map(x=>{const f=film(x.film);return `<div>${new Date(x.ended_at*1000).toLocaleDateString()} · ${f?esc(f.brand+' '+f.name):esc(x.film)} · ${x.shot}/${x.frames} · ${esc(x.how)}</div>`}).join('')}</div></div>`;
-  el.innerHTML=h;
+  el.innerHTML='<p class="epi">One film, a fixed number of frames. Pay attention to what you put inside the frame.</p>'+h;
 }
 
 function renderBag(){
@@ -724,7 +800,7 @@ function renderBag(){
             :`<div class="slot"><span class="n">${slotName(i)}</span><span class="t"><small>Empty</small></span></div>`}
   const lutable=bag.map(film).filter(f=>f&&LUT.hasLut(f)).length;
   const names=Object.keys(S.loadouts);
-  el.innerHTML=`<div class="panel">${camTabs()}<h2>Camera bag${cam?' · '+esc(camName()):''}</h2>
+  el.innerHTML=`<p class="epi">A few films you know well, chosen before you go.</p><div class="panel">${camTabs()}<h2>Camera bag${cam?' · '+esc(camName()):''}</h2>
     ${cam?`<div class="proto"><span class="tag">${PROTO[tier()]}</span><span>${bag.length} of ${cap()}</span></div>`:''}
     <p class="sub">${usesLut()?`Pick up to ${cap()} films from the Films list, then download their LUT files.`:esc(cam?'The '+camName():'The camera')+` holds ${cap()} custom looks at a time. Pick films from the Films list, then prepare the card.`}${cap()>shown()?` Room for ${cap()-bag.length} more.`:''}</p>
     ${bag.map(film).some(f=>f&&!fits(f))?`<div class="note warn">Some films in the bag do not work ${usesLut()?'as LUTs':'on the '+esc(camName())}: ${esc(bag.map(film).filter(f=>f&&!fits(f)).map(f=>f.name).join(', '))}. Remove them to continue.</div>`:''}
@@ -1019,7 +1095,7 @@ function sheet(title,body,actions,close){
 }
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 function help(){
-  sheet('How Film Store works',`<ol class="steps">
+  sheet('How Film Store works',`<p class="sub">Film Store is about what happens before the shutter: choosing a film and learning how it sees. <button class="help" id="tour" style="padding:0">Take the tour</button> · <button class="help" id="story" style="padding:0">Read the story</button></p><ol class="steps">
     <li><b>Pick films.</b> Open a film to see sample photos and its recipe. Add up to ${cap()} to the camera bag, or load a single one as a roll.</li>
     <li><b>Put them on the memory card.</b> In Camera bag, choose Prepare package. ${S.web?(S.can_write?'This browser can write the files straight to the card; you can also download them as a zip.':'The files download as a zip that you unpack and copy to the card, with a card reader if you are on a phone.'):'On a computer the files go straight to the card or into a folder. On a phone they download as a zip that you copy with a card reader.'}</li>
     <li><b>Load them in the camera.</b> ${LOAD}. Grain, white balance and ISO are set by hand; the cheat sheet that comes with every package lists them.</li></ol>
@@ -1079,6 +1155,7 @@ document.addEventListener('click',async e=>{
     if(t.dataset.lt){live.tab(t.dataset.lt);return}
     if(t.id==='dlgx'){dlg.close();return}
     if(t.id==='help'||t.id==='help2'){help();return}
+    if(t.id==='tour'||t.id==='story'){if(dlg.open)dlg.close();onboard(true);if(t.id==='story'){ob.full=true;renderOnb()}return}
     if(t.id==='cam'||t.id==='cam2'){camSheet();return}
     if(t.id==='lutagain'&&lastLut){lutPackage(lastLut.title,lastLut.ids,lastLut.frames,lastLut.t);return}
     if(t.dataset.lut){const f=film(t.dataset.lut);LUT.save(new TextEncoder().encode(LUT.cube(f)),LUT.names([f])[f.id]+'.cube','text/plain');toast('LUT downloaded.');return}
@@ -1101,6 +1178,8 @@ document.addEventListener('click',async e=>{
       if(t.id==='onext'){ob.step++;renderOnb();$('#onb').scrollTop=0;return}
       if(t.id==='oback'){ob.step--;renderOnb();$('#onb').scrollTop=0;return}
       if(t.id==='oskip'){store.set('onboarded','1');closeOnb();return}
+      if(t.id==='ofull'){ob.full=true;renderOnb();return}
+      if(t.id==='ojump'){ob.step=ob.flow.indexOf('bags');renderOnb();$('#onb').scrollTop=0;return}
       if(t.id==='odone'){finishOnb();return}
       return;
     }
