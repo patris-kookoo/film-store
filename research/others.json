@@ -1,0 +1,5841 @@
+[
+ {
+  "name": "Sakura Natural Color",
+  "brand": "Konica",
+  "kind": "slide",
+  "iso": 16,
+  "status": "discontinued",
+  "years": "1941-1950s",
+  "look": "Japan's first colour film, Kodachrome-type: dense, warm, faded-postcard colour with coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 12 · Midtones 25° 8 · Shadows 15° 8 · Balance +10",
+   "color_blender": "Red hue +3, chroma +4, brightness -4 · Green hue -6, chroma -16, brightness -2 · Blue hue -4, chroma -16 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 16; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Existence and dates from a Konica engineer's history paper (announced 1940, sold June 1941, DIN 13, improved 1948). No period look review found; recipe is a generic early-1940s subtractive reversal look.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja"
+  ]
+ },
+ {
+  "name": "Sakuracolor N100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1967-1974",
+  "look": "Late-60s Japanese print colour: warm, reddish, soft and a little faded (incl. 1971 Now Color version)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 14 · Midtones 30° 10 · Shadows 15° 10 · Balance +15",
+   "color_blender": "Red hue +2, chroma +4, brightness -2 · Orange brightness +2 · Green hue -6, chroma -14 · Blue hue -4, chroma -14, brightness +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Dates from Konica history paper (first masked Sakuracolor 1967). Look inferred from era and brand character; no review found.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sakuracolor II",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1974-1983",
+  "look": "1970s Sakura snapshot colour: warm reds and pinks, gentle contrast, greens held back",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 12 · Midtones 28° 8 · Shadows 10° 8 · Balance +10",
+   "color_blender": "Red hue +2, chroma +6, brightness -2 · Orange chroma +2, brightness +2 · Green hue -6, chroma -12 · Blue hue -4, chroma -12, brightness +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "C-41 Sakuracolor II N-100. Look inferred from era and brand character.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sakuracolor 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1977-1984",
+  "look": "Sakura's first 400-speed print film: warm, reddish and plainly grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 10 · Midtones 28° 8 · Shadows 10° 8 · Balance +10",
+   "color_blender": "Red hue +2, chroma +4, brightness -2 · Orange brightness +2 · Green hue -6, chroma -14 · Blue hue -4, chroma -14, brightness +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "1977 per Konica history paper (Wikipedia says c.1976).",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sakuracolor SR 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1983-1986",
+  "look": "Early-80s Sakura colour: clean, warm reds, mild contrast (also Konica SR 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 30° 6 · Shadows 15° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2, brightness +2 · Green hue -4, chroma -8 · Blue hue -3, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Dates from Konica history paper (Japan launch years). No period look review found; recipe follows the brand's warm-red character and the era.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sakuracolor SR 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1983-1986",
+  "look": "Early-80s all-round Sakura colour, warm with rosy skin and soft greens (also Konica SR 200)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 30° 6 · Shadows 15° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2, brightness +2 · Green hue -4, chroma -8 · Blue hue -3, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Dates from Konica history paper (Japan launch years). No period look review found; recipe follows the brand's warm-red character and the era.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sakuracolor SR 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1984-1987",
+  "look": "Warm, slightly rosy 1980s flash-and-indoor colour with visible grain (also Konica SR 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 9 · Midtones 30° 6 · Shadows 15° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Orange brightness +2 · Green hue -4, chroma -10 · Blue hue -3, chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Dates from Konica history paper (Japan launch years). No period look review found; recipe follows the brand's warm-red character and the era.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sakuracolor SR 1600",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "1985-1987",
+  "look": "Mid-80s ultra-fast print film: coarse grain, thin muted colour, warm cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 30° 6 · Shadows 15° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +2 · Orange chroma -2, brightness +2 · Green hue -4, chroma -12 · Blue hue -3, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "Dates from Konica history paper (Japan launch years). No period look review found; recipe follows the brand's warm-red character and the era.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "SR-V 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1986-1989",
+  "look": "Late-80s Konica colour: brighter and cleaner than SR, warm with firm reds",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 9 · Midtones 32° 5 · Shadows 20° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +8 · Orange chroma +3, brightness +2 · Green hue -3, chroma -6 · Blue hue -3, chroma -6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Also sold as Sakuracolor SR-V until the 1987 brand change. Look inferred; no review found.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "SR-V 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1986-1989",
+  "look": "Late-80s Konica all-rounder, warm and fairly vivid with rosy skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 9 · Midtones 32° 6 · Shadows 20° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +1, brightness +2 · Green hue -3, chroma -8 · Blue hue -3, chroma -8, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Also sold as Sakuracolor SR-V until the 1987 brand change. Look inferred; no review found.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "SR-V 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1986-1989",
+  "look": "Late-80s Konica 400: warm, moderately saturated, clearly grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 9 · Midtones 32° 6 · Shadows 20° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +1, brightness +2 · Green hue -3, chroma -8 · Blue hue -3, chroma -8, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Also sold as Sakuracolor SR-V until the 1987 brand change. Look inferred; no review found.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "SR-V 3200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 3200,
+  "status": "discontinued",
+  "years": "1987-1989",
+  "look": "First ISO 3200 colour print film: huge grain, washed warm colour, weak blacks (GX3200 in Japan)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 30° 5 · Shadows 250° 5 · Balance 0",
+   "color_blender": "Red hue +2 · Orange chroma -5, brightness +2 · Green hue -3, chroma -14 · Blue hue -3, chroma -14, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 3200",
+   "nr": "Low"
+  },
+  "note": "Identity of export SR-V 3200 with Japanese GX3200 is an inference from both appearing in 1987.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Konica Color GX 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1987-1989",
+  "look": "First film under the Konica Color name in Japan: crisp, warm, lively reds and blues (GX II from 1989)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 8 · Midtones 30° 4 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +8 · Orange chroma +2, brightness +2 · Green hue -2, chroma -4 · Blue hue -2, chroma +4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Japan-market line (GX100/200/400/3200, soft-gradation GX100M). Look inferred.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja"
+  ]
+ },
+ {
+  "name": "SR-G 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1989-1994",
+  "look": "Around-1990 Konica print colour: neutral-warm, clean, strong reds",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 7 · Midtones 35° 4 · Shadows 300° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +8 · Orange chroma +2, brightness +2 · Green hue -2, chroma -4 · Blue hue -2, chroma -4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Export line 1989-c.1994. Look inferred; no detailed review found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "SR-G 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1989-1994",
+  "look": "Around-1990 general-purpose Konica colour, neutral-warm with pinkish skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 7 · Midtones 35° 5 · Shadows 300° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange brightness +2 · Green hue -2, chroma -6 · Blue hue -2, chroma -6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Export line 1989-c.1994. Look inferred; no detailed review found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "SR-G 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1989-1994",
+  "look": "Around-1990 Konica 400: neutral-warm, a touch muted, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 7 · Midtones 35° 5 · Shadows 300° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange brightness +2 · Green hue -2, chroma -6 · Blue hue -2, chroma -6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Export line 1989-c.1994. Look inferred; no detailed review found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "SR-G 3200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 3200,
+  "status": "discontinued",
+  "years": "1989-1990s",
+  "look": "ISO 3200 print film: very coarse grain, soft low-saturation colour, greyish shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 30° 4 · Shadows 260° 6 · Balance 0",
+   "color_blender": "Red hue +2 · Orange chroma -6, brightness +2 · Green hue -2, chroma -12 · Blue hue -2, chroma -12, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 3200",
+   "nr": "Low"
+  },
+  "note": "Datasheet-derived table lists Konica 3200 (SRG) as very coarse (RMS 9).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "SR-G 160 Professional",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1989-1990s",
+  "look": "Portrait and wedding negative film: low contrast, gentle saturation, pinkish-warm skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 30° 6 · Shadows 300° 3 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -2, brightness +4 · Green hue -4, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "120/220 professional stock; look inferred from its portrait positioning.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Super DD 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990-1993",
+  "look": "1990 Konica consumer film sold on punch: bright, saturated primaries, warm balance",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 35° 4 · Shadows 230° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +10 · Orange chroma +4 · Green chroma +2 · Blue hue -2, chroma +6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Existence/year from Konica history paper. Vivid look is an inference from the product positioning; end year approximate.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Super DD 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1990-1993",
+  "look": "Punchy early-90s holiday colour, saturated reds and blues, warm skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 35° 4 · Shadows 230° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +10 · Orange chroma +4 · Green chroma +2 · Blue hue -2, chroma +6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Existence/year from Konica history paper. Vivid look is an inference from the product positioning; end year approximate.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Super DD 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1990-1993",
+  "look": "Early-90s vivid 400: bold colour, firm contrast, noticeable grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 35° 4 · Shadows 230° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +8 · Orange chroma +2 · Blue hue -2, chroma +4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Existence/year from Konica history paper. Vivid look is an inference from the product positioning; end year approximate.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Super SR 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1991-1997",
+  "look": "Early-90s Konica drugstore colour: clean, neutral-warm, pink-leaning skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 7 · Midtones 330° 3 · Shadows 300° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +8 · Orange chroma +2, brightness +2 · Green hue -2, chroma -2 · Blue hue -2, chroma -2, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Export line; widely rebadged for store brands. Look inferred from later VX, which users describe as muted with a magenta lean.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Super SR 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1991-1997",
+  "look": "Early-90s Konica all-rounder: easygoing warm colour with rosy reds",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 7 · Midtones 330° 4 · Shadows 300° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange brightness +2 · Green hue -2, chroma -4 · Blue hue -2, chroma -4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Export line; widely rebadged for store brands. Look inferred from later VX, which users describe as muted with a magenta lean.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Super SR 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1991-1997",
+  "look": "Early-90s Konica 400: warm, slightly magenta, modest grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 7 · Midtones 330° 4 · Shadows 300° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange brightness +2 · Green hue -2, chroma -4 · Blue hue -2, chroma -4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Export line; widely rebadged for store brands. Look inferred from later VX, which users describe as muted with a magenta lean.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Super XG 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1993-1996",
+  "look": "Mid-90s fine-grain Konica colour: smooth, neutral-warm, natural saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 6 · Midtones 330° 3 · Shadows 290° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2, brightness +2 · Green hue -2, chroma -2 · Blue hue -2, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Super XG export line 1993-c.1996; XG400 launched in Japan 1992. Look inferred.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Super XG 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1993-1996",
+  "look": "Mid-90s Konica 400 (XG400 in Japan): natural colour, soft magenta lean, fine grain for speed",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 6 · Midtones 330° 3 · Shadows 290° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Orange brightness +2 · Green hue -2, chroma -4 · Blue hue -2, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Super XG export line 1993-c.1996; XG400 launched in Japan 1992. Look inferred.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "JX 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1996-1999",
+  "look": "Late-90s Japanese-market Konica 400: bright, clean everyday colour with mild magenta warmth",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 6 · Midtones 335° 3 · Shadows 280° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2, brightness +2 · Blue hue -2, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "JX100/JX400 (1996) and JX200M (1997) were Japan-market names, roughly parallel to export VX. Look inferred; end year approximate.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja"
+  ]
+ },
+ {
+  "name": "VX 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1994-1999",
+  "look": "Budget 90s Konica: muted, less bite than Fuji, soft contrast, faint magenta cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 320° 4 · Shadows 300° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -4, brightness +2 · Yellow chroma -4 · Green hue -2, chroma -8 · Blue hue -2, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Look from user reviews of (often expired) VX200/VX400: muted, lower saturation than Superia, some magenta cast.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://casualphotophile.com/2019/08/27/konica-vx200-film/"
+  ]
+ },
+ {
+  "name": "VX 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1994-1999",
+  "look": "Muted, slightly magenta consumer colour with gentle contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 320° 4 · Shadows 300° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -4, brightness +2 · Yellow chroma -4 · Green hue -2, chroma -8 · Blue hue -2, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Look from user reviews of (often expired) VX200/VX400: muted, lower saturation than Superia, some magenta cast.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://casualphotophile.com/2019/08/27/konica-vx200-film/"
+  ]
+ },
+ {
+  "name": "VX 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1994-1999",
+  "look": "Muted 90s 400-speed colour with magenta lean; crunchy grain (also VX Super budget line)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 320° 5 · Shadows 300° 6 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -6, brightness +2 · Yellow chroma -6 · Green hue -2, chroma -10 · Blue hue -2, chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Look from user reviews of (often expired) VX200/VX400: muted, lower saturation than Superia, some magenta cast.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://casualphotophile.com/2019/08/27/konica-vx200-film/"
+  ]
+ },
+ {
+  "name": "Centuria 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1999-2002",
+  "look": "Vivid turn-of-the-century Konica: saturated, warm orange-leaning pastels, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 9 · Midtones 30° 5 · Shadows 25° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +8 · Orange hue +4, chroma +8, brightness +2 · Yellow hue -4, chroma +4 · Green chroma +4 · Blue hue -2, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Look from user reports (Centuria 200 'Velvia-like', 'saturated orangey pastel') and Konica technical report (skin-tone aim for 400/800).",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://pages.cs.wisc.edu/~bolo/photo/film.html",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2001/pdf/02.pdf"
+  ]
+ },
+ {
+  "name": "Centuria 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1999-2002",
+  "look": "Very saturated for a print film, orangey-warm pastel palette, slightly grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 9 · Midtones 30° 6 · Shadows 25° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange hue +4, chroma +6, brightness +2 · Yellow hue -4, chroma +2 · Green chroma +2 · Blue hue -2, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Look from user reports (Centuria 200 'Velvia-like', 'saturated orangey pastel') and Konica technical report (skin-tone aim for 400/800).",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://pages.cs.wisc.edu/~bolo/photo/film.html",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2001/pdf/02.pdf"
+  ]
+ },
+ {
+  "name": "Centuria 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1999-2002",
+  "look": "Bright warm colour built around flattering skin tones, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 9 · Midtones 30° 6 · Shadows 25° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange hue +4, chroma +6, brightness +2 · Yellow hue -4, chroma +2 · Green chroma +2 · Blue hue -2, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Look from user reports (Centuria 200 'Velvia-like', 'saturated orangey pastel') and Konica technical report (skin-tone aim for 400/800).",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://pages.cs.wisc.edu/~bolo/photo/film.html",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2001/pdf/02.pdf"
+  ]
+ },
+ {
+  "name": "Centuria 800",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1999-2002",
+  "look": "Fast zoom-compact film: warm, fairly saturated, soft contrast, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 9 · Midtones 30° 7 · Shadows 25° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Orange hue +4, chroma +4, brightness +2 · Yellow hue -4 · Blue hue -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Look from user reports (Centuria 200 'Velvia-like', 'saturated orangey pastel') and Konica technical report (skin-tone aim for 400/800).",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://pages.cs.wisc.edu/~bolo/photo/film.html",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2001/pdf/02.pdf"
+  ]
+ },
+ {
+  "name": "Centuria Super 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2002-2007",
+  "look": "Konica's last consumer generation: fine grain, clean warm colour, lively but not garish",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 8 · Midtones 32° 4 · Shadows 20° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange hue +2, chroma +4, brightness +2 · Green chroma +2 · Blue hue -2, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Launched March 2002 (EISA film of the year 2002-03); later boxes Konica Minolta, and DNP Centuria to c.2009. Look from Konica technical report and user reports.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2003/pdf/01.pdf",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Centuria Super 200",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2002-2007",
+  "look": "Clean, warm, moderately vivid everyday colour with smooth grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 8 · Midtones 32° 4 · Shadows 20° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange hue +2, chroma +4, brightness +2 · Green chroma +2 · Blue hue -2, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Launched March 2002 (EISA film of the year 2002-03); later boxes Konica Minolta, and DNP Centuria to c.2009. Look from Konica technical report and user reports.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2003/pdf/01.pdf",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Centuria Super 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2002-2007",
+  "look": "Fine-grained 400 with warm, natural colour, less vivid than Fuji",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 8 · Midtones 32° 4 · Shadows 20° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange hue +2, chroma +4, brightness +2 · Green chroma +2 · Blue hue -2, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Launched March 2002 (EISA film of the year 2002-03); later boxes Konica Minolta, and DNP Centuria to c.2009. Look from Konica technical report and user reports.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2003/pdf/01.pdf",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Centuria Super 800",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "2002-2007",
+  "look": "Fast warm colour film with soft contrast and controlled grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 8 · Midtones 32° 5 · Shadows 20° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Orange hue +2, chroma +2, brightness +2 · Blue hue -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Launched March 2002 (EISA film of the year 2002-03); later boxes Konica Minolta, and DNP Centuria to c.2009. Look from Konica technical report and user reports.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2003/pdf/01.pdf",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Centuria Super 1600",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "2002-2007",
+  "look": "ISO 1600 with unusually tidy grain for its speed; warm, slightly muted colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 8 · Midtones 32° 6 · Shadows 20° 4 · Balance 0",
+   "color_blender": "Red hue +2, chroma +2 · Orange hue +2, brightness +2 · Green chroma -2 · Blue hue -2, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "Launched March 2002 (EISA film of the year 2002-03); later boxes Konica Minolta, and DNP Centuria to c.2009. Look from Konica technical report and user reports.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2003/pdf/01.pdf",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Impresa 50",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1991-2000s",
+  "look": "Ultra-fine-grain negative film: neutral, moderate saturation, smooth tones, slightly cool in overcast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 3 · Midtones 0° 0 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -2 · Green chroma -4 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Look from user reviews: very fine grain (RMS under 4), neutral cast, moderate saturation, muddy in overcast, so-so skin.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://pages.cs.wisc.edu/~bolo/photo/film.html",
+   "https://quirkyguywithacamera.blogspot.com/2016/07/fun-with-film-konica-impresa-50.html"
+  ]
+ },
+ {
+  "name": "Impresa 100",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Professional general-purpose negative: accurate colour, natural skin, smooth gradation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 30° 3 · Shadows 220° 3 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange brightness +2 · Green hue -2, chroma -4 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Listed on Wikipedia; look is the maker's positioning only. Dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pro 160",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1990s-2006",
+  "look": "Konica's portrait film: low contrast, soft saturation, pink-warm skin, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 25° 6 · Shadows 300° 3 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -2, brightness +4 · Green hue -4, chroma -10 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Konica Color Professional 160; datasheet: fine grain, lower contrast than Centuria.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Centuria Pro 400",
+  "brand": "Konica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2000-2007",
+  "look": "Fast portrait and wedding film: soft contrast, natural warm skin, restrained colour (also Pro 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 28° 5 · Shadows 290° 4 · Balance 0",
+   "color_blender": "Red chroma -2 · Orange brightness +4 · Green hue -4, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5 M0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Konica Color Professional 400 / Centuria Pro 400. No detailed review found; recipe follows Pro 160.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Sakuracolor R-100",
+  "brand": "Konica",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1966-1976",
+  "look": "1960s-70s Japanese slide film: warm, reddish, fairly contrasty with soft detail",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 8 · Midtones 15° 6 · Shadows 350° 8 · Balance 0",
+   "color_blender": "Red hue +2, chroma +8, brightness -4 · Green hue -4, chroma -10 · Blue chroma -6, brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Sakura Color Reversal 100 (1966) per Konica history paper; Wikipedia lists Sakuracolor R-100 (E-4) to 1972. Look inferred.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sakurachrome R-100",
+  "brand": "Konica",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1976-1987",
+  "look": "Sakura's E-6 era slide film: warm-neutral, moderate saturation, medium grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 0° 0 · Shadows 330° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6, brightness -2 · Green hue -2, chroma -6 · Blue chroma +2, brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "1976 per Konica history paper; E-6 version c.1983-86 per Wikipedia. Look inferred.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Konica Chrome R-100",
+  "brand": "Konica",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1987-2000",
+  "look": "Unshowy 90s slide film: natural colour, medium contrast and medium grain, slightly warm",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 300° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6, brightness -2 · Green chroma +2, brightness -2 · Blue chroma +4, brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Konica Chrome RD-100 (1987) then R-100 KS (1990). Datasheet table gives RMS 11. End year approximate (replaced by Sinbi 2001).",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.cacreeks.com/films.htm"
+  ]
+ },
+ {
+  "name": "Konica Chrome R-50",
+  "brand": "Konica",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1990-1990s",
+  "look": "Fine-grain Konica slide film: clean, natural, moderately saturated with firm contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 290° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6, brightness -2 · Green chroma +4, brightness -2 · Blue chroma +6, brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "R-50 KF, 1990, per Konica history paper. No look review found.",
+  "sources": [
+   "https://www.jstage.jst.go.jp/article/photogrst/87/3/87_249/_pdf/-char/ja"
+  ]
+ },
+ {
+  "name": "Sinbi 100",
+  "brand": "Konica",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2001-2007",
+  "look": "Slide film tuned to look true to the eye: rich gradation, natural colour, deliberately not oversaturated",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 3 · Midtones 0° 0 · Shadows 240° 4 · Balance 0",
+   "color_blender": "Red chroma +4, brightness -2 · Orange chroma +2 · Green chroma +4 · Blue chroma +4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Konica Chrome SINBI 100 High Quality (SRA); a slightly more contrasty Professional (SRP) also existed; exported as Chrome Centuria 100.",
+  "sources": [
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2001/pdf/03.pdf",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Sinbi 200",
+  "brand": "Konica",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2001-2007",
+  "look": "Nature-oriented slide film: natural vividness, crisp gradation without exaggerated colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 3 · Midtones 0° 0 · Shadows 235° 5 · Balance 0",
+   "color_blender": "Red chroma +4, brightness -2 · Yellow chroma +2 · Green chroma +8, brightness -2 · Blue chroma +6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Konica Chrome SINBI 200 High Quality (SRM); exported as Chrome Centuria 200.",
+  "sources": [
+   "https://research.konicaminolta.com/jp/pdf/technology_report/2001/pdf/03.pdf",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Konipan SS",
+  "brand": "Konica",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1950s-1980s",
+  "look": "Classic Japanese mid-speed pan film: gentle gradation, softer light than Neopan, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Speed ratings of Konipan S/SS/SSS conflict between sources (SS = 100 per Wikipedia, 200 per camera-wiki). Dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Konipan SSS",
+  "brand": "Konica",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1950s-1980s",
+  "look": "Fast Konipan: soft gradation with open shadows and plain, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "ASA 200 per Wikipedia and a 1958 caption; camera-wiki says 400. Dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Konica Pan 100",
+  "brand": "Konica",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1980s-2000s",
+  "look": "Traditional Japanese pan film: fine grain, smooth mid-tones, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Weakly verified: listed on camera-wiki only; dates approximate.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Konica Pan 400",
+  "brand": "Konica",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1980s-2000s",
+  "look": "Traditional 400-speed pan film: classic grain, open shadows, medium contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Weakly verified: listed on camera-wiki only; dates approximate.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "Infrared 750",
+  "brand": "Konica",
+  "kind": "bw",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1980s-2006",
+  "look": "Near-infrared film: glowing foliage and darkened skies with a red filter, fine grain, rich tones",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Red",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Konica Infrared 750nm, made in one batch a year; no box speed, instruction sheet suggests ISO 32 unfiltered. Start decade approximate.",
+  "sources": [
+   "https://www.35mmc.com/18/01/2026/konica-infrared-750nm-experimenting-with-expired-infrared-film/",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Monochrome VX400",
+  "brand": "Konica",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2000-2007",
+  "look": "Chromogenic C-41 black and white: smooth, low grain, long soft highlights like BW400CN",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "C-41 chromogenic with orange mask, said to be very close to Kodak BW400CN.",
+  "sources": [
+   "https://filmphotography.eu/en/konica-monochrome-vx-400/",
+   "https://camera-wiki.org/wiki/Konica_film"
+  ]
+ },
+ {
+  "name": "MX-III 100",
+  "brand": "Mitsubishi",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Japanese budget colour film: balanced, rich reds and greens, magenta creeping into highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 330° 4 · Midtones 320° 3 · Shadows 290° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange brightness +2 · Green chroma +4, brightness -2 · Magenta chroma +4 · Blue hue -2, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Mitsubishi Paper Mills / Mitsubishi Imaging; maker of the emulsion unverified (users suspect Konica VX). Dates approximate from box expiry dates. Look from a few user reviews.",
+  "sources": [
+   "https://dustygrain.com/mitsubishi-mx-100-review/",
+   "https://www.photrio.com/forum/threads/mitsubishi-mx-iii-400.72012"
+  ]
+ },
+ {
+  "name": "MX-III 200",
+  "brand": "Mitsubishi",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Budget Asian-market colour: strong, slightly unnatural reds and blues, magenta lean",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 330° 5 · Midtones 320° 3 · Shadows 290° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Orange chroma -2, brightness +2 · Green chroma +2, brightness -2 · Magenta chroma +2 · Blue hue -2, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Mitsubishi Paper Mills / Mitsubishi Imaging; maker of the emulsion unverified (users suspect Konica VX). Dates approximate from box expiry dates. Look from a few user reviews.",
+  "sources": [
+   "https://dustygrain.com/mitsubishi-mx-100-review/",
+   "https://www.photrio.com/forum/threads/mitsubishi-mx-iii-400.72012"
+  ]
+ },
+ {
+  "name": "MX-III 400",
+  "brand": "Mitsubishi",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Budget 400-speed colour: muted, magenta-tinged, murky shadows, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 330° 6 · Midtones 320° 3 · Shadows 290° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +2 · Orange chroma -4, brightness +2 · Green brightness -2 · Blue hue -2, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Mitsubishi Paper Mills / Mitsubishi Imaging; maker of the emulsion unverified (users suspect Konica VX). Dates approximate from box expiry dates. Look from a few user reviews.",
+  "sources": [
+   "https://dustygrain.com/mitsubishi-mx-100-review/",
+   "https://www.photrio.com/forum/threads/mitsubishi-mx-iii-400.72012"
+  ]
+ },
+ {
+  "name": "Super MX 100",
+  "brand": "Mitsubishi",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2000s",
+  "look": "Fine-grained budget colour: good reds and greens in sun, magenta in low light, murky shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 330° 4 · Midtones 320° 3 · Shadows 290° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange brightness +2 · Green chroma +4, brightness -2 · Magenta chroma +4 · Blue hue -2, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Mitsubishi Paper Mills / Mitsubishi Imaging; maker of the emulsion unverified (users suspect Konica VX). Dates approximate from box expiry dates. Look from a few user reviews.",
+  "sources": [
+   "https://dustygrain.com/mitsubishi-mx-100-review/",
+   "https://www.photrio.com/forum/threads/mitsubishi-mx-iii-400.72012"
+  ]
+ },
+ {
+  "name": "Super MX 200",
+  "brand": "Mitsubishi",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2000s",
+  "look": "Soft, undersaturated budget colour with a mild magenta cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 330° 5 · Midtones 320° 3 · Shadows 290° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Orange chroma -2, brightness +2 · Green chroma +2, brightness -2 · Magenta chroma +2 · Blue hue -2, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Mitsubishi Paper Mills / Mitsubishi Imaging; maker of the emulsion unverified (users suspect Konica VX). Dates approximate from box expiry dates. Look from a few user reviews.",
+  "sources": [
+   "https://dustygrain.com/mitsubishi-mx-100-review/",
+   "https://www.photrio.com/forum/threads/mitsubishi-mx-iii-400.72012"
+  ]
+ },
+ {
+  "name": "Pancro P3",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1950s",
+  "look": "1950s Italian neorealist-era pan film: fine grain, silvery mid-tones, firm blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Listed on Wikipedia (28 deg Scheiner, about ISO 50). Look inferred from era and successor P30.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pancro S2",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1950s",
+  "look": "1950s Italian medium-speed pan film: soft gradation, moderate old-style grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "note": "Listed on Wikipedia (32 deg Scheiner, about ISO 125). Look inferred from era.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pancro S4",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1950s",
+  "look": "1950s Italian high-speed pan film: grainy, soft, low-contrast reportage look",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "note": "Listed on Wikipedia. Look inferred from era.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "P24",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 20,
+  "status": "discontinued",
+  "years": "1960s-1970s",
+  "look": "Very slow, very fine grain Italian film: crisp, contrasty, deep blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 20; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Listed on Wikipedia as very fine grain ISO 20. Look inferred.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "P30 (1960)",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1960-1970s",
+  "look": "The film of 1960s Italian cinema: fine grain, high contrast, inky blacks, glowing whites",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Ortho-panchromatic; Cinema, Leica and Portrait versions; after 1964 sold as 3M Ferrania P30.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.filmferrania.com/news/bombs-to-bombshells-f4kyk"
+  ]
+ },
+ {
+  "name": "P33 (1960s)",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1960s-1970s",
+  "look": "Faster sibling of P30: softer contrast, more shadow detail, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 160",
+   "nr": "Low"
+  },
+  "note": "After 1964 sold as 3M Ferrania P33. Look inferred relative to P30.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "P36",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1960s-1970s",
+  "look": "Fast 1960s Italian roll film: coarse grain, soft contrast, smoky greys",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "note": "120 only per Wikipedia. Look inferred.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "P30",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 80,
+  "status": "current",
+  "years": "2017-",
+  "look": "High-silver cinema-style film: ultrafine grain, steep contrast, deep blacks, little latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Film Ferrania revival: P30 Alpha 2017-18, production version from late 2019 (135, 120). Supply has been irregular.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films",
+   "https://casualphotophile.com/2018/02/21/ferrania-p30-alpha-film-review-david-bias/"
+  ]
+ },
+ {
+  "name": "P33 160",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 160,
+  "status": "current",
+  "years": "2024-",
+  "look": "Finer-tempered partner to P30: very fine grain, rich blacks, gentler contrast and more latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films",
+   "https://petapixel.com/2024/02/23/film-ferranias-new-p33-is-a-versatile-black-and-white-35mm-film"
+  ]
+ },
+ {
+  "name": "Orto 50",
+  "brand": "Ferrania",
+  "kind": "bw",
+  "iso": 50,
+  "status": "current",
+  "years": "2023-",
+  "look": "Orthochromatic: red-blind, dark lips and skies pale, fine grain, hard contrast, shadows drop out",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films",
+   "https://casualphotophile.com/2023/07/14/film-review-ferrania-orto/"
+  ]
+ },
+ {
+  "name": "Ferraniacolor",
+  "brand": "Ferrania",
+  "kind": "slide",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 1947-1962",
+  "look": "Post-war Italian colour slide of Agfacolor type: soft, warm, pastel, brownish shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 12 · Midtones 30° 10 · Shadows 25° 10 · Balance +10",
+   "color_blender": "Red hue +3, chroma +2, brightness -2 · Green hue -6, chroma -14 · Blue chroma -14, brightness +2 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Start date contested (1947 per Wikipedia; other sources 1949-1952). Palette inferred from its Agfacolor-type chemistry; no period review found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Ferraniacolor Dia 28",
+  "brand": "Ferrania",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 1962-1971",
+  "look": "1960s Italian holiday slides: warm, soft-edged colour, reddish-brown shadows, mild saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 38° 10 · Midtones 28° 8 · Shadows 20° 10 · Balance 0",
+   "color_blender": "Red hue +3, chroma +4, brightness -4 · Green hue -6, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "After 1964 sold as 3M Ferrania Dia 28. Look inferred from Agfacolor-type chemistry (compare Agfa CT18).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Ferrania CR50",
+  "brand": "Ferrania",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 1967-1975",
+  "look": "Late-60s 3M Ferrania slide film: warm, slightly reduced saturation, blue cast in dull light",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 38° 8 · Midtones 25° 5 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4, brightness -4 · Green hue -4, chroma -10 · Blue chroma -4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Tungsten version CR50A also existed. Look loosely based on a c.1968 review of Ferrania-made 64 ASA slide film (slight blue cast in dull light, restrained saturation).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.photomemorabilia.co.uk/Gratispool.html"
+  ]
+ },
+ {
+  "name": "Ferraniacolor N27",
+  "brand": "Ferrania",
+  "kind": "neg",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1950s-1967",
+  "look": "Unmasked Agfa-type colour negative: pastel, low saturation, warm yellow-brown prints",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 14 · Midtones 35° 10 · Shadows 30° 10 · Balance +15",
+   "color_blender": "Red chroma -6 · Green hue -6, chroma -16 · Blue hue -4, chroma -16, brightness +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Start date unknown (Wikipedia: ?-c.1967). Look inferred from unmasked Agfacolor-type negative behaviour.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Ferrania NM64",
+  "brand": "Ferrania",
+  "kind": "neg",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 1967-1970s",
+  "look": "First masked Ferrania negative film: warm, cleaner colour than N27, still gentle and soft",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 12 · Midtones 32° 8 · Shadows 25° 8 · Balance +10",
+   "color_blender": "Red hue +2 · Green hue -6, chroma -12 · Blue hue -4, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Sold by 3M as Ferrania NM64. Look inferred.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Solaris FG 100",
+  "brand": "Ferrania",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2000-2009",
+  "look": "Italian white-label colour: bright, poppy, between Fuji cool and Kodak warm, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 30° 3 · Shadows 200° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2 · Green chroma +2 · Blue hue -2, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Solaris FG (2000-03) and FG Plus (2003-09), also sold under countless store brands and earlier as Imation/Scotch. Look from a Solaris 400 FG Plus review; older FG is said to be a little warmer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.japancamerahunter.com/2021/06/film-review-ferrania-solaris-400-fg-plus/"
+  ]
+ },
+ {
+  "name": "Solaris FG 200",
+  "brand": "Ferrania",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2000-2009",
+  "look": "The classic store-brand roll: cheerful colour, slightly warm, a little rough around the edges",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 30° 3 · Shadows 200° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2 · Green chroma +2 · Blue hue -2, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Solaris FG (2000-03) and FG Plus (2003-09), also sold under countless store brands and earlier as Imation/Scotch. Look from a Solaris 400 FG Plus review; older FG is said to be a little warmer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.japancamerahunter.com/2021/06/film-review-ferrania-solaris-400-fg-plus/"
+  ]
+ },
+ {
+  "name": "Solaris FG 400",
+  "brand": "Ferrania",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2000-2009",
+  "look": "Like a slightly undersaturated Agfa Vista: vibrant reds, neutral balance, pronounced grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 30° 4 · Shadows 200° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Blue hue -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Solaris FG (2000-03) and FG Plus (2003-09), also sold under countless store brands and earlier as Imation/Scotch. Look from a Solaris 400 FG Plus review; older FG is said to be a little warmer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.japancamerahunter.com/2021/06/film-review-ferrania-solaris-400-fg-plus/"
+  ]
+ },
+ {
+  "name": "Solaris FG 800",
+  "brand": "Ferrania",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "2000-2009",
+  "look": "Fast budget colour: grainy, muted, warm-neutral with thin shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 30° 5 · Shadows 200° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +2 · Orange chroma -2 · Green chroma -2 · Blue hue -2, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Solaris FG (2000-03) and FG Plus (2003-09), also sold under countless store brands and earlier as Imation/Scotch. Look from a Solaris 400 FG Plus review; older FG is said to be a little warmer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.japancamerahunter.com/2021/06/film-review-ferrania-solaris-400-fg-plus/"
+  ]
+ },
+ {
+  "name": "Solaris Chrome 100",
+  "brand": "Ferrania",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2000-2005",
+  "look": "Budget Italian slide film: cool-neutral, moderate saturation, grainy for its speed (ex Scotch Chrome 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 3 · Midtones 0° 0 · Shadows 220° 7 · Balance 0",
+   "color_blender": "Red chroma +4, brightness -2 · Orange chroma -2 · Green chroma -4 · Blue chroma +4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Successor of Imation Chrome 100 / Scotch Chrome 100. No dedicated review found; follows the Scotch Chrome family character.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Dynachrome",
+  "brand": "3M",
+  "kind": "slide",
+  "iso": 10,
+  "status": "discontinued",
+  "years": "1959-1964",
+  "look": "Kodachrome-type budget slide film: dense, contrasty, strong reds, deep shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 0° 0 · Shadows 240° 8 · Balance 0",
+   "color_blender": "Red chroma +10, brightness -6 · Yellow chroma +6 · Green chroma -8, brightness -4 · Blue chroma +2, brightness -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 10; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "ASA 10, K-11-type process, made by Dynacolor Corp. (Rochester/Brockport NY), bought by 3M in 1963. Look inferred from its Kodachrome-type design and the review of its successor.",
+  "sources": [
+   "https://www.photomemorabilia.co.uk/Gratispool.html",
+   "https://phsc.ca/camera/dyna-what/"
+  ]
+ },
+ {
+  "name": "Dynachrome 25",
+  "brand": "3M",
+  "kind": "slide",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1964-1970s",
+  "look": "Kodachrome look-alike with softer contrast, wider latitude and more restrained colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 0° 0 · Shadows 235° 6 · Balance 0",
+   "color_blender": "Red chroma +6, brightness -4 · Yellow chroma +4 · Green chroma -8, brightness -2 · Blue brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Look from an Amateur Photographer review quoted on Photomemorabilia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.photomemorabilia.co.uk/Gratispool.html"
+  ]
+ },
+ {
+  "name": "Dynachrome 64",
+  "brand": "3M",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1960s-1970s",
+  "look": "Cheap mail-order slide film: slightly reduced saturation, rich darks, blue cast in dull light",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 225° 9 · Balance 0",
+   "color_blender": "Red chroma +4, brightness -4 · Green chroma -8, brightness -2 · Blue chroma +2, brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Whether Dynachrome 64 was US- or Ferrania-made is unverified. Look from a c.1968 review of Ferrania-made 64 ASA slide film.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.photomemorabilia.co.uk/Gratispool.html"
+  ]
+ },
+ {
+  "name": "Color Print 100",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1970s-1983",
+  "look": "The anonymous store-brand film of the 1970s: warm, a little dull, soft contrast (rated 80 at first)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 12 · Midtones 38° 8 · Shadows 30° 8 · Balance +10",
+   "color_blender": "Red hue +2, chroma +4 · Orange brightness +2 · Green hue -4, chroma -10 · Blue hue -4, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "3M Color Print (C-41), ASA 80 then 100; widely sold as private label. No review found; look inferred from era.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Color Print 400",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1978-1983",
+  "look": "Late-70s 400-speed store-brand colour: warm, muted, coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 10 · Midtones 38° 8 · Shadows 30° 8 · Balance +10",
+   "color_blender": "Red hue +2, chroma +2 · Orange chroma -2, brightness +2 · Green hue -4, chroma -12 · Blue hue -4, chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Dates unknown on Wikipedia; approximate. Look inferred from era.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Color HR 100",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1984-1990",
+  "look": "Mid-80s Scotch print film: warm-neutral, decent punch, slightly coarse for its speed",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 9 · Midtones 35° 5 · Shadows 25° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2 · Green hue -2, chroma -6 · Blue hue -2, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "3M Color Print HR (to c.1986) then Scotch Color Print HR (from c.1987). No review found; look inferred from era and the brand's grainy reputation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Color HR 200",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 1984-1990",
+  "look": "Mid-80s Scotch all-rounder: warm-neutral colour, soft contrast, grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 9 · Midtones 35° 5 · Shadows 25° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2 · Green hue -2, chroma -6 · Blue hue -2, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "3M Color Print HR (to c.1986) then Scotch Color Print HR (from c.1987). No review found; look inferred from era and the brand's grainy reputation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Color HR 400",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1984-1990",
+  "look": "Mid-80s Scotch 400: muted warm colour and heavy grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 9 · Midtones 35° 6 · Shadows 25° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Green hue -2, chroma -8 · Blue hue -2, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "3M Color Print HR (to c.1986) then Scotch Color Print HR (from c.1987). No review found; look inferred from era and the brand's grainy reputation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Color EXL Plus 100",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990s",
+  "look": "90s Scotch budget film: bright neutral-warm colour, cheerful reds",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 46° 7 · Midtones 32° 3 · Shadows 210° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Orange chroma +2 · Green chroma -2 · Blue hue -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Rebranded Imation Color HP/FG after 1996. No review found; look interpolated between Scotch HR and Solaris FG.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Color EXL Plus 200",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1990s",
+  "look": "90s Scotch all-rounder: neutral-warm, moderate saturation, slight grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 46° 7 · Midtones 32° 4 · Shadows 210° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Green chroma -4 · Blue hue -2, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Rebranded Imation Color HP/FG after 1996. No review found; look interpolated between Scotch HR and Solaris FG.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Color EXL Plus 400",
+  "brand": "3M",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1990s",
+  "look": "90s Scotch 400: neutral, a little muted, grainy (later Imation and Solaris FG 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 46° 7 · Midtones 32° 4 · Shadows 210° 3 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Green chroma -4 · Blue hue -2, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Rebranded Imation Color HP/FG after 1996. No review found; look interpolated between Scotch HR and Solaris FG.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Chrome 100",
+  "brand": "3M",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1970s-1990s",
+  "look": "Budget slide film: cool-neutral, moderate colour, grainy for 100 (also 3M Color Slide 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 3 · Midtones 0° 0 · Shadows 220° 8 · Balance 0",
+   "color_blender": "Red chroma +6, brightness -2 · Orange chroma -2 · Green chroma -6 · Blue chroma +4, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "3M Color Slide 100, renamed Scotch Chrome 100, later Imation Chrome 100. Look follows the family (cool cast, grain); not separately reviewed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Chrome 400",
+  "brand": "3M",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1970s-1990s",
+  "look": "Fast budget slide film: pinkish greys, rich reds, azure blues, coarse grain (also 3M Color Slide 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 330° 3 · Midtones 0° 0 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red chroma +8, brightness -2 · Orange chroma +2, brightness -2 · Green chroma -8 · Blue hue -4, chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5 M0.5",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Look from anecdotal user comments (pinkish greys, rich reds, azure blues, warm browns).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.japancamerahunter.com/2021/04/film-review-scotch-chrome-1000/"
+  ]
+ },
+ {
+  "name": "Scotch Chrome 640T",
+  "brand": "3M",
+  "kind": "slide",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "1982-1990s",
+  "look": "Fast tungsten slide film: blue in daylight, gritty grain, muted colour (also 3M Color Slide 640-T)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 6 · Midtones 220° 4 · Shadows 225° 10 · Balance 0",
+   "color_blender": "Red chroma +2, brightness -2 · Orange chroma -6 · Green chroma -10 · Blue brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 640",
+   "nr": "Low"
+  },
+  "note": "Cult stage/night film of the 1980s. Look from the family's documented grain and cool cast.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scotch Chrome 800/3200P",
+  "brand": "3M",
+  "kind": "slide",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1980s-1990s",
+  "look": "Push-process slide film: enormous grain, cool muddy shadows, washed colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 4 · Midtones 0° 0 · Shadows 220° 10 · Balance 0",
+   "color_blender": "Red brightness -2 · Orange chroma -8 · Green chroma -12 · Blue chroma -2, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Professional push film rated 800 to 3200. Look extrapolated from the Scotch Chrome 1000 review.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.japancamerahunter.com/2021/04/film-review-scotch-chrome-1000/"
+  ]
+ },
+ {
+  "name": "Ansco Color",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 12,
+  "status": "discontinued",
+  "years": "1946-1955",
+  "look": "Agfa-derived American slide film: soft, warm, muted colour with coarse grain and gentle contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 12 · Midtones 25° 10 · Shadows 20° 10 · Balance +10",
+   "color_blender": "Red hue +4, chroma +2, brightness -2 · Orange chroma +2 · Green hue -6, chroma -16 · Blue chroma -12 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 12; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Developed 1941 for the US military, public after WWII, renamed Anscochrome 1955. ASA 12 (some sources 10). No look description found; inferred from Agfacolor-type chemistry.",
+  "sources": [
+   "https://www.filmatlas.com/entry/598"
+  ]
+ },
+ {
+  "name": "Plenacolor",
+  "brand": "Ansco",
+  "kind": "neg",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1949-1950s",
+  "look": "Early Ansco colour negative for roll-film cameras: pastel, warm, low saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 14 · Midtones 35° 10 · Shadows 25° 10 · Balance +15",
+   "color_blender": "Red chroma -4 · Green hue -6, chroma -16 · Blue hue -4, chroma -16, brightness +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Announced 1946, sold from 1949 in 120/620, about ASA 25. Look inferred from era.",
+  "sources": [
+   "https://www.photomemorabilia.co.uk/Colour_Darkroom/Ansco.html"
+  ]
+ },
+ {
+  "name": "Anscochrome",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1955-1963",
+  "look": "1950s American slide film: warm, orange-leaning, moderate saturation, coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 10 · Midtones 25° 8 · Shadows 20° 8 · Balance 0",
+   "color_blender": "Red hue +4, chroma +4, brightness -2 · Orange chroma +4 · Green hue -6, chroma -14 · Blue chroma -10 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "ASA 32 (daylight and tungsten types). Palette from user reports that Ansco/GAF slides were grainy and orange-shifted.",
+  "sources": [
+   "https://www.filmatlas.com/entry/598",
+   "https://www.photomemorabilia.co.uk/Colour_Darkroom/Ansco.html"
+  ]
+ },
+ {
+  "name": "Super Anscochrome",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1957-1963",
+  "look": "The fastest colour slide film of the late 1950s: warm, soft colour, big grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 10 · Midtones 25° 8 · Shadows 230° 5 · Balance 0",
+   "color_blender": "Red hue +4, chroma +2, brightness -2 · Orange chroma +2 · Green hue -6, chroma -16 · Blue chroma -12 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "ASA 100, pushable to 200; daylight 1957, tungsten 1958.",
+  "sources": [
+   "https://www.filmatlas.com/entry/598",
+   "https://www.photomemorabilia.co.uk/Colour_Darkroom/Ansco.html",
+   "https://en.wikipedia.org/wiki/Ansco"
+  ]
+ },
+ {
+  "name": "Anscochrome 50",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1963-1968",
+  "look": "1960s Ansco slide film: warm orange-leaning colour, medium contrast, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 9 · Midtones 25° 6 · Shadows 20° 6 · Balance 0",
+   "color_blender": "Red hue +4, chroma +6, brightness -2 · Orange chroma +4 · Green hue -4, chroma -10 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Became Anscochrome 64 in 1968.",
+  "sources": [
+   "https://www.filmatlas.com/entry/598"
+  ]
+ },
+ {
+  "name": "Anscochrome 64 (GAF 64)",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1968-1977",
+  "look": "GAF's everyday slide film: orange-shifted warmth, soft blues, grainy for its speed",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 10 · Midtones 25° 6 · Shadows 20° 6 · Balance 0",
+   "color_blender": "Red hue +4, chroma +6, brightness -2 · Orange chroma +6 · Green hue -4, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Sold as GAF 64 Color Slide Film. Look from user reports: GAF slides 'always grainy and orange shifted'.",
+  "sources": [
+   "https://www.photomemorabilia.co.uk/Colour_Darkroom/Ansco.html",
+   "https://www.mu-43.com/threads/anscochrome-500%E2%80%A6the-fastest-color-slide-film-ever-made.121793/"
+  ]
+ },
+ {
+  "name": "Anscochrome 100",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1965-1968",
+  "look": "Mid-60s medium-speed Ansco slide film: warm, slightly muted, grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 9 · Midtones 25° 6 · Shadows 225° 4 · Balance 0",
+   "color_blender": "Red hue +4, chroma +4, brightness -2 · Orange chroma +4 · Green hue -6, chroma -14 · Blue chroma -10 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Anscochrome D/100. No specific look description found; follows the family.",
+  "sources": [
+   "https://www.filmatlas.com/entry/598"
+  ]
+ },
+ {
+  "name": "Anscochrome T/100",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1960s-1970s",
+  "look": "Tungsten-balanced Ansco slide film: cool blue in daylight, warm-neutral under lamps, grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 6 · Midtones 220° 4 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red hue +2, chroma +2, brightness -2 · Green hue -4, chroma -10 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Named in a 1968 SMPTE paper and listed as a discontinued GAF stock; exact years unknown.",
+  "sources": [
+   "https://www.filmatlas.com/entry/598",
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Anscochrome 200 (GAF 200)",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1963-1976",
+  "look": "The fast slide film of the 1960s: warm orange cast, coarse grain, thin shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 10 · Midtones 22° 6 · Shadows 230° 5 · Balance 0",
+   "color_blender": "Red hue +4, chroma +2, brightness -2 · Orange chroma +2 · Green hue -6, chroma -16 · Blue chroma -12 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Ultra-Speed Anscochrome developed 1961 (flown on Mercury missions as FPC-289), sold as Anscochrome 200 from 1963 and GAF 200 from 1967.",
+  "sources": [
+   "https://www.filmatlas.com/entry/598",
+   "https://www.photomemorabilia.co.uk/Colour_Darkroom/Ansco.html"
+  ]
+ },
+ {
+  "name": "Anscochrome 500 (GAF 500)",
+  "brand": "Ansco",
+  "kind": "slide",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "1967-1977",
+  "look": "Very coarse sharp grain, hard contrast, warm orange-red cast with bluish shadows and muted colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-2",
+   "sharpening": "0",
+   "clarity": "+1",
+   "color_grading": "Highlights 25° 12 · Midtones 20° 8 · Shadows 235° 8 · Balance 0",
+   "color_blender": "Red hue +4, chroma +4, brightness -2 · Orange chroma +2 · Yellow chroma -8 · Green hue -6, chroma -18 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "note": "Fastest slide film of its day; look well documented by users (grain, narrow latitude, warm cast, blue shadows).",
+  "sources": [
+   "https://www.photomemorabilia.co.uk/Colour_Darkroom/Ansco.html",
+   "https://fujixweekly.com/2022/09/01/fujifilm-x-e4-x-trans-iv-film-simulation-recipe-gaf-500/"
+  ]
+ },
+ {
+  "name": "GAF Color Print",
+  "brand": "Ansco",
+  "kind": "neg",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1969-1977",
+  "look": "1970s discount-store print film: warm, yellowish, soft and faded-looking (also Sears, Kmart labels)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 14 · Midtones 40° 10 · Shadows 30° 8 · Balance +15",
+   "color_blender": "Red chroma -4 · Yellow chroma +4 · Green hue -8, chroma -14 · Blue hue -6, chroma -14, brightness +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "ASA 80. No look data found; recipe is a generic early-70s C-22-era print look.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/gaf-color-materials.147807/"
+  ]
+ },
+ {
+  "name": "Plenachrome",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1930s-1950s",
+  "look": "Orthochromatic box-camera film: pale skies, dark reds, brilliant snappy prints",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Agfa Ansco then Ansco; Weston 50 c.1941, ASA 50 in 1952.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://en.wikipedia.org/wiki/Ansco"
+  ]
+ },
+ {
+  "name": "Supreme",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 1938-1950s",
+  "look": "1940s all-purpose pan film: brilliant but not harsh, fine grain for its day",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Agfa Superpan Supreme, later Ansco Supreme; ASA 50 in the 1950 handbook.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Superpan Press",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "c. 1938-1950s",
+  "look": "1940s press film: brilliant gradation for flashbulb work, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "note": "Weston 100 c.1941 (about ASA 125). End date not found.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf"
+  ]
+ },
+ {
+  "name": "Ultra-Speed Pan",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1938-1950s",
+  "look": "Fast 35mm film of the 1940s: long tonal scale, full shadows, medium-coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Weston 100 c.1941, ASA 100 in 1950.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Finopan",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1930s-1970s",
+  "look": "Fine-grain slow pan film: smooth tones, crisp detail, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Weston 12 c.1941; GAF-era catalogue speed 64.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://www.photrio.com/forum/threads/vivipan-a-superpan-gafstar-versapan-gafstar.195129/"
+  ]
+ },
+ {
+  "name": "Isopan",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1930s-1950s",
+  "look": "Portrait sheet film: extremely fine grain and brilliant, luminous gradation",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Agfa Ansco sheet film; Weston 50 c.1941 (about ASA 64). End date approximate.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf"
+  ]
+ },
+ {
+  "name": "Triple S Pan",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "1930s-1950s",
+  "look": "The fastest sheet film of the 1940s: wide latitude, soft contrast, heavy grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "note": "Weston 200 c.1941 (about ASA 250). End date approximate.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf"
+  ]
+ },
+ {
+  "name": "All-Weather Pan",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1950s-1960s",
+  "look": "Forgiving box-camera pan film: soft contrast, wide latitude, snapshot greys",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "note": "ASA 64 originally, 125 after the 1959 speed revision. No period look description found.",
+  "sources": [
+   "https://www.photo.net/discuss/threads/ansco-all-weather-pan-film.146503/"
+  ]
+ },
+ {
+  "name": "Super Hypan",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "c. 1958-1977",
+  "look": "Gritty newspaper-style grain, coarser than Tri-X, punchy mid-tones (also GAF 500)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "note": "ASA 200 before 1959, 500 after. GAF 500 Black and White is usually identified with it (disputed).",
+  "sources": [
+   "https://www.jamescockroft.com/20160502/photography/ansco-super-hypan-compania-imago/"
+  ]
+ },
+ {
+  "name": "Versapan",
+  "brand": "Ansco",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1963-1977",
+  "look": "Old Plus-X style press look: tight grain, crisp, contrast follows development (also GAF 125)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://blog.jimgrey.net/2021/12/03/shooting-gaf-125-ansco-versapan-black-and-white-film/",
+   "https://www.35mmc.com/19/02/2021/gaf-versapan-135-another-expired-film-treasure-by-andrew-morang/"
+  ]
+ },
+ {
+  "name": "Superior 1",
+  "brand": "DuPont",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1930s-1950s",
+  "look": "Slow fine-grain Hollywood-era cine negative loaded for miniature cameras: smooth, crisp",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Cine Type 904; Weston 24 c.1941, ASA 23-25 in 1956.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Superior 2",
+  "brand": "DuPont",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "c. 1938-1970",
+  "look": "Workhorse studio cine negative: sharp, long grey scale, classic mid-century grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "note": "Types 926/936; Weston 50 c.1941, ASA 80 in 1956, 125 from 1960. Sold in bulk for still use.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Superior 3",
+  "brand": "DuPont",
+  "kind": "bw",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "c. 1940-1970",
+  "look": "Fast cine negative for poor light: grainier, soft shadows, newsreel feel",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "note": "Types 127/927/937; ASA 125 in 1956, 250 by 1966.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Superior 4",
+  "brand": "DuPont",
+  "kind": "bw",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1960-1970",
+  "look": "DuPont's fastest cine negative: coarse grain, low contrast, night-exterior look",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "note": "Type 928, ASA 320/250. No look description found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Arrow Pan",
+  "brand": "DuPont",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "c. 1940-1950s",
+  "look": "Defender press sheet film: lower contrast, high red sensitivity, pale skin and lips",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "-1",
+   "filter": "Orange",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "note": "Defender, later DuPont Defender; Weston 100 c.1941. Look from a forum summary of the 1947 data sheet.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf",
+   "https://www.photrio.com/forum/threads/dupont-arrow-pan-development.176232"
+  ]
+ },
+ {
+  "name": "X-F Pan",
+  "brand": "DuPont",
+  "kind": "bw",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 1940-1950s",
+  "look": "Defender fine-grain sheet film: smooth studio tonality, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Weston 50 c.1941 (about ASA 64); boxes dated to late 1948. No look description found.",
+  "sources": [
+   "https://www.cameramanuals.org/flashes_meters/dejur_speed_ratings.pdf"
+  ]
+ },
+ {
+  "name": "Type 40 Sepia",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1948-1950",
+  "look": "The first Polaroid picture: brown sepia tones, short tonal range, soft detail",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 14 · Midtones 35° 14 · Shadows 30° 12 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Monochrome sepia print; tint is approximated with colour grading on a desaturated image.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Type 41",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1950-1959",
+  "look": "First true black-and-white Polaroid roll film: orthochromatic, punchy, coated glossy prints",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Type 42",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1955-1992",
+  "look": "Long-running Polaroid roll film: neutral panchromatic prints, medium contrast, smooth tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "No detailed look description found.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Type 44",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1956-1963",
+  "look": "Faster 1950s Polaroid roll film: slightly grainier, medium-soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "No detailed look description found.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Type 47",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 3000,
+  "status": "discontinued",
+  "years": "1959-1992",
+  "look": "ISO 3000 roll film for indoor shots without flash: crisp blacks, bright whites, little mid-tone",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 3200 (film was ISO 3000)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Type 20 Swinger",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 3000,
+  "status": "discontinued",
+  "years": "1965-1979",
+  "look": "Small Swinger prints: stark, contrasty black and white with blown highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 3200 (film was ISO 3000)",
+   "nr": "Low"
+  },
+  "note": "Type 20 (1965), coaterless 20C from 1970.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Polacolor (Type 48 and 108)",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 75,
+  "status": "discontinued",
+  "years": "1963-1976",
+  "look": "First instant colour: soft pastel dyes, cyan-blue cast, warm creamy whites",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 10 · Midtones 190° 5 · Shadows 215° 10 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -4 · Green hue -6, chroma -14 · Blue hue -8, chroma -6 · Cyan chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 75; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Roll Type 48/38 and pack Type 108/88, 4x5 Type 58. Blue cast is reported for surviving and expired material.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Polacolor 2",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 75,
+  "status": "discontinued",
+  "years": "1975-1980s",
+  "look": "Metallized-dye instant colour: more vivid and stable, strong reds, cool shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 0° 0 · Shadows 210° 8 · Balance 0",
+   "color_blender": "Red chroma +8, brightness -2 · Green hue -4, chroma -6 · Blue hue -6, chroma +2, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 75; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Types 108, 88, 668, 58, 808.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Polacolor ER (Type 669/59/809)",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1981-2008",
+  "look": "The classic peel-apart look: medium contrast, gentle colour, slight blue-green tint, cream whites",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 8 · Midtones 180° 4 · Shadows 205° 9 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -4, brightness +2 · Green hue -4, chroma -10 · Blue hue -6, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5 G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Extended Range Polacolor: pack 669/108/88, 4x5 Type 59, 8x10 Type 809. Favourite for image and emulsion transfers.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Polacolor Pro 100 (Type 679/79)",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990s-2002",
+  "look": "Studio proofing film: accurate colour with a distinct yellow bias, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 10 · Midtones 55° 5 · Shadows 40° 3 · Balance 0",
+   "color_blender": "Red chroma +2 · Yellow chroma +6 · Green hue -2, chroma -4 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Pack 679, 4x5 Type 79; start year not verified.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 690",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2002-2008",
+  "look": "Last Polaroid pack colour: sharp, well saturated, leaning yellow rather than blue",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 58° 8 · Midtones 50° 3 · Shadows 220° 3 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +4 · Green chroma +2 · Blue chroma +2, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "ISO 125 in 2002-04, then 100.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Polacolor 64 Tungsten",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Tungsten-balanced peel-apart film: rich saturated colour, strongly blue in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 6 · Midtones 220° 4 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -2, chroma -4 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Pack and 4x5 (Type 64T); years not verified.",
+  "sources": [
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 107",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 3000,
+  "status": "discontinued",
+  "years": "1963-1998",
+  "look": "ISO 3000 pack film: brisk contrast, neutral blacks, coated prints (107C coaterless from 1978)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 3200 (film was ISO 3000)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 667",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 3000,
+  "status": "discontinued",
+  "years": "1977-2008",
+  "look": "Coaterless ISO 3000 pack film: medium contrast and grain with slightly warm brown-black tone",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 3200 (film was ISO 3000)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 665 P/N",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1977-2006",
+  "look": "Positive/negative pack film: fine grain, medium contrast, the negative's rough solarised edges",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Type 105 from 1974, renamed 665 in 1977. Print ISO 80 (older sources 75), negative about 32.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Polapan Pro 100 (Type 664/54)",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990s-2008",
+  "look": "Coaterless proofing film: medium contrast, wide tonal range, clean neutral greys",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Pack 664, 4x5 Type 54, 8x10 Type 804; start year not verified.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Polapan Pro 400 (Type 672/72)",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1990s-2008",
+  "look": "Fast proofing film: medium contrast, fine grain for an instant print, smooth gradation",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Pack 672, 4x5 Type 72; start year not verified.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 100 Chocolate",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "2008-2009",
+  "look": "Chocolate-brown monochrome: creamy muted highlights, deep brown shadows that can solarise",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 38° 14 · Midtones 28° 16 · Shadows 22° 14 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Colour negative developed with black-and-white reagent; one late-2008 run of about 30,000 packs. Tint approximated with colour grading.",
+  "sources": [
+   "https://casualphotophile.com/2019/04/22/polaroid-chocolate-film-review/",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 100 Sepia",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 1500,
+  "status": "discontinued",
+  "years": "2008-2009",
+  "look": "Fast sepia pack film: yellow-brown tone, sharp detail, firm contrast",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-3",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 12 · Midtones 40° 12 · Shadows 35° 8 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 1500",
+   "nr": "Low"
+  },
+  "note": "Late-2008 special edition; ISO given as 1500 or 1600. Tint approximated with colour grading.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 100 Blue",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "2008-2009",
+  "look": "Blue monochrome pack film: lilac to deep blue tones on a matte, silky print",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 235° 12 · Midtones 230° 16 · Shadows 240° 16 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Late-2008 special edition. Tint approximated with colour grading.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://moominsean.blogspot.com/2010/06/polaroid-peel-apart-instant-film-types.html"
+  ]
+ },
+ {
+  "name": "Type 51 HC",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "1967-2000s",
+  "look": "High-contrast sheet film: near line-art blacks and whites, almost no mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Blue-sensitive; ISO 640 in daylight per data sheet. End year approximate.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/"
+  ]
+ },
+ {
+  "name": "Type 52",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1958-2008",
+  "look": "Ansel Adams's proofing film: fine detail, long smooth tonal scale, rich coated blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Yellow",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "ISO 200 until 1961, then 400 (later Polapan 400).",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://lib.fo.am/polaroid_notes"
+  ]
+ },
+ {
+  "name": "Type 53",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1986-2008",
+  "look": "Coaterless ISO 800 sheet film: medium contrast, neutral tone, slight grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "An earlier Type 53 (ISO 200, 1958) used the same number.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/"
+  ]
+ },
+ {
+  "name": "Type 55 P/N",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1961-2008",
+  "look": "Positive/negative 4x5: razor detail, long creamy tonal scale, ragged chemical borders",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Print ISO 50, negative about 25-35. The famous frame edge and pod artefacts cannot be imitated by colour settings.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/",
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Type 56 Sepia",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1990s-2008",
+  "look": "Sepia 4x5 sheet film: warm brown antique tone, soft gradation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 12 · Midtones 36° 12 · Shadows 30° 10 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "ISO 200, later 400; years not verified. Tint approximated with colour grading.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/"
+  ]
+ },
+ {
+  "name": "Type 57",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 3000,
+  "status": "discontinued",
+  "years": "1961-2008",
+  "look": "ISO 3000 sheet film: fast, crisp, contrasty, surprisingly fine grain at 4x5",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 3200 (film was ISO 3000)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/"
+  ]
+ },
+ {
+  "name": "SX-70 Land Film",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 150,
+  "status": "discontinued",
+  "years": "1972-1979",
+  "look": "The original integral print: soft, low contrast, pastel colour drifting yellow-green with cyan shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 12 · Midtones 70° 6 · Shadows 190° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue -4, chroma -10 · Blue hue -8, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 150",
+   "nr": "Normal"
+  },
+  "note": "Pre-Time-Zero SX-70 film (1972, improved mid-1970s). No period palette description found; recipe sits between the catalogue's 600 and Time-Zero entries.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://en.wikipedia.org/wiki/Polaroid_SX-70"
+  ]
+ },
+ {
+  "name": "Spectra",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "1986-2008",
+  "look": "Wide-format integral colour: cleaner and a bit more saturated than 600, cool shadows, cream whites",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 65° 9 · Midtones 60° 4 · Shadows 205° 9 · Balance 0",
+   "color_blender": "Red chroma -4 · Green chroma -8 · Blue hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Also sold as Image and 1200; HD (1992) and Platinum/Extreme (1997) generations. Professional version Type 990.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/"
+  ]
+ },
+ {
+  "name": "Captiva 95 (Type 500)",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "1993-2007",
+  "look": "Small rectangular integral prints: soft, slightly cool colour, modest contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 65° 8 · Midtones 180° 3 · Shadows 210° 9 · Balance 0",
+   "color_blender": "Red chroma -6 · Green chroma -8 · Blue hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Captiva 95 / Vision 95, renamed Type 500 in 1998. No look description found; follows Spectra-era chemistry.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/"
+  ]
+ },
+ {
+  "name": "i-Zone",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "1999-2000s",
+  "look": "Thumbnail sticker prints: low contrast, washed colour, soft focus, greenish-yellow whites",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 70° 12 · Midtones 65° 6 · Shadows 200° 8 · Balance 0",
+   "color_blender": "Red chroma -8 · Green chroma -10 · Blue hue -8, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5 G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Pocket and sticker film; end year not verified.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html",
+   "https://125px.com/techdocs/polaroid/"
+  ]
+ },
+ {
+  "name": "600 Black and White",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "1997-2000s",
+  "look": "Integral black and white for 600 cameras: soft, low contrast, faintly warm greys",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "600 Extreme Monochrome. No look description found; end year not verified.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html"
+  ]
+ },
+ {
+  "name": "SX-70 Artistic TZ",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 150,
+  "status": "discontinued",
+  "years": "c. 2006-2008",
+  "look": "Last-run SX-70 film for manipulation: muted, warm-yellow, low contrast, soft and smeary",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 14 · Midtones 45° 8 · Shadows 35° 6 · Balance 0",
+   "color_blender": "Red chroma -10 · Yellow chroma -4 · Green hue -6, chroma -14 · Blue hue -6, chroma -14"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 150",
+   "nr": "Normal"
+  },
+  "note": "Final Time-Zero-type production sold after regular Time-Zero ended; years and ISO not firmly verified.",
+  "sources": [
+   "https://www.freestylephoto.com/"
+  ]
+ },
+ {
+  "name": "Artistic TZ Fade to Black",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2008-2009",
+  "look": "Experimental SX-70 film that darkens to near black within a day: murky browns, drowned shadows",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 10 · Shadows 25° 10 · Balance -30",
+   "color_blender": "Red chroma -8, brightness -4 · Yellow chroma -6, brightness -4 · Green hue -6, chroma -14, brightness -6 · Blue hue -6, chroma -14, brightness -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Leftover unstable material sold as an art film; ISO and years from secondary snippets only.",
+  "sources": [
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html"
+  ]
+ },
+ {
+  "name": "Polapan CT",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1983-2000s",
+  "look": "35mm instant black-and-white slide: silvery, grainy, continuous tone with dense blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html"
+  ]
+ },
+ {
+  "name": "Polagraph HC",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1983-2000s",
+  "look": "35mm instant high-contrast slide: hard graphic black and white, minimal greys",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html"
+  ]
+ },
+ {
+  "name": "Polablue BN",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 8,
+  "status": "discontinued",
+  "years": "1987-2000s",
+  "look": "Title-slide film: white lines on deep blue, a negative blue monochrome",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-3",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 235° 14 · Midtones 235° 16 · Shadows 240° 16 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B4",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 8; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Produces a negative white-on-blue image; a blue tint can be imitated but not the tone reversal.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html"
+  ]
+ },
+ {
+  "name": "Polachrome HCP",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1986-2000s",
+  "look": "High-contrast version of Polachrome: denser, harder additive colour with visible screen lines",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 5 · Midtones 0° 0 · Shadows 215° 8 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -8 · Yellow chroma -10 · Green chroma -14 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Same additive-screen base as Polachrome CS with high-contrast processing, for charts and graphics.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://asmfit2012.blogspot.com/2013/02/polaroid-history.html"
+  ]
+ },
+ {
+  "name": "PX 100 Silver Shade",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2010-2013",
+  "look": "First Impossible film: low-contrast monochrome that turns orange-brown sepia and fades",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 12 · Midtones 35° 12 · Shadows 30° 8 · Balance +20",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "For SX-70 cameras; First Flush Feb 2010, later Cool version with higher contrast. Tint approximated with colour grading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "PX 600 Silver Shade",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 600,
+  "status": "discontinued",
+  "years": "2010-2013",
+  "look": "Early Impossible monochrome for 600 cameras: warm sepia-grey, flat, misty highlights",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 8 · Midtones 38° 8 · Shadows 30° 5 · Balance +15",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 600",
+   "nr": "Normal"
+  },
+  "note": "Versions First Flush, UV+ (near neutral), Cool; Spectra equivalent PZ 600. Tint approximated with colour grading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "PX 70 Color Shade",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "2010-2012",
+  "look": "Early Impossible colour: mostly blue and cyan with hints of pink, washed out, very low contrast",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 8 · Midtones 215° 12 · Shadows 225° 14 · Balance 0",
+   "color_blender": "Red hue +10, chroma -8 · Orange chroma -12 · Yellow chroma -14 · Green chroma -14 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "First Flush July 2010, Push! Dec 2010; needed shielding from light and drifted blue over time.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "PX 680 Color Shade",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 680,
+  "status": "discontinued",
+  "years": "2011-2012",
+  "look": "Impossible's first fuller palette: odd greens, oranges and reds over a cool, hazy base",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 200° 6 · Shadows 220° 10 · Balance 0",
+   "color_blender": "Red hue +6, chroma +2 · Orange chroma +2 · Green hue +8, chroma -6 · Blue hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 680",
+   "nr": "Normal"
+  },
+  "note": "For 600 cameras; Spectra equivalent PZ 680.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "PX 70 Color Protection",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "2012-2014",
+  "look": "First self-shielding Impossible SX-70 colour: warm yellow-magenta cast, soft, pastel",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 335° 5 · Shadows 280° 6 · Balance 0",
+   "color_blender": "Red chroma +2 · Green hue -4, chroma -10 · Blue hue -6, chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "September 2012; more accurate than Color Shade but with a character of its own.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "PX 680 Color Protection",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 600,
+  "status": "discontinued",
+  "years": "2012-2014",
+  "look": "Impossible colour for 600 cameras: dreamy warm highlights, magenta-violet shadows, soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 10 · Midtones 330° 4 · Shadows 275° 8 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue -4, chroma -8 · Blue hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5 M1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 600",
+   "nr": "Normal"
+  },
+  "note": "September 2012; Spectra equivalent PZ 680 Color Protection.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "Impossible Color 600",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "2014-2017",
+  "look": "Mid-2010s Impossible colour: harder and less natural, orange-pink skin, teal-blue shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 20° 4 · Shadows 205° 10 · Balance 0",
+   "color_blender": "Red hue +4, chroma +4 · Orange chroma +4 · Green chroma -8 · Blue hue -8, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Renamed range (Color/B&W for SX-70, 600, Spectra, later I-Type). SX-70 version ISO 160.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "Impossible B&W 600 2.0",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "2015-2017",
+  "look": "Fast-developing Impossible black and white: strong contrast, cool neutral tone, chalky highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "B&W 2.0 chemistry (600 March 2015, SX-70 April 2015). No detailed look description found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V."
+  ]
+ },
+ {
+  "name": "Impossible Cyanograph",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 600,
+  "status": "discontinued",
+  "years": "2014-2015",
+  "look": "Cyan monochrome: both shadows and highlights rendered in shades of cyan-blue",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 195° 12 · Midtones 200° 16 · Shadows 210° 16 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 600",
+   "nr": "Normal"
+  },
+  "note": "Special editions for SX-70 (2014) and 600 (Jan 2015). Tint approximated with colour grading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "Color 600 and i-Type",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "current",
+  "years": "2017-",
+  "look": "Today's Polaroid colour: warm creamy whites, soft contrast, pastel blues, pinkish skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 30° 4 · Shadows 215° 7 · Balance 0",
+   "color_blender": "Red hue +2, chroma +2 · Orange chroma +2, brightness +2 · Green chroma -8 · Blue hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Polaroid Originals chemistry from Sept 2017; i-Type is the same film without a battery, also round-frame and 8x10 versions.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://en.wikipedia.org/wiki/List_of_photographic_films",
+   "https://www.polaroid.com/collections/instant-film"
+  ]
+ },
+ {
+  "name": "Color SX-70",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 160,
+  "status": "current",
+  "years": "2017-",
+  "look": "Slow modern Polaroid colour: paler and more delicate than 600, weak in low light, warm haze",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 10 · Midtones 35° 5 · Shadows 220° 6 · Balance 0",
+   "color_blender": "Red chroma -2 · Orange brightness +2 · Green chroma -10 · Blue hue -6, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Look from a 2019 review noting somewhat weak colour, especially in low light.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020",
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Go Color",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "current",
+  "years": "2021-",
+  "look": "Tiny Go prints: punchy for Polaroid, warm, slightly magenta, dense soft shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 9 · Midtones 330° 3 · Shadows 230° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +4 · Orange chroma +2 · Green chroma -8 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5 M0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Go film is colour only. No independent look description found; based on the current colour chemistry.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://www.polaroid.com/collections/instant-film"
+  ]
+ },
+ {
+  "name": "B&W 600 and i-Type",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "current",
+  "years": "2017-",
+  "look": "Modern Polaroid black and white: rich blacks, clean whites, balanced contrast with fine detail",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Chemistry updated May 2024 for richer detail and lighter contrast. i-Type is the same film without a battery.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://press.polaroid.com/236621-polaroid-upgrades-chemistry-of-black-white-film-richer-detail-lighter-contrast-unmatched-quality/"
+  ]
+ },
+ {
+  "name": "B&W SX-70",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 160,
+  "status": "current",
+  "years": "2017-",
+  "look": "Slow modern Polaroid black and white: gentler contrast than B&W 600, soft luminous greys",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "Duochrome Black and Yellow 600",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "2017-2020s",
+  "look": "Two-tone film: vivid yellow highlights over pure black shadows, hard contrast",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 16 · Midtones 55° 16 · Shadows 50° 6 · Balance +30",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A4",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Impossible/Third Man Records edition 2017, Polaroid edition 2020, 8x10 in 2023. Tint approximated with colour grading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "Duochrome Black and Red 600",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 600,
+  "status": "discontinued",
+  "years": "2017-2018",
+  "look": "Two-tone film: red highlights over black shadows, like a darkroom safelight",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 5° 16 · Midtones 5° 16 · Shadows 0° 6 · Balance +30",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A4 M2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 600",
+   "nr": "Normal"
+  },
+  "note": "Impossible Project Duochrome edition (also orange, pink, blue). Tint approximated with colour grading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://cjo.info/polaroid/articles/impossible-polaroid-retrospective-2010-2020"
+  ]
+ },
+ {
+  "name": "Duochrome Black and Green 600",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "2022-2023",
+  "look": "Two-tone film: green highlights over black shadows, night-vision feel",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 130° 16 · Midtones 130° 16 · Shadows 135° 6 · Balance +30",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G4",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Polaroid Duochrome edition, June 2022. Tint approximated with colour grading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V."
+  ]
+ },
+ {
+  "name": "Reclaimed Blue 600",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "2023-2024",
+  "look": "Blue-and-white monochrome with high contrast, made by cross-reacting colour film chemistry",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 12 · Midtones 225° 16 · Shadows 235° 16 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "April 2023 limited run. Tint approximated with colour grading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaroid_B.V.",
+   "https://press.polaroid.com/224112-reclaimed-blue-600-film-faq/"
+  ]
+ },
+ {
+  "name": "Reclaimed Purple 600",
+  "brand": "Polaroid",
+  "kind": "special",
+  "iso": 640,
+  "status": "current",
+  "years": "2026-",
+  "look": "Purple monochrome: dreamlike violet tones from reclaimed chemistry",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-3",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 285° 12 · Midtones 280° 16 · Shadows 275° 14 · Balance 0",
+   "color_blender": "Red chroma -15 · Orange chroma -15 · Yellow chroma -15 · Green chroma -15 · Cyan chroma -15 · Blue chroma -15 · Purple chroma -15 · Magenta chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift M3 B1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 640",
+   "nr": "Normal"
+  },
+  "note": "Limited edition launched May 2026 (Reclaimed Blue chemistry plus a red dye); may sell out. ISO assumed to match 600 film. Tint approximated with colour grading.",
+  "sources": [
+   "https://www.polaroid.com/collections/instant-film"
+  ]
+ },
+ {
+  "name": "Dufaycolor",
+  "brand": "Dufay",
+  "kind": "special",
+  "iso": 10,
+  "status": "discontinued",
+  "years": "1935-1957",
+  "look": "Additive screen film: muted, dense colour seen through a fine red-green-blue line mesh",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 220° 6 · Balance 0",
+   "color_blender": "Red chroma -8, brightness -4 · Yellow chroma -10 · Green chroma -12, brightness -2 · Blue chroma -6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 10; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "About ASA 10. The visible reseau pattern cannot be imitated by colour settings.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Ilford/Dufaycolor.html",
+   "https://filmcolors.org/timeline-entry/1257/"
+  ]
+ },
+ {
+  "name": "Autochrome",
+  "brand": "Lumiere",
+  "kind": "special",
+  "iso": 1,
+  "status": "discontinued",
+  "years": "1907-1930s",
+  "look": "Pointillist starch-grain colour on glass: dark, dreamy, soft pastels with glowing reds and greens",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 40° 10 · Midtones 30° 6 · Shadows 260° 8 · Balance 0",
+   "color_blender": "Red hue +4, chroma +4, brightness -4 · Orange chroma +2 · Green chroma -6, brightness -4 · Blue chroma -12, brightness -4 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M0.5",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 100 (film was ISO 1; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Effective speed was far below ISO 1 (tripod exposures); iso 1 is a placeholder. The starch-grain mosaic cannot be imitated by colour settings.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re"
+  ]
+ },
+ {
+  "name": "Lumicolor",
+  "brand": "Lumiere",
+  "kind": "special",
+  "iso": 6,
+  "status": "discontinued",
+  "years": "1933-1953",
+  "look": "Autochrome on film: finer, more regular colour grain, still dark, soft and painterly (Filmcolor in sheets)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 5 · Shadows 250° 7 · Balance 0",
+   "color_blender": "Red hue +4, chroma +4, brightness -4 · Green chroma -6, brightness -4 · Blue chroma -10, brightness -4 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5 M0.5",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 100 (film was ISO 6; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Roll/pack Lumicolor 1933-53 and sheet Filmcolor 1931-53. Speed not documented in sources found; ISO 6 is a rough estimate.",
+  "sources": [
+   "https://filmcolors.org/timeline-entry/39523/",
+   "https://filmcolors.org/timeline-entry/39519/"
+  ]
+ },
+ {
+  "name": "Alticolor",
+  "brand": "Lumiere",
+  "kind": "special",
+  "iso": 12,
+  "status": "discontinued",
+  "years": "1952-1955",
+  "look": "Last additive Lumiere roll film: brighter and more transparent than Autochrome, speckled colour grain",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 240° 6 · Balance 0",
+   "color_blender": "Red hue +4, chroma +4, brightness -2 · Green chroma -4, brightness -2 · Blue chroma -8, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 12; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "About ASA 12 (forum source only).",
+  "sources": [
+   "https://filmcolors.org/timeline-entry/39513/"
+  ]
+ },
+ {
+  "name": "Lumichrome",
+  "brand": "Lumiere",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1931-1952",
+  "look": "French orthochromatic roll film of the 1930s: pale skies, dark lips, soft old-lens glow",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "26 deg Scheiner (28 from 1950); ISO equivalent approximate. Ortho type implied by the name. No look review found.",
+  "sources": [
+   "https://lumiere.click-clack.fr/les-pellicules.html"
+  ]
+ },
+ {
+  "name": "Super Lumichrome",
+  "brand": "Lumiere",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1933-1950s",
+  "look": "Faster French ortho snapshot film: bright, a little grainy, blue-sensitive tonality",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "26 deg Scheiner, 28 from 1935, 29 from 1955; ISO equivalent approximate. No look review found.",
+  "sources": [
+   "https://lumiere.click-clack.fr/les-pellicules.html"
+  ]
+ },
+ {
+  "name": "Altipan",
+  "brand": "Lumiere",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1949-1965",
+  "look": "Post-war French pan film: classic thick-emulsion greys, moderate contrast and grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Sold in grades 17, 21 and 23 (DIN-type); the common Altipan 21 is ISO 100. No look review found.",
+  "sources": [
+   "https://lumiere.click-clack.fr/les-pellicules.html",
+   "http://www.35one20.com/2019/04/14/a-54-years-old-lumiere-altipan/"
+  ]
+ },
+ {
+  "name": "Pancola",
+  "brand": "Hauff",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1930s-1950s",
+  "look": "Pre-war German pan roll film: soft thick-emulsion tonality, gentle highlights, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Hauff / Hauff-Leonar Pancola 17/10 DIN on a 1930s exposure table; later Pancola 17/18/21. Years and look weakly documented.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Hauff",
+   "https://photobutmore.de/vintagephoto/belichtungstabellen/"
+  ]
+ },
+ {
+  "name": "Panchro 125",
+  "brand": "Indu",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "c. 1978-2000s",
+  "look": "Indian studio and street staple: ORWO NP22-type soft gradation with gritty grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "note": "Hindustan Photo Films, Ooty; roll film made under a 1977 ORWO licence (NP 15/22/27), box seen dated 1993. Look inferred from ORWO NP22.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Hindustan_Photo_Films",
+   "https://www.filmatlas.com/entry/686"
+  ]
+ }
+]

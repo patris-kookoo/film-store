@@ -1,0 +1,4928 @@
+[
+ {
+  "name": "Agfacolor Negativ T",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 20,
+  "status": "discontinued",
+  "years": "1949-1956",
+  "look": "Unmasked early colour negative: pastel, brownish warmth, weak greens, soft contrast and coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 40° 14 · Midtones 35° 10 · Shadows 30° 8 · Balance 0",
+   "color_blender": "Red chroma -8, brightness -3 · Orange chroma -6 · Green hue -8, chroma -16 · Blue chroma -14 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 20; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Leverkusen Agfacolor Negativfilm T (daylight); a tungsten type K also existed. Recipe is an estimate from period prints.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor CN17",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1956-1971",
+  "look": "Unmasked universal negative: gentle pastel colour, warm skin, olive greens, soft blues",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 12 · Midtones 34° 8 · Shadows 28° 8 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange brightness +3 · Green hue -8, chroma -14 · Blue chroma -12 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Includes the masked CN17M/CN17S (1963-1968). Look inferred from period prints and descriptions.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor CN14",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 20,
+  "status": "discontinued",
+  "years": "1958-1966",
+  "look": "Slow fine-grain unmasked negative: pastel and warm like CN17 with a little more bite",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 11 · Midtones 34° 8 · Shadows 28° 7 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange brightness +3 · Green hue -8, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 20; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Sold only as 135-20.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor CNS",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1968-1975",
+  "look": "Double-masked 70s Agfa: warm reddish skin, brown-tinged shadows, muted olive greens",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 12 · Midtones 28° 8 · Shadows 22° 9 · Balance 0",
+   "color_blender": "Red hue +3, chroma +6 · Orange chroma +2 · Green hue -7, chroma -12 · Blue chroma -10 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Also sold in professional form as Agfacolor 80S / 80L Professional.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor CNS 2",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1971-1982",
+  "look": "Finer-grained CNS for pocket cameras: warm reds, earthy greens (also sold as Agfacolor Pocket Special)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 34° 11 · Midtones 27° 7 · Shadows 22° 8 · Balance 0",
+   "color_blender": "Red hue +3, chroma +7 · Orange chroma +2 · Green hue -6, chroma -11 · Blue chroma -9 · Cyan chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor CNS 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1978-1984",
+  "look": "First C-41 Agfa at 400: warm, grainy, slightly muddy shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 11 · Midtones 26° 7 · Shadows 20° 10 · Balance 0",
+   "color_blender": "Red hue +3, chroma +6 · Green hue -5, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XR 200",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1984-1989",
+  "look": "1980s Agfa colour: warm reds, soft contrast, a touch more grain than XR 100",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 30° 10 · Midtones 25° 6 · Shadows 20° 8 · Balance 0",
+   "color_blender": "Red hue +3, chroma +8 · Green chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Kept consistent with the existing XR 100 / XR 400 entries. Later boxed as XR 200i.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XRG 100",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1989-c. 1994",
+  "look": "Late-80s Agfa: brighter and cleaner than XR, strong reds, warm neutral balance (XRC in the USA)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 8 · Midtones 26° 5 · Shadows 20° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +10 · Orange chroma +2 · Green chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XRG 200",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1989-c. 1994",
+  "look": "Punchy warm consumer colour with strong reds and slightly subdued greens (XRC 200 in the USA)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 8 · Midtones 26° 5 · Shadows 20° 7 · Balance 0",
+   "color_blender": "Red hue +2, chroma +10 · Orange chroma +2 · Green chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XRG 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1989-c. 1994",
+  "look": "Warm reds and visible grain; softer saturation than the slower XRG films",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 8 · Midtones 26° 5 · Shadows 20° 8 · Balance 0",
+   "color_blender": "Red hue +2, chroma +9 · Green chroma -9 · Blue chroma -7"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XRS 100",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1984-c. 1996",
+  "look": "Professional Agfa negative: accurate, warm-neutral colour with fine grain and high sharpness",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 7 · Midtones 26° 4 · Shadows 20° 5 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Green chroma -6 · Blue chroma -5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XRS 200",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1984-c. 1996",
+  "look": "Professional all-rounder: natural warm-neutral colour, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 7 · Midtones 26° 4 · Shadows 20° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Green chroma -7 · Blue chroma -5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XRS 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1984-c. 1996",
+  "look": "Professional 400: natural colour, warm skin, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 7 · Midtones 26° 4 · Shadows 20° 7 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6 · Green chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor XRS 1000",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 1000,
+  "status": "discontinued",
+  "years": "1984-c. 1996",
+  "look": "Fast 80s negative: coarse grain, muted warm colour, flat shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 32° 8 · Midtones 26° 6 · Shadows 20° 12 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -4 · Green chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor HDC 100",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1994-2001",
+  "look": "1990s Agfa consumer colour: vivid reds, clean whites, cooler shadows than XRG (later HDC plus)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 6 · Midtones 0° 0 · Shadows 210° 4 · Balance 0",
+   "color_blender": "Red chroma +10 · Orange chroma +3 · Yellow chroma +4 · Green chroma -4 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Covers HDC and HDC plus (c. 1997-2001).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor HDC 200",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 1994-2001",
+  "look": "Vivid reds and warm skin, punchy holiday colour (later HDC plus; APS version sold as Futura 200)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 6 · Midtones 0° 0 · Shadows 210° 4 · Balance 0",
+   "color_blender": "Red chroma +10 · Orange chroma +3 · Yellow chroma +4 · Green chroma -5 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Covers HDC and HDC plus (c. 1997-2001).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor HDC 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1994-2001",
+  "look": "Punchy reds with noticeable grain and slightly cool shadows (later HDC plus 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 6 · Midtones 0° 0 · Shadows 210° 5 · Balance 0",
+   "color_blender": "Red chroma +9 · Orange chroma +3 · Yellow chroma +3 · Green chroma -6 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Covers HDC and HDC plus (c. 1997-2001).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfa Vista 100",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2001-2009",
+  "look": "Saturated warm reds, crisp and fine-grained; the cleanest of the Vista family",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 6 · Midtones 0° 0 · Shadows 215° 4 · Balance 0",
+   "color_blender": "Red chroma +12 · Orange chroma +4 · Yellow chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Leverkusen-made to 2005, then Ferrania-made AgfaPhoto Vista 100 (2005-2009). Matches the catalog Vista 200.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfa Vista 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2001-2009",
+  "look": "Saturated red-leaning budget colour with visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 6 · Midtones 0° 0 · Shadows 215° 5 · Balance 0",
+   "color_blender": "Red chroma +12 · Orange chroma +4 · Yellow chroma +5 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Leverkusen-made to 2005, then Ferrania-made AgfaPhoto Vista 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfa Vista 800",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "2001-2009",
+  "look": "Fast Vista: warm, saturated reds, coarse grain and murky shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 7 · Midtones 30° 3 · Shadows 210° 8 · Balance 0",
+   "color_blender": "Red chroma +10 · Orange chroma +3 · Green chroma -6 · Blue chroma -5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Agfa's only ISO 800 colour negative; Ferrania-made from 2005.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto Vista Plus 200",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2009-2018",
+  "look": "Fuji-made budget colour: bright greens, cool shadows, clean reds (Poundland film)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 3 · Shadows 180° 7 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +2 · Green hue +5, chroma +8 · Blue hue -4, chroma +4 · Magenta chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Rebranded Fujicolor C200/Superia 200, hence the Fuji palette rather than the Agfa one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto Vista Plus 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2009-2018",
+  "look": "Fuji-made 400: punchy, greens and blues lively, cool-leaning shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 4 · Shadows 180° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue +5, chroma +8 · Blue hue -4, chroma +5 · Magenta chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Generally taken to be Fujicolor Superia X-Tra 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto Vista Plus 100",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2009-2018",
+  "look": "Fuji-made 100: fine grain, crisp neutral-cool colour with vivid greens",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 3 · Shadows 180° 6 · Balance 0",
+   "color_blender": "Red chroma +5 · Green hue +5, chroma +8 · Blue hue -4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Rebranded Fujicolor Superia 100.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto Color 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "2024-",
+  "look": "Maskless new-era colour: muted, grainy, green-tinged shadows and soft pastel highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 6 · Midtones 140° 5 · Shadows 165° 9 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -4 · Green hue +6, chroma -6 · Blue chroma -10 · Cyan chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Probably an InovisCoat/Wolfen emulsion related to NC400/NC500.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor Ultra 50",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 1990-2001",
+  "look": "Extremely saturated landscape negative: blazing reds, deep greens and blues, high contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+3",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 5 · Midtones 0° 0 · Shadows 220° 5 · Balance 0",
+   "color_blender": "Red chroma +14 · Orange chroma +6 · Yellow chroma +8 · Green chroma +12, brightness -3 · Blue chroma +12, brightness -4 · Magenta chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "The vivid member of Agfa's professional Triade.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfa Ultra 100",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2001-2005",
+  "look": "Ultra-saturated consumer film: candy reds, strong blues and greens, hard contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+3",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 5 · Midtones 0° 0 · Shadows 215° 5 · Balance 0",
+   "color_blender": "Red chroma +14 · Orange chroma +5 · Yellow chroma +8 · Green chroma +10, brightness -3 · Blue chroma +10, brightness -3 · Magenta chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor Optima 125",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "c. 1990-1996",
+  "look": "Balanced professional negative: natural saturation between Ultra and Portrait, neutral greys",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 5 · Midtones 0° 0 · Shadows 215° 3 · Balance 0",
+   "color_blender": "Red chroma +5 · Green chroma -3 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "Middle film of the Agfa Triade.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor Optima 100",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1996-2005",
+  "look": "Eye Vision professional film: natural, neutral colour with clean reds and fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 4 · Midtones 0° 0 · Shadows 215° 3 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +2 · Green chroma -2 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Launched as Optima II 100, also labelled Optima Prestige 100.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor Optima 200",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 1993-2005",
+  "look": "Natural, slightly warm professional colour; honest greens and gentle contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 5 · Midtones 0° 0 · Shadows 215° 3 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +2 · Green chroma -3 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Optima 200, Optima II 200 and Optima Prestige 200 generations.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor Optima 400",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1993-2005",
+  "look": "Natural colour at 400: warm skin, restrained saturation, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 5 · Midtones 0° 0 · Shadows 215° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +2 · Green chroma -4 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Optima 400, Optima II 400 and Optima Prestige 400 generations.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor Portrait 160",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "c. 1990-2005",
+  "look": "Soft pastel portrait film: low contrast, gentle saturation, creamy warm skin (also Portrait XPS 160)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 7 · Midtones 32° 5 · Shadows 200° 3 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4, brightness +5 · Yellow chroma -4 · Green hue -4, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "The soft member of the Agfa Triade.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor 80S Professional",
+  "brand": "Agfa",
+  "kind": "neg",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "c. 1972-1981",
+  "look": "Studio version of CNS: warm skin, earthy greens, a little cleaner and softer than CNS",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 10 · Midtones 28° 7 · Shadows 22° 7 · Balance 0",
+   "color_blender": "Red hue +3, chroma +5 · Orange brightness +2 · Green hue -6, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "A tungsten/long-exposure type 80L was sold alongside.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor Neu",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1936-1957",
+  "look": "The first coupler-incorporated slide film: soft pastel colour, brownish reds, pale skies",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 45° 12 · Midtones 35° 10 · Shadows 25° 10 · Balance 0",
+   "color_blender": "Red hue +4, chroma -4, brightness -4 · Orange chroma -4 · Green hue -8, chroma -14 · Blue chroma -12, brightness +3 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Speed rose from about ISO 3 to 15 DIN; post-war sold as Agfacolor Umkehrfilm T. Recipe from surviving slides.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfacolor CK",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "c. 1963-1972",
+  "look": "Tungsten-balanced CT18 sibling: brownish warmth indoors, strong blue cast in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 8 · Midtones 28° 6 · Shadows 230° 8 · Balance 0",
+   "color_blender": "Red hue +3, chroma +4, brightness -4 · Green hue -6, chroma -12 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome CT21",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1974-1984",
+  "look": "Faster CT18: the same warm, brownish Agfa slide colour with more grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 12 · Midtones 28° 10 · Shadows 22° 12 · Balance 0",
+   "color_blender": "Red hue +3, chroma +4, brightness -4 · Green hue -6, chroma -14 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Agfacolor CT21 until 1978. Kept in line with the catalog CT18.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome 64",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1974-1983",
+  "look": "North American Agfa slide film: warm, red-brown bias, strong contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 11 · Midtones 28° 9 · Shadows 22° 11 · Balance 0",
+   "color_blender": "Red hue +3, chroma +6, brightness -4 · Orange chroma +2 · Green hue -6, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Process AP 41 like CT18.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome 50S Professional",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1968-1986",
+  "look": "Professional CT18-era slide film: warm neutral, rich reds, softer than Kodachrome",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 9 · Midtones 28° 7 · Shadows 22° 8 · Balance 0",
+   "color_blender": "Red hue +2, chroma +6, brightness -3 · Green hue -5, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome 50L Professional",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1968-1986",
+  "look": "Tungsten studio slide film: warm neutral under lamps, deep blue in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 6 · Midtones 28° 4 · Shadows 230° 8 · Balance 0",
+   "color_blender": "Red hue +2, chroma +5, brightness -3 · Green hue -5, chroma -10 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome CT 64",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 1982-1986",
+  "look": "Early E-6 Agfa slide film: warm, slightly yellow-red, moderate saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 5 · Shadows 25° 6 · Balance 0",
+   "color_blender": "Red hue +2, chroma +5 · Orange chroma +2 · Green hue -4, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "End date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome CT 100",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1984-1999",
+  "look": "Consumer E-6 Agfa: warm, natural colour with earthy greens and gentle contrast (CT 100i, CT 100x)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 7 · Midtones 30° 4 · Shadows 25° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +2 · Green hue -4, chroma -6 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Spans CT 100 (1984), CT 100i (1992) and CT 100x (1995).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome CT 200",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1982-1992",
+  "look": "First E-6 Agfa slide film: warm, a little grainy, soft saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 5 · Shadows 25° 7 · Balance 0",
+   "color_blender": "Red chroma +5 · Orange chroma +2 · Green hue -4, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "CT Precisa 100",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1999-2005",
+  "look": "Leverkusen consumer slide film: stronger colour than CT 100x, warm reds, soft tonal scale",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 0° 0 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +3 · Yellow chroma +4 · Green chroma -2 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Agfa-made original; the later AgfaPhoto versions are separate entries/notes.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "CT Precisa 200",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1999-2005",
+  "look": "Warm, natural Agfa slide colour with a little grain; flattering skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 30° 3 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +3 · Green chroma -4 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto CT Precisa 100 (Fuji)",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2009-2018",
+  "look": "Fuji-made slide film: clean neutral colour, vivid cyan-blue skies; loved for cross-processing",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 0° 0 · Midtones 0° 0 · Shadows 240° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Green chroma +6 · Cyan hue -4, chroma +10 · Blue chroma +10, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Believed to be Fujichrome Provia 100F or Sensia-type stock. A Ferrania-made version was sold 2005-2009.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome 50 RS",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1984-1995",
+  "look": "Professional E-6 Agfa: warm neutral, rich but natural colour, fine grain (later RS 50 Plus)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 30° 3 · Shadows 25° 4 · Balance 0",
+   "color_blender": "Red chroma +7 · Orange chroma +2 · Green hue -3, chroma -4 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome 100 RS",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1984-1995",
+  "look": "Professional E-6 Agfa: warm neutral colour, natural skin, moderate saturation (later RS 100 Plus)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 30° 3 · Shadows 25° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +2 · Green hue -3, chroma -5 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome 200 RS",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1984-1995",
+  "look": "Warm neutral professional slide film with a little grain (later RS 200 Plus)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 6 · Midtones 30° 3 · Shadows 25° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +2 · Green hue -3, chroma -6 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome 1000 RS",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 1000,
+  "status": "discontinued",
+  "years": "1984-1995",
+  "look": "Very fast slide film: huge grain, muted warm colour, low saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 6 · Shadows 25° 10 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -3 · Green chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome RSX 50",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1995-2005",
+  "look": "Neutral, natural professional slide film: fine grain, delicate greys, subtle saturation (RSX II from 1999)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 220° 3 · Balance 0",
+   "color_blender": "Red chroma +5 · Orange chroma +2 · Green chroma -2 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Spans RSX and RSX II.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome RSX 100",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1995-2005",
+  "look": "Neutral professional slide film known for natural skin and restrained colour (RSX II from 1999)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 220° 3 · Balance 0",
+   "color_blender": "Red chroma +5 · Orange chroma +2 · Green chroma -3 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Spans RSX and RSX II.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfachrome RSX 200",
+  "brand": "Agfa",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1995-2005",
+  "look": "Slightly subdued, natural colour with flattering skin and soft contrast (RSX II from 1999)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 35° 3 · Shadows 220° 3 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma +2 · Green chroma -5 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Spans RSX and RSX II; the same emulsion later appeared as Rollei CR200.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Isopan FF",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 16,
+  "status": "discontinued",
+  "years": "c. 1935-1968",
+  "look": "Ultra-fine-grain slow film: smooth, silvery tones with crisp detail (Leverkusen Isopan IFF)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 16; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Isopan F",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "c. 1935-1979",
+  "look": "Classic fine-grain pan film: gentle gradation, long grey scale, mild contrast (Isopan IF 17)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Isochrom F",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "c. 1933-1960s",
+  "look": "Orthochromatic roll film: pale skies, dark lips and reds, old-snapshot tonality",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Recipe uses the green filter to mimic red-blind response.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Isopan ISS",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1935-c. 1980",
+  "look": "The standard German snapshot film: soft, long-scale greys with classic grain (Isopan Super Special)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Isopan Ultra",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "c. 1935-1979",
+  "look": "Fast press film of its day: grainy, open shadows, coarse if overexposed (Isopan ISU, later ISO 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Isopan Record",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 1250,
+  "status": "discontinued",
+  "years": "c. 1955-1968",
+  "look": "Ultra-fast available-light film: big grain, soft highlights, smoky shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 1250",
+   "nr": "Low"
+  },
+  "note": "No official ISO; best rated around EI 1250 per period data.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfaortho 25",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 1968-1989",
+  "look": "Orthochromatic ultra-fine-grain film: hard contrast, white skies, dark reds",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Agfaortho 25 Professional; a document-type emulsion.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfapan 200",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1968-1989",
+  "look": "Portrait sheet film: smooth grain, soft gradation, flattering skin tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Agfapan 200 Professional, sheet film only.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfapan 1000",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 1000,
+  "status": "discontinued",
+  "years": "1968-c. 1982",
+  "look": "Very fast reportage film: coarse grain, hard, sooty blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  },
+  "note": "Agfapan 1000 Professional.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfapan Vario-XL",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "c. 1981-1989",
+  "look": "Chromogenic black and white: creamy, nearly grainless highlights and long soft scale",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "C-41 type dye-image film usable from ISO 125 to 1600; usually shot around 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfa APX 25",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1989-2000",
+  "look": "Legendary slow film: razor sharp, virtually grainless, brilliant highlights and deep blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Successor of Agfapan 25; recipe matches that catalog entry.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Agfa APX 400",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1989-2005",
+  "look": "Classic cubic-grain 400: pronounced crisp grain, long grey scale, softer than Tri-X",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Includes Agfapan AP 400; leftover stock sold as Rollei Retro 400 and AgfaPhoto APX 400 until c. 2012.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto APX 100 (new emulsion)",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2013-",
+  "look": "Harman-made budget film: clean medium contrast, fine regular grain, less bite than the old APX",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Similar to Kentmere Pan 100.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto APX 400 (new emulsion)",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2013-",
+  "look": "Harman-made budget 400: soft-shouldered, grainy, slightly flat with open shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Similar to Kentmere Pan 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "AgfaPhoto APX 200",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "2026-",
+  "look": "Harman-made 200: moderate contrast with a bit more punch and grain than APX 100",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Listed on Wikipedia as launched 2026, similar to Kentmere Pan 200; verify availability.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Scala 200x",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 1995-2005",
+  "look": "Black-and-white slide film: luminous highlights, deep clean blacks, silvery mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Reversal film based on the APX 100 emulsion; needed the proprietary Scala process.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Dia-Direct",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1970s-1995",
+  "look": "Fine-grain black-and-white slide film: crisp, contrasty, projection-ready tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Later the ISO 12 Dia Direct DD 12 Professional.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Copex Rapid",
+  "brand": "Agfa",
+  "kind": "bw",
+  "iso": 50,
+  "status": "current",
+  "years": "2000s-",
+  "look": "Microfilm shot as camera film: extreme sharpness, no visible grain, steep contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Agfa-Gevaert Copex Rapid AHU converted by Maco; also sold as SPUR DSX. Needs low-contrast developer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Gevapan 27",
+  "brand": "Gevaert",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "c. 1950-1964",
+  "look": "Belgian fine-grain film: smooth, soft-contrast greys with delicate detail",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Number is the Scheiner speed; dates approximate (range ended with the Agfa merger).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Gevapan 30",
+  "brand": "Gevaert",
+  "kind": "bw",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "c. 1950-1964",
+  "look": "Everyday 1950s pan film: mellow mid-tones, moderate grain, gentle contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Gevapan 33",
+  "brand": "Gevaert",
+  "kind": "bw",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "c. 1950-1964",
+  "look": "Fast 1950s film: soft gradation with obvious grain and open shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 160",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Gevapan 36",
+  "brand": "Gevaert",
+  "kind": "bw",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "c. 1955-1964",
+  "look": "High-speed press film: coarse grain, flat highlights, gritty mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Gevachrome 30",
+  "brand": "Gevaert",
+  "kind": "bw",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "c. 1935-1950s",
+  "look": "Orthochromatic box-camera film: light skies, dark reds, strong old-fashioned contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Gevacolor N5",
+  "brand": "Gevaert",
+  "kind": "neg",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1950-c. 1964",
+  "look": "Agfa-type 1950s negative: pastel, warm-brown cast, soft olive greens and pale blues",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 45° 12 · Midtones 38° 9 · Shadows 30° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue -8, chroma -14 · Blue chroma -12 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Unmasked (ASA 25 then 40); a masked N5 Mask followed. Recipe estimated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Gevacolor R5",
+  "brand": "Gevaert",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 1950-1964",
+  "look": "Agfa-type 1950s slide film: soft colour, bluish-green shadows, warm faded highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 0° 0 · Shadows 190° 8 · Balance 0",
+   "color_blender": "Red chroma -4, brightness -3 · Orange chroma -4 · Green hue -6, chroma -12 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Speed rose from ASA 12 to 50 over its life. Recipe estimated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pergrano 14",
+  "brand": "Perutz",
+  "kind": "bw",
+  "iso": 20,
+  "status": "discontinued",
+  "years": "1937-1960s",
+  "look": "Thin-layer ultra-fine-grain film: biting sharpness, bright contrast, almost no grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 20; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Speed given as 14 DIN / 20 ASA in 1959.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Perpantic 17",
+  "brand": "Perutz",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1933-1960s",
+  "look": "Fine-grain pan film with medium contrast and smooth, green-sensitive tonality (120 as Perpantic 18)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Rectepan sensitisation with high yellow-green sensitivity.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Peromnia 21",
+  "brand": "Perutz",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1930s-1960s",
+  "look": "General-purpose Munich film: balanced greys, moderate grain, soft shoulder",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Peromnia 25",
+  "brand": "Perutz",
+  "kind": "bw",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "c. 1957-1960s",
+  "look": "Fast film with extra red sensitivity: grainy, pale skin, open shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Orange",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Persenso",
+  "brand": "Perutz",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "c. 1929-1950s",
+  "look": "Soft-working orthochromatic film: wide latitude, pale skies, dark reds",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Later Neo-Persenso.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Perutz Color C18",
+  "brand": "Perutz",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1958-1970s",
+  "look": "Munich slide film: soft, slightly cool and greenish colour, gentle reds, low contrast for a slide",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 5 · Midtones 150° 4 · Shadows 190° 8 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -4 · Green hue +4, chroma -6 · Blue chroma -4 · Cyan chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Later Agfa-made Peruchrome C18. Palette estimated from surviving slides.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Peruchrome C19",
+  "brand": "Perutz",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 1975-1984",
+  "look": "Agfa-made budget slide film: CT18-like brown warmth with slightly softer colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 36° 11 · Midtones 28° 9 · Shadows 24° 10 · Balance 0",
+   "color_blender": "Red hue +3, chroma +3, brightness -3 · Green hue -6, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Perucolor",
+  "brand": "Perutz",
+  "kind": "neg",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "c. 1975-1984",
+  "look": "Agfa-made budget negative: CNS-type warm reds and earthy greens, modest saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 34° 11 · Midtones 27° 8 · Shadows 22° 9 · Balance 0",
+   "color_blender": "Red hue +3, chroma +5 · Green hue -6, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Perucolor / Perucolor 20 at 80 ASA, replaced by C-41 Perucolor 100 in 1984.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "Primera 200",
+  "brand": "Perutz",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Agfa-made drugstore film: HDC-like vivid reds and warm skin, a bit grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 6 · Midtones 0° 0 · Shadows 210° 4 · Balance 0",
+   "color_blender": "Red chroma +9 · Orange chroma +3 · Yellow chroma +3 · Green chroma -5 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "From memory of the green-box Perutz Primera line; not confirmed in a written source during this research.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Colour_Darkroom/Early_Perutz.html"
+  ]
+ },
+ {
+  "name": "ORWO NP10",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 8,
+  "status": "discontinued",
+  "years": "1964-1968",
+  "look": "Ultra-slow, ultra-fine-grain film: glassy smooth tones and steep contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 8; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Former Agfa Wolfen Isopan FF.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO NP15",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1966-1994",
+  "look": "Slow East German film: very fine grain, crisp, bright contrast (later ORWO PAN 25)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO NP18",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1964-1968",
+  "look": "Early ORWO fine-grain film: smooth greys, moderate contrast (ex Agfa Isopan F)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO NP20",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1966-c. 1992",
+  "look": "The GDR everyday film: soft gradation, fine but visible grain, gentle highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO NP27",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1964-c. 1992",
+  "look": "Fast GDR film with extended red sensitivity: coarse grain, pale skin, dark skies",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Orange",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO NP30",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1983-c. 1990",
+  "look": "Ultra-fast 120 film: very coarse grain and soft, murky tonality",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO NP7",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1960s-1990",
+  "look": "Cine negative respooled for stills: softer and grainier than NP27, flat mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "35mm motion-picture negative; speed 27 DIN per packaging.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/orwo-np55-sensivity.41235"
+  ]
+ },
+ {
+  "name": "ORWO NP55",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1960s-1990",
+  "look": "Fine-grain cine negative shot as still film: long soft scale, low contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Speed quoted between ISO 55 and 80; 64 used.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/orwo-np55-sensivity.41235"
+  ]
+ },
+ {
+  "name": "ORWO UP15",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1964-c. 1991",
+  "look": "Black-and-white slide film: very fine grain, dense blacks and sparkling highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO PAN 100",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1991-2005",
+  "look": "Post-reunification Wolfen film: classic soft-shouldered greys, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Probably an improved NP20 in DX cassettes; PAN 125 was the NP22 equivalent.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO PAN 400",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1991-c. 1999",
+  "look": "NP27 in a new box: grainy, red-sensitive, strong mid-tone contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Orange",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO UN54",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "1990s-",
+  "look": "Cine negative with a long, gentle grey scale, glowing highlights and fine classic grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "FilmoTec/ORWO cine stock, also boxed as Wolfen UN54 and Lomography Potsdam Kino.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWO N74 plus",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2000-2013",
+  "look": "Fast cine negative: gritty grain, deep blacks, snappy mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Replaced by N75; the base of Lomography Berlin Kino.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ORWO"
+  ]
+ },
+ {
+  "name": "ORWO N75",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2013-",
+  "look": "Fast cine negative: strong grain with slightly softer highlights than N74 plus",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Start year approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ORWO"
+  ]
+ },
+ {
+  "name": "Wolfen NP100",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2022-",
+  "look": "UN54 with anti-halation dye: crisp fine grain, clean highlights, rich mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Wolfen P400",
+  "brand": "ORWO",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2022-",
+  "look": "Former surveillance film: gritty, contrasty, limited shadow detail (true speed about 250)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Wolfen NC500",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "2022-",
+  "look": "Desaturated, grainy colour with green-leaning shadows and pale warm highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 7 · Midtones 130° 6 · Shadows 160° 10 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -6 · Yellow chroma -4 · Green hue +6, chroma -4 · Blue chroma -12 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1.5",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Based on Agfa XT320 cine chemistry; box name 500, rated ISO 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Wolfen NC400",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "2023-",
+  "look": "Muted maskless colour: cooler than NC500, soft greens, slightly less grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 150° 5 · Shadows 185° 9 · Balance 0",
+   "color_blender": "Red chroma -5 · Orange chroma -5 · Green hue +5, chroma -4 · Blue chroma -8 · Cyan chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Wolfen NC200",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 200,
+  "status": "current",
+  "years": "2025-",
+  "look": "Gentle, slightly muted colour with warm highlights and green-tinged shadows; finer grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 6 · Midtones 120° 3 · Shadows 170° 7 · Balance 0",
+   "color_blender": "Red chroma -2 · Orange chroma -3 · Green hue +4, chroma -3 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Also sold as Kono Color 200; Optik Oldschool OptiColour 200 is the orange-masked version.",
+  "sources": [
+   "https://petapixel.com/2026/06/05/film-friday-optik-opticolour-is-a-new-color-film-that-goes-by-many-names/"
+  ]
+ },
+ {
+  "name": "Agfacolor Ultra T (Wolfen)",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1954-1964",
+  "look": "East German unmasked negative: pastel, yellowish warmth, dull greens, soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 8 · Shadows 100° 5 · Balance 0",
+   "color_blender": "Red chroma -8 · Orange chroma -6 · Yellow chroma -4 · Green hue -6, chroma -14 · Blue chroma -14 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "VEB Agfa Wolfen; sold 1964-1966 as ORWOcolor NT18. Recipe estimated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOcolor NC16",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1964-1974",
+  "look": "Unmasked GDR negative: washed-out pastel colour, yellow-green cast, weak reds",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 10 · Midtones 70° 6 · Shadows 110° 6 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -8 · Green hue -4, chroma -12 · Blue chroma -14 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOcolor NC17 Mask",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1965-1968",
+  "look": "First masked ORWO negative: muted, a little warmer and cleaner than NC16",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 9 · Midtones 60° 5 · Shadows 100° 5 · Balance 0",
+   "color_blender": "Red chroma -8 · Orange chroma -6 · Green hue -4, chroma -12 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A0.5 G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOcolor NC19",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1969-1990",
+  "look": "The GDR family-album look: faded colour, yellow-green cast, brick reds, cyan-poor skies",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 10 · Midtones 65° 6 · Shadows 100° 7 · Balance 0",
+   "color_blender": "Red hue +4, chroma -6 · Orange chroma -6 · Green hue -4, chroma -12 · Blue chroma -14 · Cyan chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "NC19 Mask 1969-1972, improved NC19 from 1972.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOcolor NC21",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1982-1991",
+  "look": "Late GDR negative: muted colour with greenish shadows and brick reds, slightly crisper than NC19",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 9 · Midtones 65° 5 · Shadows 110° 7 · Balance 0",
+   "color_blender": "Red hue +4, chroma -4 · Orange chroma -5 · Green hue -4, chroma -10 · Blue chroma -12 · Cyan chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOcolor QRS 100",
+  "brand": "ORWO",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990-1994",
+  "look": "The last Wolfen colour negative, C-41: plain, slightly dull colour with a faint green bias",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 6 · Midtones 80° 3 · Shadows 130° 5 · Balance 0",
+   "color_blender": "Red chroma -2 · Orange chroma -3 · Green chroma -6 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Launched as ORWOcolor PR 100 (1990).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOchrom UT16",
+  "brand": "ORWO",
+  "kind": "slide",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1964-1978",
+  "look": "Slow East German slide film: cool, magenta-blue cast with pale, faded colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 6 · Midtones 300° 5 · Shadows 300° 12 · Balance 0",
+   "color_blender": "Red chroma -8 · Orange chroma -8 · Yellow chroma -10 · Green chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1 M1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "ORWOcolor UT16 until 1968 (ex Agfacolor Ultra T). Consistent with the catalog UT18.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOchrom UT20",
+  "brand": "ORWO",
+  "kind": "slide",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1978-1987",
+  "look": "Faster ORWO slide film: cool magenta-violet cast, weak greens, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 6 · Midtones 300° 5 · Shadows 295° 13 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -8 · Yellow chroma -10 · Green chroma -14"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1 M1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOchrom UT21",
+  "brand": "ORWO",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1984-1994",
+  "look": "ISO 100 ORWO slide film: bluish-magenta cast, faded reds, grainy (later ORWOchrom DIA 21)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 225° 7 · Midtones 300° 5 · Shadows 295° 13 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -8 · Yellow chroma -10 · Green chroma -14 · Blue chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1.5 M1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "An earlier UT21 was made 1965-1973.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOchrom UT23",
+  "brand": "ORWO",
+  "kind": "slide",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1982-1989",
+  "look": "Fast ORWO slide film: coarse grain, cold violet shadows, thin washed-out colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 225° 7 · Midtones 290° 6 · Shadows 285° 14 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -10 · Yellow chroma -12 · Green chroma -14"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1.5 M1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 160",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "ORWOchrom UK17",
+  "brand": "ORWO",
+  "kind": "slide",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1974-1990",
+  "look": "Tungsten ORWO slide film: neutral-cool under lamps, heavy blue-violet in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 230° 8 · Midtones 260° 6 · Shadows 280° 12 · Balance 0",
+   "color_blender": "Red chroma -8 · Orange chroma -6 · Yellow chroma -8 · Green chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3.5 M0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "KB 14",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 20,
+  "status": "discontinued",
+  "years": "1952-1973",
+  "look": "Thin-layer single-coat classic: dazzling acutance, fine grain, sparkling highlights (R 14 in 120)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 20; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Dr. C. Schleussner original, ortho-panchromatic.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "KB 17",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1952-1973",
+  "look": "Thin-emulsion 1950s film: very sharp, silvery tones, light skies from low red sensitivity (R 17)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "KB 21",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1952-1973",
+  "look": "1950s all-round film: sharp, classic grain, glowing highlights (R 21 in 120)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "KB 27",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1960-1973",
+  "look": "Fast Schleussner film: coarse grain, soft blacks, open shadows (R 27 in 120)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Adox Color C 18",
+  "brand": "Adox",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1960-1964",
+  "look": "Rare Frankfurt slide film: soft, slightly cool-green colour with muted reds",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 6 · Midtones 140° 4 · Shadows 200° 7 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue +3, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Replaced the ISO 25 C 15 (1958-1960). Few references survive; recipe is a best estimate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Adox Color NC 17",
+  "brand": "Adox",
+  "kind": "neg",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1956-1964",
+  "look": "1950s home-processable negative: pale pastel colour, warm cast, weak greens",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 45° 11 · Midtones 38° 8 · Shadows 60° 5 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -6 · Green hue -6, chroma -14 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Recipe is a best estimate from the film type.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "CHS 25 Art",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 2005-2012",
+  "look": "1950s-formula film: luminous highlights, very fine grain, pale skies (Efke KB 25)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Made by Fotokemika to the old Adox formula; low red sensitivity.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "CHS 50 Art",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 2005-2012",
+  "look": "Old-style single-layer film: glowing highlights, rich greys, fine grain (Efke KB 50)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "CHS 100 Art",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2005-2012",
+  "look": "Vintage look: pearly highlights, classic visible grain, light skies and soft skin (Efke KB 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "CHS 100 II",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2013-",
+  "look": "Re-made 1950s emulsion: ortho-panchromatic, bright skies, crisp classic grain, long grey scale",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "CMS 20 II",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 20,
+  "status": "current",
+  "years": "2010-",
+  "look": "The sharpest film made: grainless, clinical detail, steep contrast unless tamed (earlier CMS 20)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 20; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Agfa Copex HDP microfilm; original CMS 20 from about 2007. Also sold as SPUR Orthopan UR.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Silvermax 100",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2012-2020",
+  "look": "APX 100-like film with extra silver: deep blacks, very long tonal scale, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Wikipedia dates the last run 2016-2020; first sold about 2012.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scala 160",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "2016-2020",
+  "look": "Black-and-white slide film: brilliant whites, velvety blacks, long projection scale",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Silvermax emulsion sold for reversal processing.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scala 50",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 50,
+  "status": "current",
+  "years": "2019-",
+  "look": "Fine-grain black-and-white slide film: hard, bright, with dark skies from extended red sensitivity",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Yellow",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "HR-50 emulsion sold for reversal.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "HR-50",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 50,
+  "status": "current",
+  "years": "2018-",
+  "look": "Super-panchromatic aerial-based film: ultra-fine grain, strong contrast, darkened skies",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Modified Agfa Aviphot 80.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "IR-HR Pro 50",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "2018-2021",
+  "look": "Unmodified HR-50 for infrared work: black skies and pale foliage through a deep red filter",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Red",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Near-infrared look only partly reproducible.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pan 25",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 2008-2010",
+  "look": "Very fine-grain slow film on clear base: steep contrast, clean whites, deep blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Coated by FilmoTec; same film as Rollei Pan 25. Dates approximate.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/adox-pan-25-discontinued.77496/"
+  ]
+ },
+ {
+  "name": "Ortho 25",
+  "brand": "Adox",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 2009-2018",
+  "look": "Orthochromatic clear-base film: very sharp, hard contrast, light skies and dark reds",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Listed as discontinued on adox.de; production dates not stated there (approximate here).",
+  "sources": [
+   "https://www.adox.de/?p=3027"
+  ]
+ },
+ {
+  "name": "Color Implosion",
+  "brand": "Adox",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2012-2017",
+  "look": "Deliberately broken colour: big grain, burning reds, bleached toxic greens and cyan shadows",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "+1",
+   "color_grading": "Highlights 60° 8 · Midtones 20° 5 · Shadows 185° 12 · Balance 0",
+   "color_blender": "Red chroma +14, brightness -4 · Orange chroma +6 · Yellow hue -6, chroma -8 · Green hue +8, chroma -14 · Blue hue -8, chroma -10 · Cyan chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 G1",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Result varied strongly with exposure (ISO 100-400); recipe is the ISO 100 red-forward look.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Color Mission 200",
+  "brand": "Adox",
+  "kind": "neg",
+  "iso": 200,
+  "status": "current",
+  "years": "2022-",
+  "look": "Vibrant, warm colour with strong reds and yellows, lively greens and medium grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 35° 3 · Shadows 210° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +4 · Yellow chroma +6 · Green chroma +4 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Single finite batch (coated by InovisCoat); may be sold out.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Retro 80S",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 80,
+  "status": "current",
+  "years": "2009-",
+  "look": "Aerial-film sharpness: very fine grain, punchy contrast, dark skies, glowing skin",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Agfa Aviphot Pan 80, red sensitivity to about 750 nm.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Retro 100",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2006-2012",
+  "look": "Original Agfa APX 100 in a Rollei box: sharp, rich mid-tones, classic grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Leftover Leverkusen APX 100 master rolls; a matching Retro 400 was APX 400. Dates approximate.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/cease-of-production-of-rollei-r3.44009"
+  ]
+ },
+ {
+  "name": "Retro 400S",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2008-",
+  "look": "Contrasty super-panchromatic 400: hard blacks, bright skin, darkened skies, crisp grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Agfa Aviphot Pan 400 on polyester base.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Infrared 400",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2008-",
+  "look": "Near-infrared film: black skies and glowing white foliage with a deep red or IR filter",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Red",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Aviphot Pan 400; the Wood effect cannot be produced by settings.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Superpan 200",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "2007-",
+  "look": "Extended-red aerial film: bold contrast, dramatic skies, fine tight grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Agfa Aviphot Pan 200.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "RPX 25",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 25,
+  "status": "current",
+  "years": "2014-",
+  "look": "Slow, ultra-fine-grain film: bright contrast, clean highlights, deep blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Yellow",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "RPX 100",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2011-",
+  "look": "Classic general-purpose film: smooth mid-tones, fine grain, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Harman-made, similar to Kentmere 100. Wikipedia gives 2014; first sold about 2011.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "RPX 400",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2011-",
+  "look": "Traditional 400 with APX-like character: clear grain, flexible, gently contrasty",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Harman-made, similar to Kentmere 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Ortho 25 plus",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 25,
+  "status": "current",
+  "years": "2007-",
+  "look": "Orthochromatic clear-base film: very high sharpness, strong contrast, white skies, dark lips",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Rollei Ortho 25 until 2017, then Ortho 25 plus.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "ATP 1.1",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "c. 2007-2015",
+  "look": "Technical Pan substitute: grainless, extremely sharp, hard contrast with dark skies",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Advanced Technical Pan, super-panchromatic; dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pan 25",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 2005-2010",
+  "look": "Improved ORWO NP15 on clear base: fine grain, crisp, good for black-and-white slides",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Coated by FilmoTec, Wolfen.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/cease-of-production-of-rollei-r3.44009"
+  ]
+ },
+ {
+  "name": "R3",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2004-2008",
+  "look": "Wide-latitude film usable from ISO 25 to 6400: gritty, near-infrared sensitive, dark skies",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Orange",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Formerly Maco Cube 400c, made by FilmoTec.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Retro 100 Tonal",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2008-2013",
+  "look": "Ortho-panchromatic clear-base film: pale skies, dark reds, smooth sculpted skin tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Same emulsion as Maco PO 100c; dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Blackbird",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2012-",
+  "look": "Creative-edition film: very high contrast, inky blacks, harsh sparkling highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Originally ISO 64 (2012), re-introduced 2019 as ISO 25-100.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Paul & Reinhold",
+  "brand": "Rollei",
+  "kind": "bw",
+  "iso": 640,
+  "status": "current",
+  "years": "2020-",
+  "look": "Anniversary film: fine grain for its speed, natural contrast, smooth greys",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 640",
+   "nr": "Low"
+  },
+  "note": "Limited edition for 100 years of Rollei; may be sold out.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Digibase CN200",
+  "brand": "Rollei",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2008-2017",
+  "look": "Maskless aerial-based negative: muted retro colour, warm yellowish highlights, soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 9 · Midtones 40° 4 · Shadows 190° 5 · Balance 0",
+   "color_blender": "Red chroma -2 · Orange chroma -3 · Yellow chroma +3 · Green hue -4, chroma -8 · Blue chroma -10 · Cyan chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Agfa Aviphot Color X100; later just Rollei CN 200.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Scanfilm CN400",
+  "brand": "Rollei",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2009-2013",
+  "look": "Maskless 400 for scanning: low contrast, pastel colour, grainy with warm highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 40° 4 · Shadows 190° 6 · Balance 0",
+   "color_blender": "Red chroma -3 · Orange chroma -4 · Green hue -4, chroma -10 · Blue chroma -10 · Cyan chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1.5",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Agfa Aviphot Color X400 without mask; dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Digibase CR200",
+  "brand": "Rollei",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 2008-2017",
+  "look": "Agfa RSX II 200 emulsion: warm, yellowish, subdued colour with grain and gentle contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 9 · Midtones 40° 5 · Shadows 30° 4 · Balance 0",
+   "color_blender": "Red chroma +3 · Orange chroma +3 · Yellow chroma +5 · Green hue -5, chroma -8 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Agfa Aviphot Chrome 200; also sold as Rollei Chrome CR200.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Crossbird",
+  "brand": "Rollei",
+  "kind": "special",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2012-2022",
+  "look": "Slide film for cross-processing: yellow-green highlights, hard contrast, crushed teal shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 75° 14 · Midtones 90° 6 · Shadows 190° 12 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow hue +6, chroma +10 · Green hue +8, chroma +6 · Blue hue -8, chroma -6 · Cyan chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 G2",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "CR200 emulsion in creative-edition packaging; recipe shows the C-41 cross-processed look.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Redbird",
+  "brand": "Rollei",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2012-",
+  "look": "Redscale: everything turns red, orange and amber, with dark crushed shadows",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 20 · Midtones 20° 18 · Shadows 10° 14 · Balance 0",
+   "color_blender": "Red chroma +12 · Orange chroma +12 · Yellow hue -10, chroma +6 · Green hue -15, chroma -15 · Blue chroma -15, brightness -8 · Cyan chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A4",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Reverse-wound colour negative; re-introduced 2018.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Nightbird",
+  "brand": "Rollei",
+  "kind": "special",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 2010-2016",
+  "look": "High-speed redscale: dark blood-reds and oranges, heavy grain, black shadows",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 30° 18 · Midtones 15° 18 · Shadows 5° 15 · Balance -10",
+   "color_blender": "Red chroma +10, brightness -4 · Orange chroma +10 · Yellow hue -12, chroma +4 · Green hue -15, chroma -15 · Blue chroma -15, brightness -10 · Cyan chroma -15"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A4 M0.5",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Shot at EI 500-800; dates approximate.",
+  "sources": [
+   "https://www.freestylephoto.com/66025-Rollei-NightBird-800-ISO-Redscale-Color-Negative-Film-127-Size"
+  ]
+ },
+ {
+  "name": "Variochrome",
+  "brand": "Rollei",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2017-2018",
+  "look": "Converted old slide stock: earthy warm colour, heavy grain, lifted milky blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 35° 7 · Shadows 25° 9 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma +4 · Yellow chroma +4 · Green hue -6, chroma -12 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2.5",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Limited edition usable at ISO 200-400.",
+  "sources": [
+   "https://emulsive.org/reviews/film-reviews/rollei-film-reviews/film-review-rollei-vario-chrome-color-slide-film-in-35mm-format"
+  ]
+ },
+ {
+  "name": "Macophot UP 100 Plus",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1995-2008",
+  "look": "Old-fashioned universal pan film: soft contrast, visible classic grain, mellow greys",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Contract-coated (reported to be Fomapan 100-like); dates approximate.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/film-id-up100.28250/"
+  ]
+ },
+ {
+  "name": "Macophot UP 400 Plus",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1995-2008",
+  "look": "Traditional fast film: coarse grain, flat-ish highlights, gritty mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Dates approximate.",
+  "sources": [
+   "https://filmphotography.eu/en/maco-up-400-plus/"
+  ]
+ },
+ {
+  "name": "Macophot UP 64c",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 1998-2004",
+  "look": "Efke 50-type single-layer film on clear base: luminous highlights, fine grain, pale skies",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Close to Efke 50 per Photrio; discontinued 2003 or 2004.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/macophot-64c-info.10486/"
+  ]
+ },
+ {
+  "name": "Macophot IR 820c",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1998-2003",
+  "look": "True infrared film to 820 nm: white foliage, black skies, soft grain with an IR filter",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Red",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Made by Fotokemika; continued as Efke IR820. Infrared response cannot be set in camera.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/re-start-of-maco-ir-820c.25625"
+  ]
+ },
+ {
+  "name": "Macophot IR 820c Aura",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2002-2003",
+  "look": "Infrared film without anti-halation layer: glowing haloed highlights and dreamy white foliage",
+  "hard": true,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+2",
+   "filter": "Red",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Special version of IR 820c; halation glow cannot be simulated.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/re-start-of-maco-ir-820c.25625"
+  ]
+ },
+ {
+  "name": "Cube 400c",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1998-2004",
+  "look": "Near-infrared-sensitive fast film: gritty grain, dark skies, wide latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Orange",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Made by FilmoTec; became Rollei R3. Dates approximate.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/cease-of-production-of-rollei-r3.44009"
+  ]
+ },
+ {
+  "name": "TP 64c",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 2003-2006",
+  "look": "Technical Pan-type film: virtually grainless, very high resolution, steep contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Dates approximate.",
+  "sources": [
+   "https://www.freestylephoto.com/63203-Maco-TP-64C-(Tech-Pan-Type)-120-size"
+  ]
+ },
+ {
+  "name": "ORT 25c",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 1998-2008",
+  "look": "Orthochromatic fine-grain film: bleached skies, dark reds, brisk contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "PO 100c",
+  "brand": "Maco",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1998-2008",
+  "look": "Ortho-panchromatic clear-base film: light skies, darker skin and reds, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Later Rollei Retro 100 Tonal; dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ }
+]

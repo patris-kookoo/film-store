@@ -1,0 +1,50 @@
+[
+ {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/AGFAPan_100_Kleinbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:AGFAPan_100_Kleinbild.jpg",
+  "title": "AGFAPan 100 Kleinbild",
+  "credit": "Banffy",
+  "license": "CC BY-SA 3.0",
+  "pack": false
+ },
+ {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0d/AGFApan_100_Format_9x12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:AGFApan_100_Format_9x12.jpg",
+  "title": "AGFApan 100 Format 9x12",
+  "credit": "Banffy",
+  "license": "CC BY-SA 3.0",
+  "pack": false
+ },
+ {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Agfapan_25_and_100_Professional_120_film_Epired_1992_and_1983_%2851879135864%29.jpg/960px-Agfapan_25_and_100_Professional_120_film_Epired_1992_and_1983_%2851879135864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Agfapan_25_and_100_Professional_120_film_Epired_1992_and_1983_(51879135864).jpg",
+  "title": "Agfapan 25 and 100 Professional 120 film Epired 1992 and 1983 (51879135864)",
+  "credit": "Joost J. Bakker  IJmuiden",
+  "license": "CC BY 2.0",
+  "pack": true
+ },
+ {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/AGFA_Planfilm_Pan_100_Kerbungshinweis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:AGFA_Planfilm_Pan_100_Kerbungshinweis.jpg",
+  "title": "AGFA Planfilm Pan 100 Kerbungshinweis",
+  "credit": "Banffy",
+  "license": "CC BY-SA 4.0",
+  "pack": false
+ },
+ {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Der_K%C3%A4shammer_Wuppertal_1980_01.jpg/960px-Der_K%C3%A4shammer_Wuppertal_1980_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Der_K%C3%A4shammer_Wuppertal_1980_01.jpg",
+  "title": "Der K\u00e4shammer Wuppertal 1980 01",
+  "credit": "Banffy",
+  "license": "CC BY-SA 4.0",
+  "pack": false
+ },
+ {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Winter_Nordatlantik%2C_Sturm%2C_Beaufort_10%2C_achterliche_See_%281957%29.jpg/960px-Winter_Nordatlantik%2C_Sturm%2C_Beaufort_10%2C_achterliche_See_%281957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Winter_Nordatlantik,_Sturm,_Beaufort_10,_achterliche_See_(1957).jpg",
+  "title": "Winter Nordatlantik, Sturm, Beaufort 10, achterliche See (1957)",
+  "credit": "Buonasera",
+  "license": "CC BY-SA 3.0",
+  "pack": false
+ }
+]

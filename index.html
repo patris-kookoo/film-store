@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Film Store</title>
+<!--fonts-->
+<style>
+/* Design system
+   Colour  neutral greys, so the surround does not tint how a photo or a film box reads; one signal red; the film boxes carry the colour.
+   Type    Barlow for text, Barlow Condensed in tracked capitals for labels (as engraved on a lens barrel), monospace for settings and counters (as on a camera read-out).
+   Shape   4px spacing steps; small radii (--r1 controls, --r2 inputs and buttons, --r3 panels). */
+:root{--pad:22px;--dock:460px;--bg:#f3f3f1;--panel:#fff;--ink:#161616;--mute:#666663;--line:#dbdbd8;--accent:#c8102e;--ok:#2e7d4f;--warn:#a86200;--chip:#e8e8e5;
+  --sans:"Barlow",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;--cond:"Barlow Condensed","Barlow","Arial Narrow",-apple-system,system-ui,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --r1:4px;--r2:6px;--r3:10px}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--panel:#1c1c1c;--ink:#efefec;--mute:#9c9c98;--line:#2f2f2e;--accent:#ff4d5e;--ok:#6fcf97;--warn:#f2b84b;--chip:#272726}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.45 var(--sans);font-variant-numeric:tabular-nums}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px var(--pad) 0}
+.top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+h1{font:600 19px/1 var(--cond);letter-spacing:.16em;text-transform:uppercase;margin:0;display:flex;align-items:center;gap:9px;white-space:nowrap}
+h1::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--accent)}
+.count{color:var(--mute);font-size:13px}
+nav{display:flex;gap:4px;margin-top:12px}
+nav button{border:0;background:none;color:var(--mute);font:inherit;font-weight:600;padding:9px 14px;border-bottom:3px solid transparent;cursor:pointer}
+nav button.on{color:var(--ink);border-color:var(--accent)}
+nav .pill{background:var(--accent);color:#fff;border-radius:10px;font-size:11px;padding:1px 7px;margin-left:6px}
+main{padding:16px var(--pad) 80px;max-width:1280px;margin:0 auto}
+#roll,#bag{max-width:860px}
+.filters{display:grid;gap:10px;margin-bottom:18px}
+input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;max-width:100%}
+#q{width:100%;font-size:16px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;white-space:nowrap;cursor:pointer}
+.chip small{color:var(--mute);margin-left:5px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.on small{color:inherit;opacity:.7}
+.chips i{flex:none;width:1px;height:20px;background:var(--line);margin:0 4px}
+.chip.clear{border-color:transparent;background:none;color:var(--accent);font-weight:600}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.box{position:relative;display:flex;flex-direction:column;aspect-ratio:4/5;font-size:15px;background:var(--bg);color:var(--fg);border-radius:.3em;overflow:hidden;box-shadow:inset -.6em 0 0 rgba(0,0,0,.13),inset 0 0 0 1px rgba(0,0,0,.18),0 .6em 1.1em -.4em rgba(0,0,0,.4)}
+.box::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,.2),transparent 35%,transparent 70%,rgba(0,0,0,.1));pointer-events:none}
+.box .bm{padding:.75em 1.3em 0 .8em;font:800 1.35em/1 "Helvetica Neue",Arial,sans-serif;color:var(--mk);letter-spacing:-.01em}
+.box .band{margin:auto 0;background:var(--ac);color:var(--acfg);padding:.6em 1.3em .6em .8em;font-weight:700;line-height:1.15}
+.box .band.long{font-size:.85em}
+.box .ft{display:flex;align-items:flex-end;justify-content:space-between;gap:.4em;padding:0 1.3em .7em .8em}
+.box .ft b{font:800 1.9em/.9 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em}
+.box .ft span{font-size:.68em;text-transform:uppercase;letter-spacing:.08em;opacity:.85;text-align:right;line-height:1.3}
+.box[data-brand="Kodak"] .bm{font-style:italic;font-weight:900}
+.box[data-brand="Fujifilm"] .bm{text-transform:uppercase;font-weight:900;font-size:1.2em;letter-spacing:.01em}
+.box[data-brand="Ilford"] .bm,.box[data-brand="ORWO"] .bm,.box[data-brand="Foma"] .bm{text-transform:uppercase;letter-spacing:.16em;font-size:1.1em}
+.box[data-brand="CineStill"] .bm{text-transform:uppercase;font-weight:500;letter-spacing:.14em;font-size:1.05em}
+.box[data-brand="Lomography"] .bm{text-transform:lowercase;font-size:1.2em}
+.box[data-brand="Polaroid"] .band{border-top:.45em solid;border-image:linear-gradient(90deg,#e94b35,#f29c1f,#f7d038,#3aa655,#2a7fc9) 1}
+.box[data-brand="3M"] .bm{font-size:2em;font-weight:900}
+.box[data-brand="Fuji X Weekly"] .bm{font:italic 700 1.1em/1 Georgia,serif}
+.box.big,.box.mini{width:var(--w);font-size:calc(var(--w)/10);flex:none}
+.box.big{--w:clamp(112px,30vw,170px)}
+.box.mini{--w:40px}.box.mini .ft{visibility:hidden}
+.hero{display:flex;gap:16px;align-items:flex-start;margin:8px 0 6px}
+.hero h2{margin-top:0}
+.src{font-size:12.5px;color:var(--mute)}.src a{color:inherit}
+.iso{font:700 12px/1 var(--mono);border:1.5px solid var(--ink);color:var(--ink);border-radius:4px;padding:3px 5px}
+.tag{background:var(--chip);border-radius:20px;padding:2px 8px;font-size:11px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:4px}
+.s-ready .dot{background:var(--ok)}.s-need .dot{background:var(--line);border:1px solid var(--mute)}.s-cam .dot{background:var(--warn)}
+.btn{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:9px 14px;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.danger{color:var(--accent);border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.small{padding:5px 10px;font-size:13px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}
+.panel h2{margin:0 0 4px;font:600 18px/1.2 var(--sans)}
+.panel p.sub{margin:0 0 14px;color:var(--mute)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0}
+.slot{border:1px dashed var(--line);border-radius:10px;padding:10px 12px;min-height:64px;display:flex;gap:10px;align-items:center}
+.slot.full{border-style:solid;background:var(--bg)}
+.slot:not(.full){min-height:44px;padding:6px 12px}
+.slot .n{font:700 13px var(--mono);color:var(--mute);width:32px}
+.slot .t{flex:1;min-width:0}.slot .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slot .t small{color:var(--mute)}
+.x{border:0;background:none;color:var(--mute);cursor:pointer;font-size:18px;line-height:1;padding:4px}
+.counter{font:700 56px/1 var(--mono);letter-spacing:-.02em}
+.counter small{font-size:22px;color:var(--mute)}
+.bar{height:10px;background:var(--chip);border-radius:6px;overflow:hidden;margin:12px 0}
+.bar i{display:block;height:100%;background:var(--accent)}
+.note{background:var(--chip);border-radius:8px;padding:10px 12px;font-size:13.5px;color:var(--ink);margin:10px 0}
+.note.warn{border-left:4px solid var(--warn)}.note.ok{border-left:4px solid var(--ok)}
+aside{position:fixed;top:0;right:0;bottom:0;width:min(var(--dock),100%);background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(0,0,0,.18);z-index:20;transform:translateX(105%);transition:transform .18s;display:flex;flex-direction:column}
+aside.open{transform:none}
+.dbody{flex:1;overflow:auto;overscroll-behavior:contain;padding:16px 20px 24px}
+.dfoot{display:flex;gap:10px;padding:12px 20px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--panel)}
+.dfoot .btn{flex:1;padding:12px 10px}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:15;opacity:0;pointer-events:none;transition:opacity .18s}
+body.has-detail .scrim{opacity:1;pointer-events:auto}
+details.sec{border-top:1px solid var(--line);margin-top:14px}
+details.sec summary{cursor:pointer;padding:12px 0 6px;font:600 13px/1 var(--cond);text-transform:uppercase;letter-spacing:.11em;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fline{display:flex;gap:8px;width:100%;text-align:left;border:0;background:none;color:var(--ink);font:12.5px/1.3 var(--mono);padding:6px 2px;cursor:pointer}
+.fline b{color:var(--accent);letter-spacing:.1em}.fline span{flex:1}.fline i{font-style:normal;color:var(--mute)}
+#fpanel{display:grid;gap:10px;padding:2px 0 6px}#fpanel[hidden]{display:none}
+.filters{margin-bottom:4px}
+.shelfh{position:sticky;top:var(--hh,0px);z-index:2;background:var(--bg);display:flex;justify-content:space-between;margin:14px 0 0;padding:9px 2px 7px;font:600 13px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;color:var(--mute)}
+.shelfh small{font:inherit}
+.film{display:flex;align-items:center;gap:12px;padding:6px 2px 6px 8px;border-bottom:1px solid var(--line);cursor:pointer}
+.film:hover{background:var(--chip)}
+.film.sel{background:var(--accent);color:#fff;border-radius:10px;border-color:transparent}
+.film .t{flex:1;min-width:0}
+.film .t b{display:block;font-weight:600;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.film .t small{display:block;color:var(--mute);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.film.sel .t small{color:inherit;opacity:.85}
+.film .inb{font:700 10.5px/1 var(--mono);border:1.5px solid currentColor;border-radius:4px;padding:3px 5px}
+.film .box{box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.star{flex:none;border:0;background:none;width:40px;height:40px;font-size:21px;line-height:1;color:var(--mute);opacity:.5;cursor:pointer}
+.star.on{color:#f0a800;opacity:1}
+.film.sel .star{color:#fff;opacity:.7}.film.sel .star.on{color:#ffe07a;opacity:1}
+.dhead{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line)}
+.dhead .ttl{text-align:center;font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dhead .x{font-size:28px;width:40px;height:40px}
+.dhead .star{font-size:24px}
+aside h3{font:600 13px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;color:var(--mute);margin:26px 0 10px}
+aside h3:first-child{margin-top:2px}
+.strip{--sh:clamp(150px,27vh,250px);display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;margin:0 -20px;padding:0 20px 6px;scrollbar-width:thin}
+.strip>*{flex:none;height:var(--sh);border-radius:3px;overflow:hidden}
+.strip a,.strip .sk{background:var(--chip);min-width:calc(var(--sh)*.66)}.strip .sk{width:calc(var(--sh)*1.4)}
+.strip img{height:100%;width:auto;display:block}
+.strip .box.big{--w:calc(var(--sh)*.8)}
+.look{margin:16px 0 10px;font-size:16px}
+table.spec{width:100%;border-collapse:collapse}
+.spec tr{border-top:1px solid var(--line)}
+.spec th{text-align:left;font:600 13px/1.5 var(--cond);letter-spacing:.09em;text-transform:uppercase;color:var(--mute);padding:12px 14px 11px 0;vertical-align:top;white-space:nowrap}
+.spec td{text-align:right;font:14px/1.5 var(--mono);padding:10px 0;vertical-align:top}
+@media (max-width:640px){
+  :root{--pad:16px}
+  header{padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:10px}
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:6;margin:0;gap:0;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  nav button{flex:1;padding:14px 4px 12px;border-bottom:0;border-top:3px solid transparent;margin-top:-1px}
+  main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  .toast{bottom:calc(76px + env(safe-area-inset-bottom));width:max-content}
+  input[type=search],select{font-size:16px;min-height:44px}
+  .chip{padding:9px 14px;font-size:14px}
+  .btn{min-height:44px}.btn.small{padding:8px 14px;font-size:14px}
+  .x{min-width:44px;min-height:44px}
+  .dbody{padding:14px 16px 20px}.dhead{padding-left:16px;padding-top:calc(10px + env(safe-area-inset-top))}.dfoot{padding-left:16px;padding-right:16px}
+  aside{border-left:0}
+  .counter{font-size:44px}
+  .panel{padding:14px}
+  .row>select,.row>input[type=search]{flex:1 1 100%;max-width:none!important}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.toast{position:fixed;left:50%;bottom:84px;z-index:60;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:10px;z-index:40;max-width:90%;display:none}
+.hist{font-size:13.5px;color:var(--mute)}.hist div{padding:5px 0;border-top:1px solid var(--line)}
+.empty{color:var(--mute);padding:30px 0;text-align:center}
+.steps{margin:6px 0 0;padding-left:20px}.steps li{margin:3px 0}
+#qr svg{display:block;border-radius:8px}.plink{font-size:13px;word-break:break-all;user-select:all}
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+@media (min-width:900px){
+  :root{--side:380px}
+  .scrim{display:none}
+  body[data-tab=shelf] main{width:var(--side);max-width:none;margin:0;padding:10px 12px 40px;border-right:1px solid var(--line);min-height:calc(100vh - var(--hh,0px))}
+  body[data-tab=shelf] aside{left:var(--side);top:var(--hh,0px);width:auto;transform:none;transition:none;box-shadow:none;border-left:0;background:var(--bg);z-index:4}
+  body:not([data-tab=shelf]) aside{display:none}
+  #closed{visibility:hidden}
+  .dbody{padding:18px 28px 28px}.strip{margin:0 -28px;padding:0 28px 6px}
+  .dfoot{justify-content:flex-end;background:var(--bg);padding:12px 28px}.dfoot .btn{flex:none;min-width:190px}
+}
+@media (max-width:899px){body.has-detail{overflow:hidden}}
+@media (max-width:640px){.strip{margin:0 -16px;padding:0 16px 6px}.star{width:44px;height:44px}.film{padding-left:2px}}
+.help{margin-left:auto;border:0;background:none;color:var(--mute);font:inherit;font-size:13.5px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
+nav svg{display:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:root{--star:#a87400}
+@media (prefers-color-scheme:dark){:root{--star:#f5b301}}
+.star.on{color:var(--star)}
+.film.sel{background:var(--ink);color:var(--bg)}
+.film.sel .star,.film.sel .star.on{color:inherit}.film.sel .star.on{opacity:1}
+.intro{display:flex;gap:10px;align-items:flex-start;background:var(--chip);border-radius:10px;padding:12px 6px 12px 14px;margin:10px 0 2px;font-size:14px}
+.intro div{flex:1}.intro .btn{margin-top:8px}
+.strip a{position:relative}
+.cr{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 5px;font-size:10.5px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);padding:22px;width:min(540px,calc(100% - 28px));max-height:86vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h2{font:600 22px/1.2 var(--sans);margin:0 0 10px}
+dialog h3{font:600 13px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px}
+dialog p{margin:0 0 8px}dialog dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}dialog dt{font-weight:600}dialog dd{margin:0;color:var(--mute)}
+dialog .steps li{margin:7px 0}
+.dact{justify-content:flex-end;margin-top:18px}
+@media (max-width:640px){
+  nav button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 4px 7px;font-size:11.5px}
+  nav svg{display:block}
+  nav .pill{position:absolute;top:5px;left:calc(50% + 9px);margin:0}
+  .help{padding:10px 0}
+}
+.dash{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.dash .panel{margin:0;grid-column:span 12;display:flex;flex-direction:column}
+.dash .panel>.row:last-child{margin-top:auto;padding-top:14px}
+.dash h2{display:flex;align-items:baseline;gap:10px}.dash h2 small{font:500 12.5px/1 -apple-system,system-ui,sans-serif;color:var(--mute)}
+.dash .more{margin-left:auto;border:0;background:none;color:var(--mute);font:500 13px/1 -apple-system,system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
+.box.mid{--w:84px;width:var(--w);font-size:calc(var(--w)/10);flex:none}
+.tiles{display:flex;gap:12px;overflow-x:auto;padding:10px 2px 6px;scrollbar-width:thin}
+.tile{flex:none;width:92px;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:0;cursor:pointer}
+.tile>b{display:block;margin-top:9px;font-size:13px;font-weight:600;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tile>small{display:block;color:var(--mute);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .box.mid{--w:92px}
+.bagrid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;margin:10px 0 4px}
+.bslot{aspect-ratio:4/5;border:1px dashed var(--line);border-radius:6px;background:none;padding:0;color:var(--mute);font:700 11px/1 var(--mono);display:grid;place-items:center;position:relative}
+button.bslot{border:0;cursor:pointer}
+.bslot .box{--w:100%;width:100%;font-size:6px}.bslot .box .ft span{display:none}
+.bslot i{position:absolute;left:3px;top:3px;z-index:1;font-style:normal;background:rgba(0,0,0,.72);color:#fff;border-radius:3px;padding:2px 3px;font-size:9.5px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 4px}
+.stats div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stats b{display:block;font:700 28px/1 var(--mono);letter-spacing:-.02em}
+.stats span{display:block;margin-top:6px;font-size:12px;color:var(--mute)}
+.browse{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0 4px}
+.browse button{display:flex;justify-content:space-between;align-items:baseline;gap:8px;text-align:left;font:inherit;font-weight:600;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;cursor:pointer}
+.browse button:hover,.tile:hover b{text-decoration:underline;text-underline-offset:3px}
+.browse small{font:500 12px/1 var(--mono);color:var(--mute)}
+.dash .hero{margin:10px 0 0}.dash .hero .box.big{--w:104px}.dash .counter{font-size:44px}
+.dash p.sub{margin-bottom:6px}
+@media (min-width:900px){.dash .c5{grid-column:span 5}.dash .c7{grid-column:span 7}.dash .c6{grid-column:span 6}}
+@media (max-width:640px){
+  .bagrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .stats b{font-size:22px}.stats div{padding:10px}
+  nav button{font-size:11px}
+}
+.dfoot .btn.step{flex:none;min-width:44px;width:44px;padding:0;font-size:22px;line-height:1}
+.dfoot{touch-action:none}
+@keyframes inL{from{transform:translateX(28px);opacity:.3}}@keyframes inR{from{transform:translateX(-28px);opacity:.3}}
+.dbody.inL{animation:inL .18s}.dbody.inR{animation:inR .18s}
+@keyframes pop{50%{transform:scale(1.6)}}.star.pop{animation:pop .35s}
+@media (prefers-reduced-motion:reduce){.dbody.inL,.dbody.inR,.star.pop{animation:none}}
+.deck{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding:14px 2px 8px;scrollbar-width:thin;touch-action:pan-x}
+.card{position:relative;flex:none;width:136px;scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 12px 10px;cursor:pointer;transition:transform .2s,opacity .2s;user-select:none;-webkit-user-select:none}
+.card .box.mid{--w:110px}
+.card>b{display:block;margin-top:10px;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:26px}
+.card>small{display:block;color:var(--mute);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:26px}
+.card .star{position:absolute;right:0;bottom:0;width:44px;height:44px;opacity:.8}
+.card.drag{transition:none}.card.gone{transform:translateY(-140px) scale(.9);opacity:0}
+.bslot .box .bm{visibility:hidden}
+#cam{max-width:42vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:640px){.top .count{display:none}.top{flex-wrap:nowrap}}
+textarea{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;width:100%;resize:vertical}
+dialog input[type=search]{width:100%}
+/* expired films: a faded box with a stamp; fresh / expired switch */
+.box.exp{filter:saturate(.55) sepia(.28) brightness(.97)}
+.box .stamp{position:absolute;right:.5em;top:2.6em;transform:rotate(-9deg);border:.12em solid currentColor;border-radius:.2em;padding:.12em .4em;font:600 .7em/1.2 var(--cond);letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.box.mini .stamp{display:none}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;margin:2px 0 4px}
+.seg button{border:0;background:var(--panel);color:var(--ink);font:600 13px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;padding:9px 16px;cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg)}
+select.chip{appearance:auto;max-width:190px}
+/* live preview: the phone camera seen through a film. There is no shutter on purpose. */
+.dtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.dtop:empty{display:none}
+#live{position:fixed;inset:0;z-index:60;background:#000;color:#fff;touch-action:none;user-select:none;-webkit-user-select:none}
+#live[hidden]{display:none}
+#lcv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ltop,.lbot{position:absolute;left:0;right:0;padding:12px 16px;display:flex;gap:12px}
+.ltop{top:0;padding-top:calc(12px + env(safe-area-inset-top));align-items:center;background:linear-gradient(#000a,#0000)}
+.lname{flex:1;text-align:center;min-width:0}.lname b{display:block;font:600 17px/1.2 var(--cond);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lname small{font-size:12px;opacity:.75}
+.lbtn{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #fff5;background:#0008;color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.lbot{bottom:0;flex-direction:column;gap:8px;padding-bottom:calc(14px + env(safe-area-inset-bottom));background:linear-gradient(#0000,#000c 35%);max-width:560px;margin:0 auto}
+.lrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#live .seg{border-color:#fff5}#live .seg button{background:#0008;color:#fff}#live .seg button.on{background:#fff;color:#000}
+.lbot label{display:grid;grid-template-columns:76px 1fr 44px;align-items:center;gap:10px;font:600 12px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase}
+.lbot output{font:12px/1 var(--mono);text-align:right}.lbot input{width:100%;accent-color:#fff;touch-action:pan-x}
+.lreset{align-self:center;border:0;background:none;color:#fff;opacity:.8;font:600 12px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;padding:8px;cursor:pointer}
+#lmsg{position:absolute;left:24px;right:24px;top:38%;text-align:center;font-size:16px;line-height:1.45}
+/* controls and surfaces */
+.btn{border-radius:var(--r2)}input[type=search],select,textarea{border-radius:var(--r2)}
+.panel{border-radius:var(--r3)}dialog{border-radius:var(--r3)}
+.tag{border-radius:var(--r1);font:600 12px/1.5 var(--cond);letter-spacing:.08em;text-transform:uppercase;padding:1px 7px}
+.slot{border-radius:var(--r2)}.slot .n{width:auto;min-width:32px}
+.stats div,.browse button,.card{border-radius:var(--r2)}
+nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppercase}
+.count,.dash h2 small{font-family:var(--cond);letter-spacing:.06em;text-transform:uppercase}
+.camtabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.proto{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:2px 0 10px;color:var(--mute);font-size:13.5px}
+/* onboarding */
+#onb{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:auto;padding:calc(22px + env(safe-area-inset-top)) var(--pad) 0}
+#onb[hidden]{display:none}
+.ob{max-width:640px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
+.ob .eyebrow{display:flex;gap:12px;align-items:center;font:600 13px/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.ob .eyebrow i{flex:1;height:2px;background:var(--line);position:relative}.ob .eyebrow i b{position:absolute;left:0;top:0;bottom:0;background:var(--accent)}
+.ob h2{font:600 28px/1.15 var(--sans);letter-spacing:-.01em;margin:26px 0 8px}
+.ob p.sub{color:var(--mute);margin:0 0 6px}
+.ob h3{font:600 13px/1 var(--cond);letter-spacing:.11em;text-transform:uppercase;color:var(--mute);margin:24px 0 10px}
+.ob .panel{margin:14px 0 0}.ob .panel h2{font-size:18px;margin:0 0 2px;letter-spacing:0}
+.ob .foot{position:sticky;bottom:0;margin-top:auto;background:var(--bg);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
+.ob .foot::before{content:"";display:block}
+.ob .foot .help{margin:0}.ob .foot .btn.primary{margin-left:auto;min-width:150px}
+.ob .body{padding-bottom:28px}
+.kitrow{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.kitrow .t{flex:1;min-width:0}.kitrow b{display:block;font-weight:600}.kitrow small{color:var(--mute);font-size:13px}
+.ob .tile{cursor:default}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>Film Store</h1><span class="count" id="count"></span><button class="help" id="cam"></button><button class="help" id="help" style="margin-left:0">How it works</button></div>
+  <nav aria-label="Sections">
+    <button data-tab="home" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="9" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="15.5" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></button>
+    <button data-tab="shelf"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Films</span></button>
+    <button data-tab="roll"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/></svg><span>Roll</span><span class="pill" id="rollpill" hidden></span></button>
+    <button data-tab="bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Camera bag</span><span class="pill" id="bagpill" hidden></span></button>
+  </nav>
+</header>
+<main>
+  <section id="home"></section>
+  <section id="shelf" hidden>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search films, brands or looks…" aria-label="Search films">
+      <button class="fline" id="fline" aria-controls="fpanel"></button>
+      <div id="fpanel" hidden><div class="chips" id="cbrand"></div><div class="chips" id="cmore"></div></div>
+    </div>
+    <div id="grid"></div>
+  </section>
+
+  <section id="roll" hidden></section>
+  <section id="bag" hidden></section>
+</main>
+<div class="scrim" id="scrim"></div>
+<aside id="detail" aria-label="Film details" inert></aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<div id="live" role="dialog" aria-modal="true" aria-label="Live preview" hidden>
+  <canvas id="lcv"></canvas><video id="lvid" playsinline muted hidden></video>
+  <div class="ltop"><button class="lbtn" id="lclose" aria-label="Close preview">✕</button><div class="lname"><b id="lname"></b><small>Preview only · nothing is saved</small></div><button class="lbtn" id="lflip" aria-label="Switch camera">⟲</button></div>
+  <p id="lmsg" hidden></p>
+  <div class="lbot">
+    <div class="lrow"><button class="lbtn" id="lprev" aria-label="Previous film in bag">‹</button><div class="seg" id="lseg"><button data-lx="0">Fresh</button><button data-lx="1">Expired</button></div><button class="lbtn" id="lnext" aria-label="Next film in bag">›</button></div>
+    <label>Exposure<input type="range" id="lev" min="-2" max="2" step="0.1" value="0"><output id="levo">0</output></label>
+    <label>Warmth<input type="range" id="lwb" min="-1" max="1" step="0.05" value="0"><output id="lwbo">0</output></label>
+    <label>Tint<input type="range" id="ltint" min="-1" max="1" step="0.05" value="0"><output id="ltinto">0</output></label>
+    <label>Grain<input type="range" id="lgr" min="0" max="2" step="0.1" value="1"><output id="lgro">film</output></label>
+    <button class="lreset" id="lreset">Reset light</button>
+  </div>
+</div>
+<div id="onb" role="dialog" aria-modal="true" aria-labelledby="onbt" hidden></div>
+
+<!--lut-->
+<!--backend-->
+<script>
+// Box colours per brand: bg, text, brand mark, and the band behind the film name (fixed, per film type, or 'hash' = one hue per film)
+const LIVERY={
+  Kodak:{bg:'#f7b500',fg:'#1a1a1a',mk:'#d81e1e',ac:{neg:'#d81e1e',slide:'#1c4fa1',bw:'#1a1a1a',special:'#7a2d8f'}},
+  Fujifilm:{bg:'#0a8f4f',fg:'#fff',mk:'#fff',ac:{neg:'#e60012',slide:'#3a2f8f',bw:'#111',special:'#e60012'}},
+  Ilford:{bg:'#f3f2ee',fg:'#111',mk:'#111',ac:'hash'},
+  Agfa:{bg:'#f26b1d',fg:'#fff',mk:'#fff',ac:{neg:'#0b4ea2',slide:'#0b4ea2',bw:'#111',special:'#c8102e'}},
+  CineStill:{bg:'#141414',fg:'#f4f1ea',mk:'#f4f1ea',ac:'#c8102e'},
+  Lomography:{bg:'#f4efe4',fg:'#111',mk:'#e5007d',ac:'hash'},
+  Foma:{bg:'#f1f1ee',fg:'#12233f',mk:'#12233f',ac:'hash'},
+  ORWO:{bg:'#161616',fg:'#fff',mk:'#fff',ac:'#ef7d00'},
+  Polaroid:{bg:'#f7f5f0',fg:'#111',mk:'#111',ac:'#111'},
+  '3M':{bg:'#e1001a',fg:'#fff',mk:'#fff',ac:'#111'},
+  Konica:{bg:'#0b4da2',fg:'#fff',mk:'#fff',ac:{neg:'#f39200',slide:'#e60012',bw:'#111',special:'#f39200'}},
+  Ferrania:{bg:'#f4f1e8',fg:'#14213d',mk:'#c8102e',ac:{neg:'#14407a',slide:'#c8102e',bw:'#111',special:'#14407a'}},
+  Ansco:{bg:'#c8102e',fg:'#fff',mk:'#fff',ac:{neg:'#14213d',slide:'#14213d',bw:'#111',special:'#14213d'}},
+  Adox:{bg:'#f2f2f0',fg:'#111',mk:'#d2001a',ac:'hash'},
+  Rollei:{bg:'#101010',fg:'#fff',mk:'#fff',ac:'hash'},
+  Efke:{bg:'#f6f3ea',fg:'#1b2a5c',mk:'#1b2a5c',ac:'hash'},
+  Gevaert:{bg:'#e30613',fg:'#fff',mk:'#fff',ac:'#111'},
+  Perutz:{bg:'#0f6e3a',fg:'#fff',mk:'#fff',ac:'#c8102e'},
+  Forte:{bg:'#f6d200',fg:'#111',mk:'#c8102e',ac:'hash'},
+  Svema:{bg:'#1f4e9c',fg:'#fff',mk:'#fff',ac:'#c8102e'},
+  Lucky:{bg:'#c8102e',fg:'#fff',mk:'#ffd200',ac:'#7a0a1c'},
+  Shanghai:{bg:'#111',fg:'#fff',mk:'#e60012',ac:'#e60012'},
+  Mitsubishi:{bg:'#f4f4f2',fg:'#111',mk:'#e60012',ac:'#e60012'},
+  DuPont:{bg:'#f4f4f2',fg:'#111',mk:'#e1001a',ac:'#111'},
+  'Fuji X Weekly':{bg:'#2b3a55',fg:'#f1ede4',mk:'#f1ede4',ac:'#d9a441',acfg:'#1a1a1a'}};
+function box(f,size){
+  let l=LIVERY[f.brand]; if(!l){let h=0;for(const ch of f.brand)h=(h*37+ch.charCodeAt(0))%360;l={bg:`hsl(${h} 28% 24%)`,fg:'#fff',mk:'#fff',ac:'hash'}}
+  let ac=l.ac; if(ac==='hash'){let h=0;for(const ch of (f.of||f.id))h=(h*31+ch.charCodeAt(0))%360;ac=`hsl(${h} 62% 38%)`} else if(typeof ac==='object') ac=ac[f.kind]||ac.neg;
+  return `<span class="box ${size||''} ${f.expired?'exp':''}" data-brand="${esc(f.brand)}" style="--bg:${l.bg};--fg:${l.fg};--mk:${l.mk};--ac:${ac};--acfg:${l.acfg||'#fff'}">
+    <span class="bm">${esc(f.brand)}</span><span class="band ${bare(f).length>18?'long':''}">${esc(bare(f))}</span>${f.expired?'<span class="stamp">Expired</span>':''}
+    <span class="ft"><b>${f.iso||''}</b><span>${KIND[f.kind]}<br>135 · 36</span></span></span>`;
+}
+const bare=f=>f.expired?film(f.of).name:f.name;   // an expired film's box carries the film's own name, with a stamp
+const KIND={bw:'B&W',neg:'Color neg',slide:'Slide',special:'Special',recipe:'Recipe'};
+const PHOTOS={};
+const FLT={brand:'',kind:'',col:'',exp:false}, PAGE=150; let limit=PAGE;
+const COLS=[['@fits','Works on my camera'],['@fav','Favourites'],['Brown & Black skin tones','Brown & Black skin tones'],['Class of 1984','Class of 1984'],['Cinema','Cinema'],['@current','Still made'],['@discontinued','Discontinued'],['@nofile','No file yet']];
+const mq=matchMedia('(min-width:900px)'), wide=()=>mq.matches;
+let fopen=false;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let S=null, bag=[], recent=[], tab='home', open=null, lastOpen=null, rollPick=null;
+try{bag=JSON.parse(store.get('bag')||'[]');recent=JSON.parse(store.get('recent')||'[]')}catch(e){}
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const film=id=>S.byId.get(id);
+// ---- cameras: what each one can load decides what the app offers
+// tier 'full' = Nikon, loads every file · 'classic' = Nikon without Flexible Color · 'lut' = loads LUT files from the card
+// 'edit' = cannot load a look, so the LUT is applied when editing. Third value: how many LUTs a 'lut' camera holds.
+const LOAD='Photo shooting menu → Manage Picture Control → Load/save → Copy to camera';
+const LUTLOAD='Menu → LUT Library → choose a slot → Load → pick the file';
+const LUTCHECK='Check LUT Library in the camera for how many it holds; Film Store assumes 10.';
+const CAMS={
+  Nikon:{models:{'Zf':['full','Needs firmware 2.00 or later.'],'Z6III':['full',''],'Z8':['full','Needs firmware 3.00 or later.'],'Z9':['full','Needs recent firmware; check that Flexible Color is listed under Set Picture Control.'],'Z5II':['full',''],'Z50II':['full',''],
+    'Z7II':['classic',''],'Z6II':['classic',''],'Z7':['classic',''],'Z6':['classic',''],'Z5':['classic',''],'Zfc':['classic',''],'Z50':['classic',''],'Z30':['classic','']}},
+  Panasonic:{models:{'Lumix S9':['lut','',39],'Lumix S5II':['lut',LUTCHECK,10],'Lumix S5IIX':['lut',LUTCHECK,10],'Lumix S1RII':['lut',LUTCHECK,10],'Lumix GH7':['lut',LUTCHECK,10],'Lumix G9II':['lut','',10],'Another Lumix':['edit','']},
+    how:'Older Lumix cameras do not load LUT files for photos.'},
+  Fujifilm:{how:'Fujifilm cameras do not load looks from a file; a look is a recipe typed into the camera\'s custom settings.'},
+  Canon:{how:'Canon cameras take Picture Style files, which Film Store does not make.'},
+  Sony:{how:'On Sony cameras a look for photos is a Creative Look adjusted in the menu, not a file.'},
+  'Another brand':{how:'Most other cameras cannot load a look from a file.'}};
+const PROTO={full:'Picture Control files on the memory card',classic:'Picture Control files on the memory card',lut:'LUT files on the memory card',edit:'LUT files, applied when you edit'};
+const EDITCAP=24;
+const keyOf=c=>c.brand+'|'+c.model;
+const infoOf=c=>c&&CAMS[c.brand]?(CAMS[c.brand].models&&CAMS[c.brand].models[c.model]||['edit','']):null;
+const tierOf=c=>{const i=infoOf(c);return i?i[0]:'full'};   // no camera chosen: behave as a current Nikon
+const nameOf=c=>c.brand==='Another brand'?(c.model||'Another camera'):c.brand==='Panasonic'?'Panasonic '+c.model:[c.brand,c.model].filter(Boolean).join(' ');
+const fitsOn=(f,c)=>{const t=tierOf(c);return t==='lut'||t==='edit'?LUT.hasLut(f):t==='full'||f.own||!/^(Flexible Color|Flat Monochrome)/.test(f.recipe.base)};
+const capOf=c=>{const i=infoOf(c);return !i||i[0]==='full'||i[0]==='classic'?S.max_slots:i[0]==='lut'?i[2]:EDITCAP};
+// the kit: every camera the user owns, each with its own bag; `cam` and `bag` are the ones in use
+let kit=[], bags={}, prefs={subjects:[],mode:'both'}, cam=null;
+try{kit=JSON.parse(store.get('kit')||'[]');bags=JSON.parse(store.get('bags')||'{}');Object.assign(prefs,JSON.parse(store.get('prefs')||'{}'));
+  const old=JSON.parse(store.get('camera')||'null'); if(!kit.length&&old&&CAMS[old.brand]){kit=[{brand:old.brand,model:old.model||''}];bags[keyOf(kit[0])]=bag}   // from before there was a kit
+}catch(e){}
+kit=kit.filter(c=>c&&CAMS[c.brand]); cam=kit.find(c=>keyOf(c)===store.get('activecam'))||kit[0]||null; if(cam) bag=bags[keyOf(cam)]||[];
+function saveKit(){store.set('kit',JSON.stringify(kit));store.set('bags',JSON.stringify(bags));store.set('prefs',JSON.stringify(prefs));store.set('activecam',cam?keyOf(cam):'');store.set('camera','null')}
+function useCam(k){const c=kit.find(x=>keyOf(x)===k); if(!c) return; if(cam) bags[keyOf(cam)]=bag; cam=c; bag=(bags[k]||[]).filter(id=>film(id)); saveKit(); if(tier()!=='classic'&&FLT.col==='@fits')FLT.col=''; render()}
+const camInfo=()=>infoOf(cam), tier=()=>tierOf(cam), cap=()=>capOf(cam), fits=f=>fitsOn(f,cam);
+const usesLut=()=>tier()==='lut'||tier()==='edit';
+const camName=()=>cam?nameOf(cam):'your camera';
+const slotName=i=>usesLut()?String(i+1).padStart(2,'0'):'C-'+(i+1);
+const shown=()=>Math.min(cap(),Math.max(9,bag.length+1));   // big bags show the filled slots and the next free one
+const whyNot=f=>usesLut()?'This look is built on a Nikon-only effect, so it cannot be made into a LUT.':`This look is built on ${f.recipe.base.split(' (')[0]}, which the ${camName()} does not have.`;
+const lutSteps=(t=tier())=>t==='lut'
+  ?['Unpack the zip and copy the <b>.cube</b> files to the top level of the memory card, next to DCIM.','In the camera: '+LUTLOAD+'. Repeat for each film.','Choose the LUT under Photo Style (Real Time LUT) and shoot.']
+  :['Shoot as usual. Keep the camera\'s standard colour profile, and shoot RAW as well if you can.','Unpack the zip on the computer or phone where you edit.','Apply a film\'s <b>.cube</b> file in any editor that reads LUTs. The LUT expects a normal finished picture (sRGB), not a log or flat one.'];
+const camTabs=()=>kit.length>1?`<div class="camtabs">${kit.map(c=>`<button class="chip ${c===cam?'on':''}" data-usecam="${esc(keyOf(c))}" aria-pressed="${c===cam}">${esc(nameOf(c))}<small>${(c===cam?bag:bags[keyOf(c)]||[]).length}</small></button>`).join('')}</div>`:'';
+function camSheet(){
+  if(!kit.length){onboard();return}
+  sheet('Your cameras',`<p class="sub">Each camera has its own bag. Choose the one you are packing for.</p>
+    ${kit.map(c=>`<div class="kitrow"><span class="t"><b>${esc(nameOf(c))}</b><small>${PROTO[tierOf(c)]} · ${(c===cam?bag:bags[keyOf(c)]||[]).length} of ${capOf(c)} in the bag</small></span>${c===cam?'<span class="tag">In use</span>':`<button class="btn small" data-usecam="${esc(keyOf(c))}">Use</button>`}</div>`).join('')}`,
+    '<button class="btn" id="obedit">Edit cameras and preferences</button>');
+}
+function camPanel(){
+  if(!cam) return `<div class="panel"><h2>Your cameras</h2><p class="sub">Tell Film Store which cameras you use. Each one gets a bag set up for the way it loads a look, with a starter set of films.</p><div class="row"><button class="btn primary" id="cam2">Set up your cameras</button></div></div>`;
+  const i=camInfo(), t=tier(), ok=S.fresh.filter(fits).length;
+  const steps=usesLut()?lutSteps():['Format the card in the camera, then prepare it here from the camera bag.','In the camera: '+LOAD+'.','Choose the look under Set Picture Control, C-1 to C-9. Set grain, white balance and ISO by hand from the cheat sheet.'];
+  return `<div class="panel">${camTabs()}<h2>${esc(camName())}<button class="more" id="cam2">${kit.length>1?'Cameras':'Change'}</button></h2>
+    <div class="proto"><span class="tag">${PROTO[t]}</span><span>Bag holds ${cap()}</span></div>
+    <p class="sub">${t==='full'?`All ${ok} films work on this camera.`:t==='classic'?`${ok} of ${S.fresh.length} films work on this camera: the black-and-white and special ones. The colour films need Flexible Color, which it does not have.`
+      :t==='lut'?`${ok} of ${S.fresh.length} films load into this camera as LUT files.`:`${CAMS[cam.brand].how} You get ${ok} of ${S.fresh.length} films as LUT files to apply when you edit.`} ${i[1]}</p>
+    <ol class="steps">${usesLut()?'<li>Put films in the camera bag and download the LUT package.</li>':''}${steps.map(x=>'<li>'+x+'</li>').join('')}</ol></div>`;
+}
+// ---- onboarding: cameras, a little about how the user shoots, then one starter bag per camera
+const SUBJ={portrait:['Portraits',['kodak-portra-400','fujifilm-pro-400h','kodak-portra-160','ilford-fp4-plus-125']],
+  street:['Street',['kodak-tri-x-400','kodak-gold-200','ilford-hp5-plus-400','cinestill-cinestill-800t']],
+  landscape:['Landscape',['fujifilm-velvia-50','kodak-ektar-100','fujifilm-provia-100f','ilford-pan-f-plus-50']],
+  travel:['Travel and everyday',['kodak-gold-200','kodak-ultramax-400','fujifilm-superia-x-tra-400','kodak-kodachrome-64']],
+  night:['Night and low light',['cinestill-cinestill-800t','kodak-portra-800','ilford-delta-3200','fujifilm-natura-1600']],
+  bw:['Black and white',['kodak-tri-x-400','ilford-hp5-plus-400','fujifilm-neopan-100-acros-ii','ilford-delta-3200']]};
+const MODES={jpeg:'Straight out of the camera',edit:'I edit them afterwards',both:'Both'};
+function starter(c,subs){
+  const max=Math.min(9,capOf(c)), out=[], take=keys=>{const lists=keys.map(k=>SUBJ[k][1].map(film).filter(f=>f&&fitsOn(f,c)));
+    for(let i=0;i<4;i++)for(const l of lists)if(l[i]&&!out.includes(l[i].id)&&out.length<max)out.push(l[i].id)};
+  take(subs.length?subs:['travel','portrait','bw']); if(out.length<3) take(['bw']);   // e.g. an older Nikon, where only black and white fits
+  return out;
+}
+let ob=null;
+function onboard(){
+  if(cam) bags[keyOf(cam)]=bag;
+  ob={step:0,kit:kit.map(c=>({...c})),subjects:[...prefs.subjects],mode:prefs.mode,brand:cam?cam.brand:'Nikon',first:!kit.length};
+  $('#onb').hidden=false; $('main').inert=$('header').inert=true; document.body.style.overflow='hidden'; renderOnb();
+}
+function closeOnb(){ob=null;$('#onb').hidden=true;$('main').inert=$('header').inert=false;document.body.style.overflow=''}
+const obPlan=()=>ob.kit.map((c,i)=>{const had=(bags[keyOf(c)]||(!kit.length&&i===0?bag:[])).filter(id=>film(id)&&fitsOn(film(id),c)).slice(0,capOf(c));
+  return {c,kept:had.length>0,ids:had.length?had:starter(c,ob.subjects)}});
+function renderOnb(){
+  const head=(i,t)=>`<div class="eyebrow"><span>Step ${i} of 3</span><i><b style="width:${Math.round(i*100/3)}%"></b></i><span>${t}</span></div>`;
+  const chip=(attr,v,label,on)=>`<button class="chip ${on?'on':''}" data-${attr}="${esc(v)}" aria-pressed="${!!on}">${esc(label)}</button>`;
+  const has=c=>ob.kit.some(x=>keyOf(x)===keyOf(c));
+  let h, foot;
+  if(ob.step===0){
+    const C=CAMS[ob.brand];
+    h=`${head(1,'Cameras')}<h2 id="onbt">Which cameras do you shoot with?</h2><p class="sub">Choose every camera you use. Each one gets its own bag, set up for the way that camera loads a look.</p>
+      <h3>Brand</h3><div class="chips">${Object.keys(CAMS).map(b=>chip('obrand',b,b,b===ob.brand)).join('')}</div>
+      <h3>Model</h3>${C.models?`<div class="chips">${Object.keys(C.models).map(m=>chip('omodel',m,m,has({brand:ob.brand,model:m}))).join('')}</div>`
+        :`<div class="row"><input type="search" id="omodel" aria-label="Model" placeholder="Model (optional)" maxlength="40" style="flex:1;min-width:160px"><button class="btn" id="oadd">Add camera</button></div>
+          <div class="note">${C.how} Film Store gives you each film as a LUT file instead, to apply when you edit.</div>`}
+      <h3>Your cameras</h3>${ob.kit.length?ob.kit.map(c=>`<div class="kitrow"><span class="t"><b>${esc(nameOf(c))}</b><small>${PROTO[tierOf(c)]}</small></span><button class="x" data-orm="${esc(keyOf(c))}" aria-label="Remove ${esc(nameOf(c))}">×</button></div>`).join(''):'<p class="sub">None yet. Pick a model above.</p>'}`;
+    foot=`<button class="help" id="oskip">${ob.first?'Skip for now':'Cancel'}</button><button class="btn primary" id="onext" ${ob.kit.length?'':'disabled'}>Continue</button>`;
+  }else if(ob.step===1){
+    h=`${head(2,'Your shooting')}<h2 id="onbt">What do you shoot?</h2><p class="sub">Film Store uses this to put a starter set of films in each bag. You can change every film later.</p>
+      <h3>Subjects · choose any</h3><div class="chips">${Object.entries(SUBJ).map(([k,v])=>chip('osub',k,v[0],ob.subjects.includes(k))).join('')}</div>
+      <h3>How do you finish your photos?</h3><div class="chips">${Object.entries(MODES).map(([k,v])=>chip('omode',k,v,ob.mode===k)).join('')}</div>
+      <p class="sub" style="margin-top:12px">${ob.mode==='jpeg'?'Film Store will keep to what the camera itself can load.':'Every bag will also offer its films as LUT files for your editor.'}</p>`;
+    foot='<button class="btn" id="oback">Back</button><button class="btn primary" id="onext">Continue</button>';
+  }else{
+    h=`${head(3,'Your bags')}<h2 id="onbt">Your camera ${ob.kit.length===1?'bag':'bags'}</h2><p class="sub">One bag per camera. Swap any film from the Films list.</p>
+      ${obPlan().map(({c,ids,kept})=>{const i=infoOf(c);return `<div class="panel"><h2>${esc(nameOf(c))}</h2><div class="proto"><span class="tag">${PROTO[i[0]]}</span><span>Holds ${capOf(c)}</span></div>
+        <p class="sub">${kept?`Keeping the ${ids.length} film${ids.length===1?'':'s'} already in this bag.`:`${ids.length} films to start with.`} ${i[0]==='classic'?'This camera does not have Flexible Color, so its bag is black and white.':''} ${i[1]}</p>
+        <div class="tiles">${ids.map(film).map(x=>`<span class="tile" title="${esc(x.look)}">${box(x,'mid')}<b>${esc(x.name)}</b><small>${esc(x.brand)}</small></span>`).join('')}</div></div>`}).join('')}`;
+    foot='<button class="btn" id="oback">Back</button><button class="btn primary" id="odone">Open Film Store</button>';
+  }
+  $('#onb').innerHTML=`<div class="ob"><div class="body">${h}</div><div class="foot">${foot}</div></div>`;
+}
+function finishOnb(){
+  const plan=obPlan(), was=cam&&keyOf(cam); kit=ob.kit; prefs={subjects:ob.subjects,mode:ob.mode}; bags={}; plan.forEach(p=>bags[keyOf(p.c)]=p.ids);
+  cam=kit.find(c=>keyOf(c)===was)||kit[0]; bag=[...bags[keyOf(cam)]]; saveKit(); store.set('onboarded','1'); FLT.col=''; const n=kit.length; closeOnb(); render();
+  toast(n===1?'Your bag for the '+camName()+' is ready.':n+' camera bags are ready.');
+}
+// ---- LUT packages: built in the browser, whatever is behind the page
+let lastLut=null;
+function lutPackage(title,ids,frames,t=tier()){
+  const films=ids.map(film), files=LUT.pack(title,films,lutSteps(t));
+  lastLut={title,ids,frames,t}; LUT.save(LUT.zip(files),title.replace(/[^\w \-]/g,'').trim()+' LUTs.zip','application/zip');
+  sheet('LUT package downloaded',`<p>${films.length} LUT file${films.length===1?'':'s'}${frames?` · roll of ${frames} frames`:''}, with a cheat sheet.</p>
+    <h3>Next</h3><ol class="steps">${lutSteps(t).map(x=>'<li>'+x+'</li>').join('')}<li>Set ISO, white balance and grain by hand; the cheat sheet lists them for each film.</li></ol>
+    <div class="note warn">A LUT is Film Store's approximation of the recipe. It has not been checked on a camera, so judge it by eye.</div>`,'<button class="btn" id="lutagain">Download again</button>');
+}
+// ---- film requests
+let requests=[]; try{requests=JSON.parse(store.get('requests')||'[]')}catch(e){}
+function requestSheet(name){
+  sheet('Request a film',`<p class="sub">Missing a film or a look? Describe it. ${window.FS_REQUESTS?'Your request opens as a public GitHub issue (you need a free GitHub account). A recipe is drafted automatically and added once it has been reviewed.':'Requests are kept on this device for now; Film Store does not have a place to send them yet.'}</p>
+    <div style="display:grid;gap:10px;margin-top:12px"><input type="search" id="rqname" placeholder="Film name (e.g. Agfa Vista 200)" maxlength="80" value="${esc(name||'')}">
+    <input type="search" id="rqmaker" placeholder="Maker (optional)" maxlength="60">
+    <select id="rqkind" aria-label="Type">${Object.entries(KIND).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select>
+    <textarea id="rqnote" rows="4" maxlength="1500" placeholder="What does it look like? Links to sample photos help."></textarea></div>
+    ${requests.length?`<h3>Your requests</h3><div class="hist">${requests.map(r=>`<div>${esc(r.date)} · ${esc([r.maker,r.name].filter(Boolean).join(' '))}</div>`).join('')}</div>`:''}`,
+    '<button class="btn primary" id="rqsend">Send request</button>');
+}
+
+const stat=f=>f.has_np3?'ready':(f.in_camera?'cam':'need');
+const STAT={ready:'File attached',need:'No file yet',cam:'Set in camera'};
+
+function toast(msg){const t=$('#toast');t.textContent=msg;t.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.display='none',4200)}
+async function api(path,body,raw){
+  if(window.FS) return FS.api(path,body,raw);  // browser-only build: no server, see web_backend.js
+  const opt=body===undefined?{}:{method:'POST',headers:raw?{}:{'Content-Type':'application/json'},body:raw?body:JSON.stringify(body)};
+  const r=await fetch(path,opt); const j=await r.json().catch(()=>({error:'Unexpected reply'}));
+  if(!r.ok) throw new Error(j.error||'Something went wrong'); return j;
+}
+async function refresh(){S=await api('/api/state'); index(); bag=bag.filter(id=>film(id)); render()}
+// S.films holds every look, fresh and expired; S.fresh is the catalog proper, one entry per film
+function index(){S.byId=new Map(S.films.map(f=>[f.id,f]));S.fresh=S.films.filter(f=>!f.expired)}
+function saveBag(){if(cam){bags[keyOf(cam)]=bag;store.set('bags',JSON.stringify(bags))}else store.set('bag',JSON.stringify(bag))}
+
+function render(){
+  const ready=S.films.filter(f=>f.has_np3).length;
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
+  ['home','shelf','roll','bag'].forEach(t=>$('#'+t).hidden=t!==tab);
+  const r=S.roll, rp=$('#rollpill'), bp=$('#bagpill');
+  rp.hidden=!r; if(r) rp.textContent=r.finished?'done':`${r.shot||0}/${r.frames}`;
+  bp.hidden=!bag.length; bp.textContent=bag.length;
+  document.body.dataset.tab=tab; document.documentElement.style.setProperty('--hh',$('header').offsetHeight+'px');
+  $('#cam').textContent=cam?(kit.length>1?(cam.model||cam.brand)+' +'+(kit.length-1):camName()):'Set up cameras';$('#cam').title=cam?kit.map(nameOf).join(', '):'';
+  renderHome(); renderShelf(); renderRoll(); renderBag(); qr();
+  if(!open&&wide()&&tab==='shelf'){const first=$('#grid .film'); open=lastOpen&&film(lastOpen)?lastOpen:first?first.dataset.id:null}
+  if(open) renderDetail(open);
+}
+
+// ---- dashboard: what is loaded, what you use most, and ways into the catalog
+function renderHome(){
+  const r=S.roll, f=r&&film(r.film), favs=S.favs.map(film).filter(Boolean), seen=recent.map(film).filter(Boolean), H=S.history;
+  const tile=x=>`<button class="tile" data-film="${x.id}" title="${esc(x.look)}">${box(x,'mid')}<b>${esc(x.name)}</b><small>${esc(x.brand)}</small></button>`;
+  const more=(hash,label)=>`<button class="more" data-go="${hash}">${label}</button>`;
+  const fresh=!r&&!bag.length&&!favs.length&&!H.length;
+  let slots=''; for(let i=0;i<shown();i++){const x=bag[i]&&film(bag[i]);
+    slots+=x?`<button class="bslot" data-film="${x.id}" title="${slotName(i)}: ${esc(x.brand+' '+x.name)}" aria-label="${slotName(i)}: ${esc(x.brand+' '+x.name)}"><i>${slotName(i)}</i>${box(x,'')}</button>`:`<span class="bslot">${slotName(i)}</span>`}
+  const names=Object.keys(S.loadouts);
+  const used={}; H.forEach(x=>used[x.film]=(used[x.film]||0)+1);
+  const top=film(Object.keys(used).sort((a,b)=>used[b]-used[a])[0]);
+  const n=fn=>S.fresh.filter(fn).length;
+  // a different handful each day, minus what is already a favourite
+  const day=Math.floor(Date.now()/864e5), rank=x=>{let h=day;for(const c of x.id)h=(h*31+c.charCodeAt(0))>>>0;return h};
+  const deck=S.fresh.filter(x=>!S.favs.includes(x.id)).sort((a,b)=>rank(a)-rank(b)).slice(0,14);
+  const card=x=>`<div class="card" data-film="${x.id}" role="button" tabindex="0" title="${esc(x.look)}">${box(x,'mid')}<b>${esc(x.name)}</b><small>${esc([x.brand,KIND[x.kind]].filter(Boolean).join(' · '))}</small><button class="star" data-fav="${x.id}" aria-label="Add ${esc(x.name)} to favourites">☆</button></div>`;
+  const browse=[...Object.keys(KIND).map(k=>['kind',k,KIND[k],n(x=>x.kind===k)]),
+    ...['Brown & Black skin tones','Class of 1984','Cinema'].map(c=>['col',c,c,n(x=>x.collections.includes(c))]),
+    ...(tier()==='classic'?[['col','@fits','Works on my camera',n(fits)]]:[]),['col','@current','Still made',n(x=>x.status==='current')],['col','@discontinued','Discontinued',n(x=>x.status==='discontinued')]].filter(b=>b[3]);
+  $('#home').innerHTML=`<div class="dash">
+    ${fresh&&cam?`<div class="panel"><h2>Start here</h2><p class="sub">Film Store turns classic film stocks into looks for your camera. Three steps:</p>
+      <ol class="steps"><li><b>Pick films.</b> Browse the catalog and star the ones you like.</li><li><b>Fill the camera bag</b> with up to ${cap()}, or load a single film as a roll.</li><li><b>Prepare the card</b> and load the looks in the camera.</li></ol>
+      <div class="row"><button class="btn primary" data-go="#/films">Browse the films</button><button class="btn" id="help2">How it works</button></div></div>`:''}
+    ${camPanel()}
+    <div class="panel c5"><h2>Roll${r?more('#/roll','Open'):''}</h2>
+      ${r?`<div class="hero">${box(f,'big')}<div style="flex:1;min-width:0"><p class="sub">${esc(f.brand)} ${esc(f.name)}<br>${r.finished?'Finished':'Loaded '+new Date(r.loaded_at*1000).toLocaleDateString()}</p>
+          <div class="counter">${Math.min(r.shot||0,r.frames)}<small> / ${r.frames}</small></div><div class="bar"><i style="width:${Math.min(100,Math.round(100*(r.shot||0)/r.frames))}%"></i></div></div></div>
+        <div class="row"><button class="btn primary" data-go="#/roll">${r.finished?'Choose the next film':S.web?'Update count':'Open roll'}</button></div>`
+       :`<p class="sub">No roll loaded. A roll is one film for 12, 24 or 36 frames, with no switching until it is finished.</p><div class="row"><button class="btn" data-go="#/roll">Load a roll</button></div>`}</div>
+    <div class="panel c7"><h2>Camera bag<small>${bag.length} of ${cap()}</small>${more('#/bag','Open')}</h2>
+      <div class="bagrid">${slots}</div>
+      ${names.length?`<div class="chips" style="margin-top:10px"><span class="count">Loadouts</span>${names.map(x=>`<button class="chip" data-use="${esc(x)}">${esc(x)}<small>${S.loadouts[x].length}</small></button>`).join('')}</div>`:''}
+      <div class="row"><button class="btn ${bag.length?'primary':''}" data-go="${bag.length?'#/bag':'#/films'}">${bag.length?(usesLut()?'Get the LUT files':'Prepare the card'):'Pick films'}</button></div></div>
+    <div class="panel"><h2>Favourites<small>${favs.length||''}</small>${more('#/films','All films')}</h2>
+      ${favs.length?`<div class="tiles">${favs.map(tile).join('')}</div>`:'<p class="sub">Star a film with ☆ and it shows up here.</p>'}</div>
+    ${deck.length?`<div class="panel"><h2>Discover<small>today's pick</small></h2><p class="sub hint">Swipe sideways to look through them. Slide a film up, or tap ☆, to add it to your favourites.</p><div class="deck" id="deck">${deck.map(card).join('')}</div></div>`:''}
+    ${seen.length?`<div class="panel"><h2>Recently viewed</h2><div class="tiles">${seen.map(tile).join('')}</div></div>`:''}
+    <div class="panel c6"><h2>Browse<small>${S.fresh.length} films</small></h2><div class="browse">${browse.map(([k,v,l,c])=>`<button data-browse="${k}" data-v="${esc(v)}">${esc(l)}<small>${c}</small></button>`).join('')}</div></div>
+    <div class="panel c6"><h2>Your shooting</h2>
+      <div class="stats"><div><b>${H.length}</b><span>rolls shot</span></div><div><b>${H.reduce((a,x)=>a+(x.shot||0),0)}</b><span>frames</span></div><div><b>${Object.keys(used).length}</b><span>films tried</span></div></div>
+      ${top?`<p class="sub" style="margin-top:10px">Most used: ${esc(top.brand+' '+top.name)}</p>`:'<p class="sub" style="margin-top:10px">Finished rolls are counted here.</p>'}
+      ${H.length?`<div class="hist">${H.slice(0,3).map(x=>{const y=film(x.film);return `<div>${new Date(x.ended_at*1000).toLocaleDateString()} · ${y?esc(y.brand+' '+y.name):esc(x.film)} · ${x.shot}/${x.frames} · ${esc(x.how)}</div>`}).join('')}</div>`:''}</div>
+    <div class="panel"><h2>Missing a film?<small>${requests.length?requests.length+' requested':''}</small></h2><p class="sub">Ask for a film or a look that is not in the catalog yet.</p><div class="row"><button class="btn" id="request">Request a film</button></div></div>
+  </div>`;
+}
+
+function renderShelf(){
+  const q=$('#q').value.trim().toLowerCase(), fb=FLT.brand, fk=FLT.kind, fc=FLT.col, favs=S.favs;
+  const inCol=(f,c)=>c==='@fits'?fits(f):c==='@fav'?favs.includes(f.id):c==='@nofile'?!f.has_np3:c[0]==='@'?f.status===c.slice(1):f.collections.includes(c);
+  const pool=FLT.exp?S.films.filter(f=>f.expired):S.fresh;
+  const list=pool.filter(f=>(!q||(f.name+' '+f.brand+' '+f.look+' '+(f.years||'')).toLowerCase().includes(q))&&(!fb||f.brand===fb)&&(!fk||f.kind===fk)&&(!fc||inCol(f,fc)));
+  const chip=(k,v,label,n)=>`<button class="chip ${FLT[k]===v?'on':''}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${FLT[k]===v}">${esc(label)}${n===undefined?'':`<small>${n}</small>`}</button>`;
+  // the biggest makers as chips, the rest in a list
+  const per={}; S.fresh.forEach(f=>per[f.brand]=(per[f.brand]||0)+1);
+  const brands=Object.keys(per).sort((a,b)=>per[b]-per[a]||a.localeCompare(b)), top=brands.slice(0,8), rest=brands.slice(8).sort((a,b)=>a.localeCompare(b));
+  $('#cbrand').innerHTML=chip('brand','','All brands',S.fresh.length)+top.map(b=>chip('brand',b,b,per[b])).join('')
+    +(rest.length?`<select id="bsel" class="chip ${rest.includes(fb)?'on':''}" aria-label="More brands"><option value="">${rest.length} more brands…</option>${rest.map(b=>`<option value="${esc(b)}" ${b===fb?'selected':''}>${esc(b)} (${per[b]})</option>`).join('')}</select>`:'');
+  $('#cmore').innerHTML=`<button class="chip ${FLT.exp?'on':''}" id="fexp" aria-pressed="${FLT.exp}" title="Show each film as it looks years past its date">Expired versions</button><i></i>`
+    +Object.keys(KIND).map(k=>chip('kind',k,KIND[k])).join('')+'<i></i>'
+    +COLS.filter(([v])=>(v!=='@fits'||tier()==='classic')&&S.fresh.some(f=>inCol(f,v))).map(([v,l])=>chip('col',v,l)).join('')
+    +(q||fb||fk||fc||FLT.exp?'<button class="chip clear" id="clearf">Clear filters</button>':'');
+  const on=[FLT.exp&&'Expired',fb,fk&&KIND[fk],fc&&COLS.find(c=>c[0]===fc)[1]].filter(Boolean);
+  $('#fline').innerHTML=`<b>FILTER</b><span>${esc(on.join(', ')||'All')}</span><i>${fopen?'Done':'Change'}</i>`;
+  $('#fline').setAttribute('aria-expanded',fopen); $('#fpanel').hidden=!fopen;
+  $('#count').textContent=list.length===S.fresh.length&&!FLT.exp?`${S.fresh.length} films`:`${list.length} of ${S.fresh.length} films`;
+  const row=f=>{const fav=favs.includes(f.id), slot=bag.indexOf(f.id);
+    return `<div class="film ${open===f.id?'sel':''}" role="button" tabindex="0" data-id="${f.id}" title="${esc(f.look)}">${box(f,'mini')}<span class="t"><b>${esc(f.name)}</b><small>${esc([f.brand,f.iso&&'ISO '+f.iso,f.years,f.has_np3?'':STAT[stat(f)],fits(f)?'':'Not for '+camName()].filter(Boolean).join(' · '))}</small></span>${slot>=0?`<span class="inb" title="In the camera bag">${slotName(slot)}</span>`:''}<button class="star ${fav?'on':''}" data-fav="${f.id}" aria-label="Favourite" aria-pressed="${fav}">${fav?'★':'☆'}</button></div>`};
+  // one screenful at a time: the catalog is long
+  const starred=list.filter(f=>favs.includes(f.id)), others=list.filter(f=>!favs.includes(f.id)).sort((a,b)=>brands.indexOf(a.brand)-brands.indexOf(b.brand)), cut=others.slice(0,Math.max(0,limit-starred.length));
+  const groups=[['Favourites',starred,starred.length],...[...new Set(cut.map(f=>f.brand))].map(b=>[b,cut.filter(f=>f.brand===b),others.filter(f=>f.brand===b).length])].filter(g=>g[1].length);
+  const left=others.length-cut.length;
+  const intro=store.get('intro')?'':`<div class="intro"><div><b>New here?</b> Pick films, put them on your memory card, then load them in the camera.<br><button class="btn small" id="help2">How it works</button></div><button class="x" id="introx" aria-label="Dismiss">×</button></div>`;
+  $('#grid').innerHTML=intro+(groups.map(([name,fs,n])=>`<h2 class="shelfh">${esc(name)}<small>${n}</small></h2>${fs.map(row).join('')}`).join('')+(left>0?`<p class="empty"><button class="btn" id="morefilms">Show ${Math.min(PAGE,left)} more</button><br><small>${left} more films in this list</small></p>`:'')
+    ||'<p class="empty">No films match those filters.<br><br><button class="btn" id="request2">Request this film</button></p>');
+}
+
+function cardPicker(id){
+  if(S.web) return `<div class="note">The files are prepared in this browser. ${S.can_write?'Afterwards you can write them straight to the memory card or download them as a zip.':'Afterwards you download them as a zip and copy them to the memory card.'}</div>`;
+  if(S.remote) return `<div class="note">On a phone the files download as a zip. The steps for copying them to the card are shown afterwards.</div>`;
+  if(!S.cards.length) return `<div class="note">No memory card detected. The package will be saved to a folder you can copy to the card later. Format the card in the camera first so it is recognised.</div>`;
+  return `<label>Write to <select id="${id}">${S.cards.map(c=>`<option value="${esc(c.path)}">${esc(c.name)} (card)</option>`).join('')}<option value="">Folder only</option></select></label>`;
+}
+
+function renderRoll(){
+  const r=S.roll, el=$('#roll'); let h='';
+  if(r){
+    const f=film(r.film), pct=Math.min(100,Math.round(100*(r.shot||0)/r.frames));
+    h+=`<div class="panel"><div class="hero">${box(f,'big')}<div style="flex:1;min-width:0"><h2>${r.finished?'Roll finished':'Roll loaded'}</h2><p class="sub">${esc(f.brand)} ${esc(f.name)} · ${r.frames} frames · loaded ${new Date(r.loaded_at*1000).toLocaleDateString()}</p>
+      <div class="counter">${Math.min(r.shot||0,r.frames)}<small> / ${r.frames}</small></div><div class="bar"><i style="width:${pct}%"></i></div></div></div>
+      ${r.finished?`<div class="note ok">All ${r.frames} frames shot${r.shot>r.frames?` (${r.shot-r.frames} extra)`:''}. You can load a new film.</div><button class="btn primary" id="newroll">Choose the next film</button>`
+        :`<div class="note">${S.web?'Use Update count as you shoot.':S.cards.length?'Counted from the card that is connected now.':'Insert the camera card to update the count.'} Changing film is locked until the roll is finished.</div>
+          <div class="row">${(S.remote||S.web)&&r.package?dl(r.package,'Download roll files'):''}<button class="btn" id="recount">${S.web?'Update count':'Recount'}</button><button class="btn danger" id="rewind">Rewind early…</button></div>`}
+      </div>`;
+  }
+  if(!r){
+    const pick=rollPick&&film(rollPick)?rollPick:'';
+    h+=`<div class="panel"><h2>Load a roll</h2><p class="sub">One film, a fixed number of frames. No changing until the counter runs out.</p>
+      <div class="row"><select id="rfilm"><option value="">Choose a film…</option>${pick&&film(pick).expired?`<option value="${pick}" selected>${esc(film(pick).brand)} — ${esc(film(pick).name)}</option>`:''}${[...new Set(S.fresh.map(f=>f.brand))].map(b=>`<optgroup label="${esc(b)}">${S.fresh.filter(f=>f.brand===b).map(f=>`<option value="${f.id}" ${f.id===pick?'selected':''}>${esc(f.name)}${f.has_np3?'':' (no file yet)'}</option>`).join('')}</optgroup>`).join('')}</select>
+      <select id="rframes"><option value="36">36 frames</option><option value="24">24 frames</option><option value="12">12 frames</option></select></div>
+      ${usesLut()?'':`<div style="margin:12px 0">${cardPicker('rcard')}</div>`}
+      <button class="btn primary" id="loadroll">Load roll</button></div>`;
+  }
+  if(S.history.length) h+=`<div class="panel"><h2>Rolls shot</h2><div class="hist">${S.history.map(x=>{const f=film(x.film);return `<div>${new Date(x.ended_at*1000).toLocaleDateString()} · ${f?esc(f.brand+' '+f.name):esc(x.film)} · ${x.shot}/${x.frames} · ${esc(x.how)}</div>`}).join('')}</div></div>`;
+  el.innerHTML=h;
+}
+
+function renderBag(){
+  const locked=S.roll&&!S.roll.finished, el=$('#bag');
+  let slots=''; for(let i=0;i<shown();i++){const f=bag[i]&&film(bag[i]);
+    slots+=f?`<div class="slot full"><span class="n">${slotName(i)}</span>${box(f,'mini')}<span class="t"><b>${esc(f.name)}</b><small>${esc(f.brand)}${f.iso?' · ISO '+f.iso:''}${f.has_np3?'':' · '+STAT[stat(f)]}</small></span><button class="x" data-rm="${f.id}" title="Remove">×</button></div>`
+            :`<div class="slot"><span class="n">${slotName(i)}</span><span class="t"><small>Empty</small></span></div>`}
+  const lutable=bag.map(film).filter(f=>f&&LUT.hasLut(f)).length;
+  const names=Object.keys(S.loadouts);
+  el.innerHTML=`<div class="panel">${camTabs()}<h2>Camera bag${cam?' · '+esc(camName()):''}</h2>
+    ${cam?`<div class="proto"><span class="tag">${PROTO[tier()]}</span><span>${bag.length} of ${cap()}</span></div>`:''}
+    <p class="sub">${usesLut()?`Pick up to ${cap()} films from the Films list, then download their LUT files.`:esc(cam?'The '+camName():'The camera')+` holds ${cap()} custom looks at a time. Pick films from the Films list, then prepare the card.`}${cap()>shown()?` Room for ${cap()-bag.length} more.`:''}</p>
+    ${bag.map(film).some(f=>f&&!fits(f))?`<div class="note warn">Some films in the bag do not work ${usesLut()?'as LUTs':'on the '+esc(camName())}: ${esc(bag.map(film).filter(f=>f&&!fits(f)).map(f=>f.name).join(', '))}. Remove them to continue.</div>`:''}
+    ${locked?'<div class="note warn">A roll is loaded, so the bag is locked until the roll is finished or rewound.</div>':''}
+    <div class="slots">${slots}</div>
+    ${usesLut()?'':`<div style="margin:12px 0">${cardPicker('bcard')}</div>`}
+    <div class="row"><input type="search" id="bname" placeholder="Name this loadout (e.g. Travel color)" style="max-width:300px">
+      <button class="btn" id="savebag" ${bag.length?'':'disabled'}>Save loadout</button>
+      <button class="btn primary" id="package" ${bag.length&&!locked&&bag.map(film).every(f=>f&&fits(f))?'':'disabled'}>${usesLut()?'Download LUT package':'Prepare package'}</button>
+      ${!usesLut()&&prefs.mode!=='jpeg'&&kit.length?`<button class="btn" id="lutpkg" ${lutable?'':'disabled'} title="The same films as LUT files, for your editor">LUTs for editing</button>`:''}
+      <button class="btn" id="clearbag" ${bag.length?'':'disabled'}>Clear</button>${(S.remote||S.web)&&lastPkg?dl(lastPkg,'Download again'):''}</div></div>
+    ${S.phone_url?`<div class="panel"><h2>Use on your phone</h2><p class="sub">With the phone on the same Wi-Fi as this computer, scan the code or open the link. From the phone you can download a package and copy it to the card with a card reader. Anyone with this link can use Film Store while it is running, so keep it to yourself.</p><div class="row"><div id="qr"></div><code class="plink">${esc(S.phone_url)}</code></div></div>`:''}
+    <div class="panel"><h2>Saved loadouts</h2>${names.length?names.map(n=>`<div class="row" style="padding:7px 0;border-top:1px solid var(--line)"><b style="flex:1">${esc(n)}</b><span class="count">${S.loadouts[n].length} films</span>
+      <button class="btn small" data-use="${esc(n)}">Use</button><button class="btn small" data-del="${esc(n)}">Delete</button></div>`).join(''):'<p class="sub">None yet.</p>'}</div>`;
+}
+
+function renderDetail(id){
+  const f=film(id); if(!f){hideDetail();return}
+  const keep=open===id&&$('#dbody')?$('#dbody').scrollTop:0; open=id; const st=stat(f), inbag=bag.includes(id), c=f.camera, fav=S.favs.includes(id);
+  const twin=f.expired?f.of:(film(id+'-expired')?id+'-expired':null);
+  const rec=Object.entries(f.recipe).map(([k,v])=>`<tr><th>${esc(k.replace(/_/g,' '))}</th><td>${esc(v).split(' · ').join('<br>')}</td></tr>`).join('');
+  const grain=c.grain_intensity?`${c.grain_size}, intensity ${c.grain_intensity} of 6`:'Off';
+  $('#detail').innerHTML=`<div class="dhead"><button class="x" id="closed" aria-label="Back to the list">‹</button><span class="ttl">${esc(f.name.startsWith(f.brand)?f.name:f.brand+' '+f.name)}</span><button class="star ${fav?'on':''}" data-fav="${f.id}" aria-label="Favourite" aria-pressed="${fav}">${fav?'★':'☆'}</button></div>
+    <div class="dbody" id="dbody"><div class="dtop">${twin?`<div class="seg" role="group" aria-label="Fresh or expired"><button class="${f.expired?'':'on'}" data-film="${f.expired?f.of:f.id}" aria-pressed="${!f.expired}">Fresh</button><button class="${f.expired?'on':''}" data-film="${f.expired?f.id:twin}" aria-pressed="${!!f.expired}">Expired</button></div>`:''}${LUT.hasLut(f)?'<button class="btn small" id="golive">Live preview</button>':''}</div><h3>Samples${f.expired?' · of the fresh film':''}</h3><div id="photos">${photosHTML(f)}</div>
+    <p class="look">${esc(f.look)}</p>
+    <div class="row" style="gap:6px">${f.iso?`<span class="iso">ISO ${f.iso}</span>`:''}<span class="tag">${KIND[f.kind]}</span><span class="tag">${f.status==='current'?'Still made':'Discontinued'}</span>${f.years?`<span class="tag">${esc(f.years.replace(/-$/,' to today').replace('-','–'))}</span>`:''}${f.expired?'<span class="tag">Expired</span>':''}${f.collections.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>
+    ${fits(f)?'':`<div class="note warn">${esc(whyNot(f))}</div>`}
+    ${f.expired?'<div class="note">The expired version imitates this film years past its date and stored warm: weaker contrast, a colour cast, more grain. Real expired film is unpredictable, so this is one typical outcome, not the only one.</div>':''}
+    ${f.hard?'<div class="note warn">Hard to match: this film relies on hue swaps or optical effects, so expect a partial version of the look.</div>':''}
+    <h3>Set on the camera · not in the file</h3>
+    <table class="spec"><tr><th>Film grain</th><td>${esc(grain)}</td></tr><tr><th>White balance</th><td>${esc(c.wb)}</td></tr><tr><th>Active D-Lighting</th><td>${esc(c.adl)}</td></tr><tr><th>ISO</th><td>${esc(c.iso)}</td></tr><tr><th>High ISO NR</th><td>${esc(c.nr)}</td></tr></table>
+    <h3>${f.in_camera?'Recipe · enter in the camera':'Recipe · in the Picture Control file'}</h3><table class="spec">${rec}</table>
+    ${f.in_camera?'<div class="note">These recipes use built-in Creative Picture Controls. Enter them once in the camera, then use Manage Picture Control → Load/save → Copy to card to get a file you can attach here.</div>':'<div class="note">Untested starting values. Tune them in NX Studio against real scans, export as NP3, then replace the file below.</div>'}
+    <h3>Picture Control file</h3>
+    <div class="row s-${st}"><span style="flex:1;min-width:140px"><i class="dot"></i>${f.own?'Your own NP3 file':f.has_np3?'NP3 file attached':'No NP3 file yet'}</span>${S.remote?'':`<label class="btn small">${f.has_np3?'Replace':'Attach NP3 file'}<input type="file" id="np3file" accept=".np3,.NP3" hidden></label>
+      ${(S.web?f.own:f.has_np3)?`<button class="btn small" id="rmnp3">${S.web?'Remove my file':'Remove'}</button>`:''}`}</div>
+    <h3>LUT file · for other cameras and for editing</h3>${LUT.hasLut(f)?`<div class="row"><span style="flex:1;min-width:140px">A .cube file of this look, for Lumix cameras and for any editor that reads LUTs. An approximation of the recipe.</span><button class="btn small" data-lut="${f.id}">Download LUT</button></div>`:'<p class="sub">Not available: this look is built on a Nikon-only effect.</p>'}</div>
+    <div class="dfoot"><button class="btn step" data-step="-1" aria-label="Previous film">‹</button><button class="btn" id="tobag">${inbag?'Remove from bag':'Add to camera bag'}</button><button class="btn primary" id="asroll">Load as roll</button><button class="btn step" data-step="1" aria-label="Next film">›</button></div>`;
+  $('#dbody').scrollTop=keep;
+  lastOpen=id; const modal=!wide(); $('#detail').inert=false; document.body.classList.toggle('has-detail',modal); $('main').inert=$('header').inert=modal;
+  document.querySelectorAll('.film').forEach(b=>b.classList.toggle('sel',b.dataset.id===id));
+  $('#detail').classList.add('open');
+  const pid=f.of||id; if(PHOTOS[pid]===undefined){PHOTOS[pid]=null;
+    api('/api/samples?id='+encodeURIComponent(pid)).then(r=>PHOTOS[pid]=r.photos,err=>PHOTOS[pid]=err.message)
+      .then(()=>{if(open===id&&$('#photos'))$('#photos').innerHTML=photosHTML(f)});}
+}
+function photosHTML(f){
+  const p=PHOTOS[f.of||f.id], q=encodeURIComponent(f.brand+' '+bare(f)), strip=inner=>`<div class="strip">${box(f,'big')}${inner}</div>`;
+  if(f.brand==='Fuji X Weekly') return strip('')+`<p class="src">See example photos for this recipe on <a href="https://fujixweekly.com/?s=${encodeURIComponent(f.name)}" target="_blank" rel="noopener">Fuji X Weekly</a>.</p>`;
+  const more=`<p class="src">Photos from Wikimedia Commons, credited on each; open one for its full licence. More on <a href="https://www.flickr.com/search/?text=${q}" target="_blank" rel="noopener">Flickr</a> or <a href="https://commons.wikimedia.org/w/index.php?search=${q}&ns6=1" target="_blank" rel="noopener">Commons</a>.</p>`;
+  if(p==null) return strip('<i class="sk"></i><i class="sk"></i>')+'<p class="src">Looking for photos…</p>';
+  if(typeof p==='string') return strip('')+`<p class="src">${esc(p)}</p>`;
+  const all=[...p.filter(x=>x.pack).slice(0,3),...p.filter(x=>!x.pack).slice(0,12)];
+  return strip(all.map(x=>`<a href="${esc(x.page)}" target="_blank" rel="noopener" title="${esc(x.title+(x.credit?' — '+x.credit:'')+(x.license?' ('+x.license+')':''))}"><img loading="lazy" src="${esc(x.thumb)}" alt="${esc(x.title)}">${x.credit||x.license?`<span class="cr">${esc([x.credit,x.license].filter(Boolean).join(' · '))}</span>`:''}</a>`).join(''))
+    +(all.length?more:'<p class="src">No photos found for this film.</p>'+more);
+}
+// ---- navigation: every screen has an address (#/films, #/films/<id>, #/roll, #/bag) so back, forward and reload work
+function go(hash,replace){history[replace?'replaceState':'pushState']({inapp:!replace},'',hash);route()}
+function back(){if(history.state&&history.state.inapp)history.back();else go('#/films',true)}
+function hideDetail(){open=null;const a=$('#detail');a.classList.remove('open');a.inert=true;$('main').inert=$('header').inert=false;document.body.classList.remove('has-detail')}
+// ---- live preview: the camera through a film's LUT. It only shows; nothing here can take or keep a picture.
+const live=(()=>{
+  const VS='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
+  const FS=`precision highp float;varying vec2 v;uniform sampler2D cam,lut;uniform vec2 fit;uniform float flip,ev,warm,tint,grain,gsize,t,N;uniform vec2 px;
+float h(vec2 c){return fract(sin(dot(c,vec2(12.9898,78.233))+t)*43758.5453);}
+vec3 slice(vec3 c,float z){return texture2D(lut,vec2((z*N+.5+c.r*(N-1.))/(N*N),(.5+c.g*(N-1.))/N)).rgb;}
+void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
+ vec3 c=pow(texture2D(cam,u).rgb,vec3(2.2))*exp2(ev);
+ c*=vec3(1.+.28*warm+.1*tint,1.-.14*tint,1.-.28*warm+.1*tint);
+ c=pow(clamp(c,0.,1.),vec3(1./2.2));
+ float z=c.b*(N-1.),z0=floor(z);c=mix(slice(c,z0),slice(c,min(z0+1.,N-1.)),z-z0);
+ float y=dot(c,vec3(.2126,.7152,.0722));
+ c+=(h(floor(gl_FragCoord.xy/gsize))-.5)*grain*(1.-.6*y);
+ gl_FragColor=vec4(c,1.);}`;
+  let gl,U={},stream,raf,cur,facing='environment',set={ev:0,warm:0,tint:0,grain:1};
+  const el=id=>document.getElementById(id);
+  function init(){
+    gl=el('lcv').getContext('webgl',{antialias:false,preserveDrawingBuffer:false}); if(!gl) throw new Error('This browser cannot draw the preview.');
+    const sh=(type,src)=>{const o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));return o};
+    const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
+    gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+    const a=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+    for(const n of ['cam','lut','fit','flip','ev','warm','tint','grain','gsize','t','N'])U[n]=gl.getUniformLocation(pr,n);
+    const tex=unit=>{const x=gl.createTexture();gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,x);
+      for(const [k,val] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,val)};
+    tex(0);tex(1);gl.uniform1i(U.cam,0);gl.uniform1i(U.lut,1);gl.uniform1f(U.N,LUT.SIZE);
+  }
+  // the film's LUT as one strip of slices, blue running along the strip
+  function load(f){
+    cur=f; const N=LUT.SIZE,L=LUT.parse(f),d=new Uint8Array(N*N*N*4),n=N-1;
+    for(let b=0;b<N;b++)for(let g=0;g<N;g++)for(let r=0;r<N;r++){const c=LUT.shade(L,r/n,g/n,b/n),i=(g*N*N+b*N+r)*4;d[i]=c[0]*255+.5;d[i+1]=c[1]*255+.5;d[i+2]=c[2]*255+.5;d[i+3]=255}
+    gl.activeTexture(gl.TEXTURE1);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,N*N,N,0,gl.RGBA,gl.UNSIGNED_BYTE,d);
+    const twin=f.expired?f.of:(film(f.id+'-expired')?f.id+'-expired':null), b=bagFilms();
+    el('lname').textContent=f.brand+' '+f.name; el('lseg').hidden=!twin;
+    el('lseg').children[0].className=f.expired?'':'on'; el('lseg').children[1].className=f.expired?'on':'';
+    el('lprev').style.visibility=el('lnext').style.visibility=b.length>1?'visible':'hidden';
+    sliders();
+  }
+  const bagFilms=()=>bag.map(film).filter(f=>f&&LUT.hasLut(f));
+  function sliders(){
+    const g=cur.camera||{}, sign=x=>(x>0?'+':'')+x;
+    el('lev').value=set.ev;el('lwb').value=set.warm;el('ltint').value=set.tint;el('lgr').value=set.grain;
+    el('levo').textContent=sign(+set.ev.toFixed(1));el('lwbo').textContent=sign(Math.round(set.warm*20));el('ltinto').textContent=sign(Math.round(set.tint*20));
+    el('lgro').textContent=set.grain===1?'film':set.grain===0?'off':'×'+set.grain.toFixed(1);
+    gl.uniform1f(U.ev,set.ev);gl.uniform1f(U.warm,set.warm);gl.uniform1f(U.tint,set.tint);
+    gl.uniform1f(U.grain,(g.grain_intensity||0)*.022*set.grain);
+    gl.uniform1f(U.gsize,({Small:1,Medium:1.6,Large:2.3}[g.grain_size]||1)*Math.min(devicePixelRatio||1,2));
+  }
+  function frame(now){
+    raf=requestAnimationFrame(frame); const v=el('lvid'),c=el('lcv'); if(v.readyState<2||!v.videoWidth) return;
+    const dpr=Math.min(devicePixelRatio||1,2),w=Math.round(c.clientWidth*dpr),h=Math.round(c.clientHeight*dpr);
+    if(c.width!==w||c.height!==h){c.width=w;c.height=h;gl.viewport(0,0,w,h)}
+    const ar=(w/h)/(v.videoWidth/v.videoHeight); gl.uniform2f(U.fit,ar<1?ar:1,ar<1?1:1/ar);   // fill the screen, cropping the camera picture
+    gl.uniform1f(U.flip,facing==='user'?1:0);gl.uniform1f(U.t,(now%1000)/1000);
+    gl.activeTexture(gl.TEXTURE0);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,v);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  }
+  function stop(){cancelAnimationFrame(raf);if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;el('lvid').srcObject=null}
+  async function start(){
+    stop(); const m=el('lmsg'); m.hidden=true;
+    try{
+      if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia) throw new Error(isSecureContext?'This browser has no camera access.':'The camera only works on a secure (https) page. Open the web version of Film Store on this phone, or use this Mac\'s own browser.');
+      stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:facing,width:{ideal:1280},height:{ideal:720}}});
+      if(el('live').hidden){stop();return}
+      const v=el('lvid'); v.srcObject=stream; await v.play(); raf=requestAnimationFrame(frame);
+    }catch(err){m.hidden=false;m.textContent=err.name==='NotAllowedError'?'Camera access was refused. Allow the camera for this page in the browser settings, then open the preview again.':err.name==='NotFoundError'?'No camera found on this device.':err.message}
+  }
+  return {
+    async open(id){const f=film(id); if(!f||!LUT.hasLut(f)) return; if(!gl) init(); el('live').hidden=false; load(f); await start()},
+    close(){stop(); el('live').hidden=true},
+    flip(){facing=facing==='user'?'environment':'user'; start()},
+    expired(want){const id=want?(cur.expired?cur.id:cur.id+'-expired'):(cur.of||cur.id); if(film(id)) load(film(id))},
+    step(d){const b=bagFilms(); if(!b.length) return; const base=cur.of||cur.id, i=b.findIndex(f=>(f.of||f.id)===base); load(b[(Math.max(i,0)+d+b.length)%b.length])},
+    reset(){set={ev:0,warm:0,tint:0,grain:1}; sliders()},
+    input(){set={ev:+el('lev').value,warm:+el('lwb').value,tint:+el('ltint').value,grain:+el('lgr').value}; sliders()},
+    pause(){if(!el('live').hidden){if(document.hidden)stop();else start()}},
+    get on(){return !el('live').hidden}
+  };
+})();
+document.getElementById('live').addEventListener('input',()=>live.input());
+document.getElementById('live').addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('visibilitychange',()=>live.pause());
+function route(){
+  if(live.on) live.close();
+  if(!S) return;
+  const [,sec,id]=location.hash.split('/'), prev=open;
+  tab=sec==='films'?'shelf':sec==='roll'?'roll':sec==='bag'?'bag':'home';
+  const want=tab==='shelf'&&film(id)?id:null;
+  if(!want) hideDetail(); open=want;
+  if(want&&recent[0]!==want){recent=[want,...recent.filter(x=>x!==want)].slice(0,10);store.set('recent',JSON.stringify(recent))}
+  render();
+  if(open&&open!==want) history.replaceState(history.state,'','#/films/'+open);  // wide layout picked a film itself
+  const f=open&&film(open);
+  document.title=(tab==='roll'?'Roll · ':tab==='bag'?'Camera bag · ':f?f.brand+' '+f.name+' · ':'')+'Film Store';
+  if(!wide()){
+    if(want&&want!==prev&&$('#closed')) $('#closed').focus();
+    if(want&&!store.get('swipe')&&matchMedia('(pointer:coarse)').matches){store.set('swipe','1');toast('Swipe left or right for the next film. Swipe up on the bottom bar to favourite it.')}
+    else if(!want&&prev){const r=document.querySelector(`.film[data-id="${prev}"]`); if(r) r.focus({preventScroll:true})}
+  }
+}
+
+// ---- moving between films: ‹ › buttons, or swipe left/right on the film page; swipe up on the bottom bar to favourite
+function step(n){
+  const rows=[...document.querySelectorAll('#grid .film')].map(r=>r.dataset.id), id=rows[rows.indexOf(open)+n];
+  if(!id||!open){toast(n>0?'That is the last film in this list.':'That is the first film in this list.');return}
+  go('#/films/'+id,true); const b=$('#dbody'); if(b){b.scrollTop=0;b.classList.add(n>0?'inL':'inR')}
+  const r=document.querySelector(`.film[data-id="${id}"]`); if(r)r.scrollIntoView({block:'nearest'});
+}
+async function like(id){
+  if(!S.favs.includes(id)) S.favs=(await api('/api/fav',{id,on:true})).favs;
+  render(); const st=$('.dhead .star'); if(st)st.classList.add('pop'); toast('Added to favourites.');
+}
+// dashboard deck: slide a card up to favourite it
+let drag=null;
+$('#home').addEventListener('touchstart',e=>{const c=e.target.closest('.card');drag=c&&e.touches.length===1?{c,x:e.touches[0].clientX,y:e.touches[0].clientY,dy:0,up:false}:null},{passive:true});
+$('#home').addEventListener('touchmove',e=>{
+  if(!drag) return; const t=e.touches[0], dx=t.clientX-drag.x, dy=t.clientY-drag.y;
+  if(!drag.up){if(dy<-8&&-dy>Math.abs(dx)){drag.up=true;drag.c.classList.add('drag')}else if(Math.abs(dx)>10||dy>10){drag=null;return}else return}
+  drag.dy=Math.min(0,dy); drag.c.style.transform=`translateY(${drag.dy}px)`; drag.c.style.opacity=Math.max(.35,1+drag.dy/220);
+},{passive:true});
+const drop=e=>{
+  if(!drag) return; const d=drag; drag=null; d.c.classList.remove('drag'); d.c.style.transform=d.c.style.opacity='';
+  if(!d.up) return; e.preventDefault();   // no click after a slide
+  if(e.type==='touchend'&&d.dy<-50){d.c.classList.add('gone');setTimeout(()=>like(d.c.dataset.film).catch(err=>toast(err.message)),180)}
+};
+$('#home').addEventListener('touchend',drop); $('#home').addEventListener('touchcancel',drop);
+let touch=null;
+$('#detail').addEventListener('touchstart',e=>{const t=e.touches[0];touch=e.touches.length===1&&!e.target.closest('.strip')?{x:t.clientX,y:t.clientY,bar:!!e.target.closest('.dfoot,.dhead')}:null},{passive:true});
+$('#detail').addEventListener('touchend',e=>{
+  if(!touch||!open) return; const t=e.changedTouches[0], dx=t.clientX-touch.x, dy=t.clientY-touch.y, bar=touch.bar; touch=null;
+  if(Math.abs(dx)>60&&Math.abs(dx)>1.5*Math.abs(dy)){e.preventDefault();step(dx<0?1:-1)}
+  else if(bar&&dy<-45&&Math.abs(dy)>1.5*Math.abs(dx)){e.preventDefault();like(open).catch(err=>toast(err.message))}
+});
+
+// ---- dialogs
+const dlg=$('#dlg');
+function sheet(title,body,actions,close){
+  dlg.innerHTML=`<h2 id="dlgt">${title}</h2>${body}<div class="row dact">${actions||''}<button class="btn ${close?'':'primary'}" id="dlgx">${close||'Done'}</button></div>`;
+  if(!dlg.open) dlg.showModal(); dlg.scrollTop=0;
+}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+function help(){
+  sheet('How Film Store works',`<ol class="steps">
+    <li><b>Pick films.</b> Open a film to see sample photos and its recipe. Add up to ${cap()} to the camera bag, or load a single one as a roll.</li>
+    <li><b>Put them on the memory card.</b> In Camera bag, choose Prepare package. ${S.web?(S.can_write?'This browser can write the files straight to the card; you can also download them as a zip.':'The files download as a zip that you unpack and copy to the card, with a card reader if you are on a phone.'):'On a computer the files go straight to the card or into a folder. On a phone they download as a zip that you copy with a card reader.'}</li>
+    <li><b>Load them in the camera.</b> ${LOAD}. Grain, white balance and ISO are set by hand; the cheat sheet that comes with every package lists them.</li></ol>
+    ${cam?`<p class="sub" style="margin-top:10px">Set up for: ${esc(camName())}. Change it with the camera button at the top.</p>`:''}<h3>Words used here</h3><dl><dt>Picture Control</dt><dd>Nikon's name for a saved look.</dd><dt>NP3 file</dt><dd>A Picture Control saved as a file.</dd><dt>C-1 to C-9</dt><dd>The nine custom slots in the camera.</dd><dt>Roll</dt><dd>One film for 12, 24 or 36 frames, with no switching until it is finished.</dd><dt>Package</dt><dd>The files for the card plus a cheat sheet.</dd></dl>
+    <div class="note warn">The files are starting points built from published recipes. They have not been checked on a camera, so judge them by eye and adjust.</div>
+    <p class="sub" style="margin-top:12px">Not on a Nikon? Choose your camera at the top. Lumix cameras load the films as LUT files; for every other camera the LUT is applied when you edit.</p>${S.web?'<p class="sub" style="margin-top:12px">Your favourites, bag, loadouts and rolls are kept in this browser on this device only. Film Store is not affiliated with Nikon or with any film maker; film names belong to their owners.</p>':''}`);
+}
+
+let lastPkg=null, lastRes=null;
+const dl=(name,label)=>`<button class="btn" data-dl="${esc(name)}">${label}</button>`;
+function download(name){if(window.FS)FS.download(name);else location.href='/api/download?name='+encodeURIComponent(name)}
+function countSheet(){
+  const r=S.roll;
+  sheet('Update the frame count',`<p>${S.can_write?'Type the number from the camera, or let Film Store count the photos on the card.':'Type how many frames you have shot on this roll.'}</p>
+    <label>Frames shot <input type="number" id="shotn" inputmode="numeric" min="0" max="999" value="${r.shot||0}" style="max-width:120px"></label>`,
+    `${S.can_write?'<button class="btn" id="cardcount">Count from the card…</button>':''}<button class="btn primary" id="shotsave">Save</button>`,'Cancel');
+}
+function qr(){
+  const el=$('#qr'); if(!el||!S.phone_url) return;
+  const draw=()=>{const q=qrcode(0,'M');q.addData(S.phone_url);q.make();el.innerHTML=q.createSvgTag({cellSize:4,margin:3})};
+  if(window.qrcode) return draw();
+  if(qr.asked) return; qr.asked=true;
+  const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js';s.onload=()=>{const e=$('#qr');if(e)qr()};document.head.appendChild(s);
+}
+function packaged(res,frames){
+  lastRes={res,frames}; const n=res.files.length;
+  const copy='copy the <b>NIKON</b> folder to the top level of the card, next to DCIM. If the card already has a NIKON folder, copy the PICCON files into its <b>CUSTOMPC</b> folder instead.</li><li>Put the card in the camera.</li>';
+  let title, pre='', steps, act=`<button class="btn" data-sheet="${esc(res.package)}">Open cheat sheet</button>`;
+  if(res.card){title='Written to the card'; steps='<li>Eject the card and put it in the camera.</li>'}
+  else if(S.web){title='Package ready'; act+=dl(res.package,'Download zip')+(S.can_write?`<button class="btn" data-card="${esc(res.package)}">Write to card…</button>`:'');
+    pre=S.can_write?'<p>Choose <b>Write to card</b> and pick the memory card: the files go to the right place. Or do it by hand:</p>':'';
+    steps='<li>Download the zip and unpack it. On a phone: Files app → Downloads → tap the zip.</li><li>With the card in a reader, '+copy}
+  else if(S.remote){title='Your download is ready'; act+=dl(res.package,'Download again');
+    steps='<li>In the Files app, open Downloads and tap the zip to unpack it.</li><li>Plug in the card reader and '+copy}
+  else{title='Package saved'; act+=`<button class="btn" id="showpkg" data-name="${esc(res.package)}">Show folder</button>`;
+    steps='<li>Copy the <b>NIKON</b> folder from the package to the top level of a card formatted in the camera, then put the card in the camera.</li>'}
+  sheet(title,`<p>${n} Picture Control file${n===1?'':'s'}${frames?` · roll of ${frames} frames`:''}.</p>
+    ${res.manual.length?`<div class="note warn">No file yet for ${esc(res.manual.join(', '))}. Enter ${res.manual.length===1?'it':'them'} by hand from the cheat sheet.</div>`:''}
+    ${res.backup?`<div class="note">${S.web?'Files on the card that were replaced have been downloaded first as a card-backup zip.':'Picture Control files that were already on the card were moved to the card-backup folder on the computer.'}</div>`:''}
+    <h3>Next</h3>${pre}<ol class="steps">${steps}<li>In the camera: Photo shooting menu → Manage Picture Control → Load/save → Copy to camera. Save each film to the slot shown on the cheat sheet.</li><li>Set grain, white balance and ISO by hand; the cheat sheet lists them for each film.</li></ol>`,act);
+  if(S.remote||S.web){lastPkg=res.package;render()}
+  if(S.remote) download(res.package);
+}
+
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('button,label,.film,.card'); if(!t) return;
+  try{
+    if(t.id==='golive'){live.open(open);return}
+    if(t.id==='lclose'){live.close();return}
+    if(t.id==='lflip'){live.flip();return}
+    if(t.id==='lprev'||t.id==='lnext'){live.step(t.id==='lnext'?1:-1);return}
+    if(t.dataset.lx){live.expired(t.dataset.lx==='1');return}
+    if(t.id==='lreset'){live.reset();return}
+    if(t.id==='dlgx'){dlg.close();return}
+    if(t.id==='help'||t.id==='help2'){help();return}
+    if(t.id==='cam'||t.id==='cam2'){camSheet();return}
+    if(t.id==='lutagain'&&lastLut){lutPackage(lastLut.title,lastLut.ids,lastLut.frames,lastLut.t);return}
+    if(t.dataset.lut){const f=film(t.dataset.lut);LUT.save(new TextEncoder().encode(LUT.cube(f)),LUT.names([f])[f.id]+'.cube','text/plain');toast('LUT downloaded.');return}
+    if(t.id==='request'||t.id==='request2'){requestSheet(t.id==='request2'?$('#q').value.trim():'');return}
+    if(t.id==='rqsend'){const name=$('#rqname').value.trim();if(!name){toast('Give the film a name.');return}
+      const r={name,maker:$('#rqmaker').value.trim(),kind:$('#rqkind').value,note:$('#rqnote').value.trim(),date:new Date().toISOString().slice(0,10)};
+      requests=[r,...requests].slice(0,50);store.set('requests',JSON.stringify(requests));dlg.close();render();
+      if(window.FS_REQUESTS){window.open(window.FS_REQUESTS+(window.FS_REQUESTS.includes('?')?'&':'?')+'title='+encodeURIComponent('Film request: '+[r.maker,r.name].filter(Boolean).join(' '))+'&body='+encodeURIComponent(`Film: ${r.name}\nMaker: ${r.maker||'-'}\nType: ${KIND[r.kind]}\n\n${r.note}`),'_blank','noopener');toast('Request opened. Press Submit on the GitHub page to send it.')}
+      else toast('Request saved on this device.');return}
+    if(t.dataset.usecam){useCam(t.dataset.usecam);if(dlg.open)dlg.close();toast('Packing for the '+camName()+'.');return}
+    if(t.id==='obedit'){dlg.close();onboard();return}
+    if(ob){
+      const tog=(a,v)=>a.includes(v)?a.filter(x=>x!==v):[...a,v];
+      if(t.dataset.obrand){ob.brand=t.dataset.obrand;renderOnb();return}
+      if(t.dataset.omodel||t.id==='oadd'){const c={brand:ob.brand,model:t.dataset.omodel||$('#omodel').value.trim()}, k=keyOf(c), had=ob.kit.some(x=>keyOf(x)===k);
+        ob.kit=had&&t.dataset.omodel?ob.kit.filter(x=>keyOf(x)!==k):had?ob.kit:[...ob.kit,c];renderOnb();return}
+      if(t.dataset.orm){ob.kit=ob.kit.filter(x=>keyOf(x)!==t.dataset.orm);renderOnb();return}
+      if(t.dataset.osub){ob.subjects=tog(ob.subjects,t.dataset.osub);renderOnb();return}
+      if(t.dataset.omode){ob.mode=t.dataset.omode;renderOnb();return}
+      if(t.id==='onext'){ob.step++;renderOnb();$('#onb').scrollTop=0;return}
+      if(t.id==='oback'){ob.step--;renderOnb();$('#onb').scrollTop=0;return}
+      if(t.id==='oskip'){store.set('onboarded','1');closeOnb();return}
+      if(t.id==='odone'){finishOnb();return}
+      return;
+    }
+    if(t.id==='introx'){store.set('intro','1');renderShelf();return}
+    if(t.dataset.dl){download(t.dataset.dl);return}
+    if(t.dataset.sheet){if(window.FS)FS.sheet(t.dataset.sheet);else window.open('/api/sheet?name='+encodeURIComponent(t.dataset.sheet),'_blank','noopener');return}
+    if(t.dataset.card){const r=await FS.writeCard(t.dataset.card);if(r){await refresh();packaged({...lastRes.res,card:r.card,backup:r.backup},lastRes.frames)}return}
+    if(t.id==='shotsave'){FS.setShot(+$('#shotn').value||0);dlg.close();await refresh();return}
+    if(t.id==='cardcount'){const n=await FS.recount();if(n!=null){dlg.close();await refresh();toast(`${n} frame${n===1?'':'s'} counted on the card.`)}return}
+    if(t.id==='showpkg'){await api('/api/open',{which:'output',name:t.dataset.name});return}
+    if(t.dataset.step){step(+t.dataset.step);return}
+    if(t.dataset.go){go(t.dataset.go);scrollTo(0,0);return}
+    if(t.dataset.film){go('#/films/'+t.dataset.film);return}
+    if(t.dataset.browse){FLT.brand=FLT.kind=FLT.col='';FLT.exp=false;limit=PAGE;$('#q').value='';FLT[t.dataset.browse]=t.dataset.v;go('#/films');scrollTo(0,0);return}
+    if(t.dataset.tab){go('#/'+({shelf:'films',home:''}[t.dataset.tab]??t.dataset.tab));return}
+    if(t.dataset.f){FLT[t.dataset.f]=FLT[t.dataset.f]===t.dataset.v?'':t.dataset.v;limit=PAGE;renderShelf();return}
+    if(t.id==='clearf'){FLT.brand=FLT.kind=FLT.col='';FLT.exp=false;limit=PAGE;$('#q').value='';renderShelf();return}
+    if(t.id==='fexp'){FLT.exp=!FLT.exp;limit=PAGE;renderShelf();return}
+    if(t.id==='morefilms'){limit+=PAGE;renderShelf();return}
+    if(t.id==='fline'){fopen=!fopen;renderShelf();return}
+    if(t.dataset.fav){const id=t.dataset.fav,on=!S.favs.includes(id);S.favs=(await api('/api/fav',{id,on})).favs;render();return}
+    if(t.classList.contains('film')){go('#/films/'+t.dataset.id,wide());return}
+    if(t.id==='closed'){back();return}
+    if(t.id==='tobag'){const i=bag.indexOf(open); if(i>=0) bag.splice(i,1); else if(bag.length>=cap()){toast('The bag is full: it holds '+cap()+'.');return} else if(!fits(film(open))){toast(whyNot(film(open)));return} else bag.push(open); saveBag();render();return}
+    if(t.dataset.rm){bag=bag.filter(x=>x!==t.dataset.rm);saveBag();render();return}
+    if(t.id==='clearbag'){bag=[];saveBag();render();return}
+    if(t.id==='asroll'){if(!fits(film(open))){toast(whyNot(film(open)));return}
+      if(S.roll&&!S.roll.finished){toast('A roll is already loaded. Finish it or rewind early first.');go('#/roll');return}
+      if(S.roll){await api('/api/roll/rewind',{confirm:true});S.roll=null} rollPick=open;go('#/roll');return}
+    if(t.id==='newroll'){await api('/api/roll/rewind',{confirm:true});await refresh();return}
+    if(t.id==='recount'){if(S.web){countSheet();return}await refresh();toast(S.cards.length?'Recounted from the card.':'No card connected.');return}
+    if(t.id==='rewind'){const r=S.roll;if(confirm(`Rewind early? ${r.shot||0} of ${r.frames} frames shot. The roll will be recorded as unfinished.`)){await api('/api/roll/rewind',{confirm:true});await refresh()}return}
+    if(t.id==='loadroll'){const id=$('#rfilm').value;if(!id){toast('Choose a film first.');return}
+      if(!fits(film(id))){toast(whyNot(film(id)));return}
+      const frames=+$('#rframes').value, res=await api('/api/roll/load',{film:id,frames,card:($('#rcard')||{}).value||null});rollPick=null;await refresh();
+      if(usesLut())lutPackage('Roll - '+film(id).name,[id],frames);else packaged(res,frames);return}
+    if(t.id==='savebag'){const n=$('#bname').value.trim();if(!n){toast('Give the loadout a name.');return}await api('/api/loadout',{name:n,films:bag});await refresh();toast('Loadout saved.');return}
+    if(t.dataset.use){bag=S.loadouts[t.dataset.use].slice(0,cap());saveBag();go('#/bag');$('#bname').value=t.dataset.use;return}
+    if(t.dataset.del){await api('/api/loadout/delete',{name:t.dataset.del});await refresh();return}
+    if(t.id==='lutpkg'){lutPackage(($('#bname').value.trim()||'Camera bag')+' for editing',bag.filter(id=>LUT.hasLut(film(id))),undefined,'edit');return}
+    if(t.id==='package'&&usesLut()){lutPackage($('#bname').value.trim()||'Camera bag',bag);return}
+    if(t.id==='package'){const res=await api('/api/package',{name:$('#bname').value.trim()||'Camera bag',films:bag,card:($('#bcard')||{}).value||null});await refresh();packaged(res);return}
+    if(t.id==='rmnp3'){await api('/api/np3/delete',{id:open});await refresh();toast(S.web?'Your file was removed.':'File moved to card-backup.');return}
+  }catch(err){toast(err.message)}
+});
+document.addEventListener('change',async e=>{
+  if(e.target.id==='bsel'){FLT.brand=e.target.value;limit=PAGE;renderShelf();return}
+  if(e.target.id==='np3file'&&e.target.files[0]){
+    try{await api('/api/np3?id='+encodeURIComponent(open),await e.target.files[0].arrayBuffer(),true);await refresh();toast('File attached. This film is ready.')}catch(err){toast(err.message)}
+  }
+});
+$('#q').addEventListener('input',()=>{limit=PAGE;renderShelf()});
+$('#scrim').addEventListener('click',back);
+window.addEventListener('popstate',route);
+document.addEventListener('keydown',e=>{
+  if(ob){if(e.key==='Enter'&&e.target.id==='omodel'){e.preventDefault();$('#oadd').click()}return}
+  if(dlg.open) return;
+  if(e.key==='Escape'&&live.on){live.close();return}
+  if(e.key==='Escape'&&!wide()&&open)back();
+  if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&open&&!wide()&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+  if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();go('#/films/'+e.target.dataset.film);return}
+  if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('film')){e.preventDefault();go('#/films/'+e.target.dataset.id,wide())}
+  if((e.key==='ArrowDown'||e.key==='ArrowUp')&&wide()&&tab==='shelf'&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)){
+    const rows=[...document.querySelectorAll('#grid .film')], i=rows.findIndex(r=>r.dataset.id===open), n=rows[i+(e.key==='ArrowDown'?1:-1)];
+    if(n){e.preventDefault();go('#/films/'+n.dataset.id,true);const r=document.querySelector(`.film[data-id="${n.dataset.id}"]`);if(r)r.scrollIntoView({block:'nearest'})}}
+});
+mq.addEventListener('change',route);
+addEventListener('resize',()=>document.documentElement.style.setProperty('--hh',$('header').offsetHeight+'px'));
+refresh().then(route).then(()=>{if(!kit.length&&!store.get('onboarded'))onboard()}).catch(e=>toast(e.message));
+</script>
+</body>
+</html>

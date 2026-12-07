@@ -1,0 +1,5737 @@
+[
+ {
+  "name": "50D",
+  "brand": "CineStill",
+  "kind": "special",
+  "iso": 50,
+  "status": "current",
+  "years": "2015-",
+  "look": "Fine-grain cinema daylight color, soft natural palette, faint red glow on highlights (Vision3 50D)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 5 · Balance 0",
+   "color_blender": "Red chroma -3 · Green hue -4, chroma -8 · Blue hue -4, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Kodak Vision3 50D 5203 with remjet removed; halation is mild at this speed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "400D",
+  "brand": "CineStill",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2022-",
+  "look": "Soft pastel daylight cinema color with strong red halation round lights (halation can't be simulated)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Widely held to be Vision3 250D-type stock without remjet, rated 400; CineStill calls it its own emulsion.",
+  "sources": [
+   "https://cinestillfilm.com/"
+  ]
+ },
+ {
+  "name": "BwXX",
+  "brand": "CineStill",
+  "kind": "bw",
+  "iso": 250,
+  "status": "current",
+  "years": "2015-",
+  "look": "Classic cinema black and white: rich midtones, strong blacks, visible grain (Kodak Double-X 5222)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "note": "Same emulsion as Kodak Double-X 5222 already in the catalog; recipe kept identical.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Redrum 200",
+  "brand": "CineStill",
+  "kind": "special",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2021-2022",
+  "look": "Redscale 800T in 120: everything in blood red and orange with dark shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 65 · Midtones 18° 85 · Shadows 5° 75 · Balance 0",
+   "color_blender": "Green hue -60, chroma -40 · Cyan chroma -80, brightness -10 · Blue chroma -80, brightness -20 · Purple chroma -60"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A6",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Limited 120 run of 800T spooled backwards; recipe follows the catalog's Lomography redscale entries, a little redder.",
+  "sources": [
+   "https://cinestillfilm.com/"
+  ]
+ },
+ {
+  "name": "X-Pro Slide 200",
+  "brand": "Lomography",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2010-2018",
+  "look": "Warm yellowish slide color; cross-processed it goes green-yellow with hard contrast (Agfa RSX II stock)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 65° 14 · Midtones 75° 8 · Shadows 160° 8 · Balance 0",
+   "color_blender": "Yellow chroma +10 · Green hue -8, chroma +8 · Blue hue +6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 G1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Agfa Aviphot Chrome 200 / RSX II 200 material, also sold as Rollei Crossbird. Recipe leans to the cross-processed look it was sold for.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Peacock X-Pro 200",
+  "brand": "Lomography",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2013-2021",
+  "look": "110-format slide film: warm in E-6, green-blue and contrasty cross-processed, coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 70° 12 · Midtones 90° 8 · Shadows 175° 10 · Balance 0",
+   "color_blender": "Yellow chroma +8 · Green hue -8, chroma +10 · Cyan chroma +6 · Blue hue +6, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1.5",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "110 version of X-Pro Slide 200; grain raised for the tiny frame.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "X-Pro Chrome 100",
+  "brand": "Lomography",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2008-2014",
+  "look": "Saturated consumer slide color; cross-processed shifts blue-green with deep contrast (Kodak-made)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 6 · Midtones 190° 6 · Shadows 215° 10 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +6 · Cyan chroma +8 · Blue chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Kodak Elite Chrome-type emulsion. Discontinuation confirmed by Lomography in 2015; exact dates approximate.",
+  "sources": [
+   "https://www.thephoblographer.com/?p=72745"
+  ]
+ },
+ {
+  "name": "X Tungsten 64",
+  "brand": "Lomography",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 2010-2014",
+  "look": "Tungsten slide film: heavy cold blue cast in daylight, crisp contrast, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 10 · Midtones 220° 10 · Shadows 230° 14 · Balance 0",
+   "color_blender": "Orange chroma -6 · Cyan chroma +8 · Blue chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B4",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Limited edition, believed to be Kodak Ektachrome 64T.",
+  "sources": [
+   "https://www.thephoblographer.com/?p=72745"
+  ]
+ },
+ {
+  "name": "Cine200 Tungsten",
+  "brand": "Lomography",
+  "kind": "special",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2015-2016",
+  "look": "Tungsten cinema color: cool blue daylight, warm lamps, light halation (Vision3 200T, no remjet)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Orange chroma +5 · Green chroma -8 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Limited edition made with CineStill from Vision3 200T.",
+  "sources": [
+   "https://www.thephoblographer.com/?p=72745"
+  ]
+ },
+ {
+  "name": "Cine400 Tungsten",
+  "brand": "Lomography",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2015-2016",
+  "look": "Tungsten cinema color: teal shadows, warm glowing lights with red halation (500T stock, no remjet)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Limited edition; remjet-removed tungsten cinema stock rated 400.",
+  "sources": [
+   "https://www.thephoblographer.com/?p=72745"
+  ]
+ },
+ {
+  "name": "Color Negative F2 400",
+  "brand": "Lomography",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2018-2019",
+  "look": "Cask-aged Italian emulsion: cool blue-leaning color, bright airy highlights, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 5 · Midtones 210° 4 · Shadows 220° 8 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Cyan chroma +6 · Blue chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Ferrania-made 400 master roll bought in 2010 and aged in oak casks; single limited batch.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Redscale 100",
+  "brand": "Lomography",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2009-2014",
+  "look": "The original Lomography redscale: dense red-orange wash with heavy contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 70 · Midtones 20° 85 · Shadows 8° 75 · Balance 0",
+   "color_blender": "Green hue -60, chroma -40 · Cyan chroma -80, brightness -10 · Blue chroma -80, brightness -20 · Purple chroma -60"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A6",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Replaced by Redscale XR 50-200; discontinuation confirmed 2015.",
+  "sources": [
+   "https://www.thephoblographer.com/?p=72745"
+  ]
+ },
+ {
+  "name": "Monolit 64",
+  "brand": "Kono",
+  "kind": "bw",
+  "iso": 64,
+  "status": "current",
+  "years": "2018-",
+  "look": "Slow, fine-grained black and white with medium contrast and smooth grays",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Made with Astrum; probably Svema FN 64.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Rekorder 100-200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 160,
+  "status": "current",
+  "years": "2018-",
+  "look": "Black and white with pre-exposed numbers and letters scattered over the frame",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Rated 100-200; the pre-exposed type cannot be imitated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Donau 6",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 6,
+  "status": "current",
+  "years": "2015-",
+  "look": "Ultra-slow film with a strong blue and purple cast, fine grain, long-exposure look",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 225° 30 · Midtones 235° 35 · Shadows 250° 30 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -10 · Cyan chroma +8 · Blue chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 6; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "ISO 6 technical/duplicating stock; Donau II is the later batch.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Kolorit 125 Tungsten",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 125,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Tungsten cinema stock in C-41: cool blue daylight, soft contrast, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Orange chroma +5 · Green chroma -8 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "Motion picture stock prepared for C-41; base emulsion not published.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Kolorit 400 Tungsten",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Tungsten cinema stock in C-41: teal shadows, warm lamps, visible grain",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Motion picture stock prepared for C-41; base emulsion not published.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Rotwild 400",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2015-",
+  "look": "Redscaled cinema stock: glowing yellow to deep red depending on exposure",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 70 · Midtones 25° 80 · Shadows 8° 70 · Balance 0",
+   "color_blender": "Green hue -60, chroma -40 · Cyan chroma -80, brightness -10 · Blue chroma -80, brightness -20 · Purple chroma -60"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A6",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Rotwild No2 followed in 2016.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Alien 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2017-",
+  "look": "Warm consumer color negative with pre-exposed little green aliens on every frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 6 · Shadows 30° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Motif cannot be imitated; recipe gives only the underlying consumer-film color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "UFO 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2017-",
+  "look": "Warm consumer color negative with pre-exposed flying saucers on every frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 6 · Shadows 215° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Motif cannot be imitated; recipe gives only the underlying consumer-film color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Katz 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2017-",
+  "look": "Warm consumer color negative with pre-exposed cat paw prints on every frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 12 · Midtones 38° 6 · Shadows 25° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Motif cannot be imitated; recipe gives only the underlying consumer-film color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Luft 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2017-",
+  "look": "Warm consumer color negative with pre-exposed light blue hearts on every frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 200° 4 · Shadows 210° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Motif cannot be imitated; recipe gives only the underlying consumer-film color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Liebe 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2017-",
+  "look": "Warm consumer color negative with pre-exposed red hearts on every frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 12 · Midtones 10° 5 · Shadows 355° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Motif cannot be imitated; recipe gives only the underlying consumer-film color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Wintermaerchen 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2017-",
+  "look": "Warm consumer color negative with pre-exposed festive winter motifs (sold as Wintermarchen) on every frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 210° 4 · Shadows 215° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Motif cannot be imitated; recipe gives only the underlying consumer-film color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Original Sunstroke 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2015-",
+  "look": "Hand pre-exposed light leaks: red and orange flares burning in over warm color",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 28 · Midtones 25° 16 · Shadows 15° 12 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A4",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Kono Originals made on 'The Reanimator'; rated 100-400. Also the original dubblefilm Sunstroke.",
+  "sources": [
+   "https://terrier-kazoo-8yhe.squarespace.com/konooriginals"
+  ]
+ },
+ {
+  "name": "Original Moonstruck 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2015-",
+  "look": "Pre-tinted film with cold blue-violet cast and unreal, night-like color",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 230° 22 · Midtones 250° 22 · Shadows 265° 20 · Balance 0",
+   "color_blender": "Red chroma -6 · Green hue +8, chroma -8 · Blue chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B4",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://terrier-kazoo-8yhe.squarespace.com/konooriginals"
+  ]
+ },
+ {
+  "name": "Original Candy 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Pre-tinted candy color: sweet pink and magenta wash over the whole frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 330° 24 · Midtones 320° 20 · Shadows 300° 16 · Balance 0",
+   "color_blender": "Red chroma +8 · Green chroma -12 · Magenta chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift M4",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://terrier-kazoo-8yhe.squarespace.com/konooriginals"
+  ]
+ },
+ {
+  "name": "Original Monsoon 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Pre-tinted deep blue-green cast, fresh after-rain mood with dark saturated shadows",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 170° 18 · Midtones 185° 20 · Shadows 200° 22 · Balance 0",
+   "color_blender": "Red chroma -6 · Green chroma +8 · Cyan chroma +10 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2 G2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://terrier-kazoo-8yhe.squarespace.com/konooriginals"
+  ]
+ },
+ {
+  "name": "Original Mirage 200",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Pre-tinted sunny yellow-orange glow that turns intensely saturated in low sun",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 26 · Midtones 45° 20 · Shadows 30° 14 · Balance 0",
+   "color_blender": "Orange chroma +10 · Yellow chroma +12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://terrier-kazoo-8yhe.squarespace.com/konooriginals"
+  ]
+ },
+ {
+  "name": "Delight Art 100",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 100,
+  "status": "current",
+  "years": "2020-",
+  "look": "Color-tinted art film: warm faded palette with soft contrast and fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 14 · Midtones 35° 10 · Shadows 25° 8 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue -8, chroma -10 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Low confidence on the exact tint; based on Kono's own description.",
+  "sources": [
+   "https://terrier-kazoo-8yhe.squarespace.com/konooriginals"
+  ]
+ },
+ {
+  "name": "Delight Art 400",
+  "brand": "Kono",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2022-",
+  "look": "Color-tinted homage to the late 1970s: warm brownish cast, muted greens, clear grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 16 · Midtones 32° 12 · Shadows 22° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue -10, chroma -14 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Delight Art II 400 is the later batch; tint taken from Kono's description.",
+  "sources": [
+   "https://terrier-kazoo-8yhe.squarespace.com/konooriginals"
+  ]
+ },
+ {
+  "name": "Kolor",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2010-",
+  "look": "Kodak-based color negative pre-exposed with random rainbow washes of red, blue, green, pink and turquoise",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 320° 14 · Midtones 200° 10 · Shadows 40° 10 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Tesla I",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2010-",
+  "look": "Kodak-based color negative pre-exposed with bluish-white lightning bolts across the frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 6 · Shadows 30° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Tesla II",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2010-",
+  "look": "Kodak-based color negative pre-exposed with red lightning bolts across the frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 12 · Midtones 20° 6 · Shadows 10° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Texture",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2010-",
+  "look": "Kodak-based color negative pre-exposed with a bubble-like, cell-shaped texture over the picture",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 6 · Shadows 200° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Volvox",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2010-",
+  "look": "Kodak-based color negative pre-exposed with bright green dots of different sizes",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 60° 6 · Shadows 120° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Rasp",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2010-",
+  "look": "Kodak-based color negative pre-exposed with fine colored scratch lines running through the picture",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 5 · Shadows 30° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Lazer",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2012-",
+  "look": "Kodak-based color negative pre-exposed with thick green and blue laser lines (also spelled Laser)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 160° 5 · Shadows 200° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Streak",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2013-",
+  "look": "Kodak-based color negative pre-exposed with soft streaks, as if shot through a scratched window",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 8 · Shadows 30° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Plexus",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2014-",
+  "look": "Kodak-based color negative pre-exposed with a bluish organic net like underwater reflections",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 200° 5 · Shadows 210° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Kosmos",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2015-",
+  "look": "Kodak-based color negative pre-exposed with blue stardust like small galaxies",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 220° 4 · Shadows 235° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Nebula",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2020-",
+  "look": "Kodak-based color negative pre-exposed with blue and green stardust clouds",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 190° 5 · Shadows 170° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Echo",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Kodak-based color negative pre-exposed with color shifts and prismatic textures",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 300° 10 · Midtones 200° 8 · Shadows 60° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Effect is random per frame and cannot be imitated; recipe gives the base film plus a hint of the effect color.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "460nm",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2014-",
+  "look": "Whole-frame color shift: pictures come out blue-violet or yellow-green depending on exposure",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 250° 30 · Midtones 255° 35 · Shadows 265° 30 · Balance 0",
+   "color_blender": "Red chroma -10 · Yellow hue +10, chroma -10 · Blue chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Recipe follows the blue-violet (underexposed) rendering.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "600nm",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2014-",
+  "look": "Whole-frame color shift: pictures come out reddish or bluish-green depending on exposure",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 15° 30 · Midtones 10° 35 · Shadows 0° 30 · Balance 0",
+   "color_blender": "Red chroma +10 · Green chroma -14 · Blue chroma -14"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A5 M2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Recipe follows the red rendering.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Snovlox",
+  "brand": "Revolog",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2019-",
+  "look": "Black and white with pre-exposed white snow-like dots (based on Kodak T-Max 100)",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "B&W sibling of Volvox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Solar",
+  "brand": "dubblefilm",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2017-",
+  "look": "Pre-exposed light leaks: orange-red flares over warm color (sold as Sunstroke until 2019)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 26 · Midtones 25° 16 · Shadows 15° 12 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A4",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "First made by Kono on Kodak-type 200 stock.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Apollo",
+  "brand": "dubblefilm",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2017-",
+  "look": "Pre-tinted unreal color with cool blue-violet cast (sold as Moonstruck until 2019)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 235° 20 · Midtones 250° 20 · Shadows 265° 18 · Balance 0",
+   "color_blender": "Red chroma -6 · Green hue +8, chroma -8 · Blue chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B4",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Pacific",
+  "brand": "dubblefilm",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2018-",
+  "look": "Pre-tinted deep blue-green tones like fresh post-monsoon rain (sold as Monsoon until 2019)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 170° 16 · Midtones 185° 20 · Shadows 200° 22 · Balance 0",
+   "color_blender": "Red chroma -6 · Green chroma +8 · Cyan chroma +10 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2 G2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Bubblegum",
+  "brand": "dubblefilm",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2018-",
+  "look": "Pre-tinted candy color: pink-magenta wash with sweet pastel highlights",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 335° 22 · Midtones 320° 18 · Shadows 300° 14 · Balance 0",
+   "color_blender": "Red chroma +8 · Green chroma -12 · Magenta chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift M4",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Jelly",
+  "brand": "dubblefilm",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2018-",
+  "look": "Pre-exposed bands of green, blue and orange running top to bottom of the frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 130° 16 · Midtones 215° 16 · Shadows 30° 16 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Stereo",
+  "brand": "dubblefilm",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2019-",
+  "look": "Full-frame red tint that fades to blue toward the end of the roll",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 5° 28 · Midtones 0° 30 · Shadows 240° 14 · Balance 0",
+   "color_blender": "Red chroma +10 · Green chroma -14 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3 M3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Daily Color 400",
+  "brand": "dubblefilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "2020-",
+  "look": "Neutral, clean everyday color with moderate contrast and saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 8 · Midtones 40° 4 · Shadows 215° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +4 · Green chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Untinted consumer 400 stock in non-DX cassettes; maker not disclosed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Daily Black and White 400",
+  "brand": "dubblefilm",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2020-",
+  "look": "Soft, clean black and white tones with classic grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Maker not disclosed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Cinema 800",
+  "brand": "dubblefilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "2022-",
+  "look": "Repurposed tungsten movie film in C-41: teal shadows, warm lamps, red halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Kodak cinema stock with remjet removed.",
+  "sources": [
+   "https://petapixel.com/2022/06/07/dubblefilm-cinema-35mm-film-is-made-from-repurposed-movie-film"
+  ]
+ },
+ {
+  "name": "Antares",
+  "brand": "Yodica",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "ISO 400 color negative pre-exposed with warm tint on the top half of the frame, cool tint on the bottom",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 22 · Midtones 30° 8 · Shadows 220° 20 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Vega",
+  "brand": "Yodica",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "ISO 400 color negative pre-exposed with cool tint on the top half of the frame, warm tint on the bottom",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 20 · Midtones 30° 8 · Shadows 35° 22 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Andromeda",
+  "brand": "Yodica",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "ISO 400 color negative pre-exposed with an overall rose-pink tint",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 340° 24 · Midtones 335° 22 · Shadows 320° 16 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift M4",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Polaris",
+  "brand": "Yodica",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "ISO 400 color negative pre-exposed with an overall cooling blue tint",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 24 · Midtones 225° 24 · Shadows 235° 20 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B4",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Sirio",
+  "brand": "Yodica",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "ISO 400 color negative pre-exposed with overall blue-green tones",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 175° 22 · Midtones 180° 24 · Shadows 195° 20 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2 G2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Atlas",
+  "brand": "Yodica",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "ISO 400 color negative pre-exposed with random rainbow patches",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 300° 12 · Midtones 120° 10 · Shadows 40° 12 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Pegasus",
+  "brand": "Yodica",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "ISO 400 color negative pre-exposed with a rainbow band travelling across the frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 12 · Midtones 180° 10 · Shadows 300° 12 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "400 No 2",
+  "brand": "Psychedelic Blues",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Small-batch color negative pre-fogged with red-orange and green fades entering from opposite edges",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 25° 20 · Midtones 30° 8 · Shadows 120° 18 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Also sold in ISO 200 rolls. Effect varies frame to frame.",
+  "sources": [
+   "https://petapixel.com/2026/10/30/controlled-chaos-getting-creative-with-psychedelic-blues-films/"
+  ]
+ },
+ {
+  "name": "400 No 3",
+  "brand": "Psychedelic Blues",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Small-batch color negative pre-fogged with red, blue, purple, pink and orange leaks tapering from the edge",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 320° 18 · Midtones 280° 10 · Shadows 30° 16 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Also sold in ISO 200 rolls. Effect varies frame to frame.",
+  "sources": [
+   "https://petapixel.com/2026/10/30/controlled-chaos-getting-creative-with-psychedelic-blues-films/"
+  ]
+ },
+ {
+  "name": "400 No 4",
+  "brand": "Psychedelic Blues",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Small-batch color negative pre-fogged with shifting holographic rainbow fogging that fades in and out along the roll",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 180° 14 · Midtones 300° 12 · Shadows 60° 14 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Also sold in ISO 200 rolls. Effect varies frame to frame.",
+  "sources": [
+   "https://petapixel.com/2026/10/30/controlled-chaos-getting-creative-with-psychedelic-blues-films/"
+  ]
+ },
+ {
+  "name": "400 No 5",
+  "brand": "Psychedelic Blues",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Small-batch color negative pre-fogged with color blown out along both edges, leaving a panorama-like clear band",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 20 · Midtones 0° 0 · Shadows 300° 16 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Also sold in ISO 200 rolls. Effect varies frame to frame.",
+  "sources": [
+   "https://petapixel.com/2026/10/30/controlled-chaos-getting-creative-with-psychedelic-blues-films/"
+  ]
+ },
+ {
+  "name": "400 No 6",
+  "brand": "Psychedelic Blues",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Small-batch color negative pre-fogged with colorful light fogging down the sides of the frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 14 · Midtones 40° 6 · Shadows 330° 14 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Also sold in ISO 200 rolls. Effect varies frame to frame.",
+  "sources": [
+   "https://petapixel.com/2026/10/30/controlled-chaos-getting-creative-with-psychedelic-blues-films/"
+  ]
+ },
+ {
+  "name": "W 25",
+  "brand": "Film Washi",
+  "kind": "special",
+  "iso": 25,
+  "status": "current",
+  "years": "2013-",
+  "look": "Hand-coated on Japanese kozo paper: blue-sensitive, harsh contrast, paper fibres in the image",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "The original Washi film; fibre texture cannot be imitated.",
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "V 100",
+  "brand": "Film Washi",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2016-2020",
+  "look": "Panchromatic emulsion hand-coated on gampi paper: strong contrast and visible paper texture",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "Y 100",
+  "brand": "Film Washi",
+  "kind": "special",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2023-",
+  "look": "W 2.0: orthochromatic film hand-coated on kozo paper, bold contrast with fibre texture",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "A 12",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 12,
+  "status": "discontinued",
+  "years": "c. 2017-2022",
+  "look": "Cine leader film: very slow, very high contrast, nearly grainless with stark blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 12; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "B 125",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "c. 2016-2018",
+  "look": "Blue-sensitive medical sheet film: pale skies, dark reds, glowing highlights with no antihalation",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "D 500",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "c. 2017-2022",
+  "look": "Aerial surveillance film: punchy contrast, crisp detail, bold grain; pushes to 1600",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "note": "Russian aerial stock on polyester.",
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "E 3",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 3,
+  "status": "current",
+  "years": "2024-",
+  "look": "Circuit-board industrial film: extreme contrast, green-blind, almost no grain",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 3; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "F 100",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2018-",
+  "look": "Fluorographic X-ray film: orthochromatic, no antihalation layer, heavy glow and diffusion",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Made for mass lung screening.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "G 80",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "c. 2016-2018",
+  "look": "Blue-green sensitive medical sheet film: orthochromatic tones and haloed highlights",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "I 80",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 80,
+  "status": "current",
+  "years": "c. 2022-",
+  "look": "Industrial X-ray film in 120: double-coated, strong halation glow, hard orthochromatic tones",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "K 100",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Expired Kodak Plus-X Aerographic: firm contrast, fine grain, slightly raised base fog",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Sold as sheet film to 2018, relaunched 2024.",
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "P 100",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Hand-coated panchromatic film without antihalation: soft glow, uneven vintage look",
+  "hard": true,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Special order only.",
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "S 50",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 2016-2022",
+  "look": "Sound-recording film: razor-sharp, very high contrast, nearly grainless",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "Z 400",
+  "brand": "Film Washi",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2017-",
+  "look": "Near-infrared aerial film: dark skies and bright foliage with a red filter, strong contrast",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Red",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Sensitive to 750 nm; made for vegetation mapping.",
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "X 100",
+  "brand": "Film Washi",
+  "kind": "neg",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2020-",
+  "look": "Maskless aerial color negative: warm reds, muted greens, crisp fine grain (Kodak Aerocolor IV)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 4 · Shadows 170° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -6, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Respooled Kodak Aerocolor IV 2460; recipe shared with the other Aerocolor respools, varied only by rated speed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Santa Rae 1000",
+  "brand": "Santa",
+  "kind": "bw",
+  "iso": 1000,
+  "status": "current",
+  "years": "2021-",
+  "look": "Fast aerial-surveillance black and white: gritty grain, strong contrast, deep blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  },
+  "note": "Finnish respool (Kameratori) of Kodak aerial film; exact stock not confirmed.",
+  "sources": [
+   "https://kamerastore.com/"
+  ]
+ },
+ {
+  "name": "Santacolor 100",
+  "brand": "Santa",
+  "kind": "neg",
+  "iso": 100,
+  "status": "current",
+  "years": "2022-",
+  "look": "Maskless aerial color negative: warm reds, soft greens, fine grain (also sold by Optik Oldschool)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 4 · Shadows 170° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -6, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Respooled Kodak Aerocolor IV 2460; recipe shared with the other Aerocolor respools, varied only by rated speed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Santacolor 800",
+  "brand": "Santa",
+  "kind": "neg",
+  "iso": 800,
+  "status": "current",
+  "years": "2025-",
+  "look": "Fast US-made color negative: warm saturated color with clear grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 38° 5 · Shadows 215° 5 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +6 · Green chroma +4 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Sold under Optik Oldschool; 'made in USA' so presumably Kodak 800-speed consumer stock.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Candido 50",
+  "brand": "Candido",
+  "kind": "special",
+  "iso": 50,
+  "status": "current",
+  "years": "2026-",
+  "look": "Fine-grain daylight cinema color, natural and soft, slight glow on highlights (no remjet)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 5 · Balance 0",
+   "color_blender": "Red chroma -3 · Green hue -4, chroma -8 · Blue hue -4, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Fourth Candido stock; presumed Vision3 50D.",
+  "sources": [
+   "https://petapixel.com/2026/12/04/cinema-film-for-your-35mm-camera-a-deep-dive-into-the-candido-collective/"
+  ]
+ },
+ {
+  "name": "Candido 200",
+  "brand": "Candido",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2025-",
+  "look": "Tungsten cinema color for C-41: cool daylight, warm lamps, fine grain, mild halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Orange chroma +5 · Green chroma -8 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Vision3 200T with remjet removed.",
+  "sources": [
+   "https://petapixel.com/2026/02/17/candido-collectives-three-35mm-color-films-all-look-pretty-darn-good"
+  ]
+ },
+ {
+  "name": "Candido 400",
+  "brand": "Candido",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "2025-",
+  "look": "Daylight cinema color for C-41: soft pastel palette, red halation round highlights",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Vision3 250D with remjet removed.",
+  "sources": [
+   "https://petapixel.com/2026/02/17/candido-collectives-three-35mm-color-films-all-look-pretty-darn-good"
+  ]
+ },
+ {
+  "name": "Candido 800",
+  "brand": "Candido",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "2025-",
+  "look": "Low-light cinema color for C-41: teal shadows, soft vivid lamps, strong halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Base not stated by the maker; presumed Vision3 500T.",
+  "sources": [
+   "https://petapixel.com/2026/02/17/candido-collectives-three-35mm-color-films-all-look-pretty-darn-good"
+  ]
+ },
+ {
+  "name": "800T",
+  "brand": "Reflx Lab",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Budget 800T: tungsten cinema color with teal shadows and red halation (500T, no remjet)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://gridfiti.com/reflx-lab-sample-photos/"
+  ]
+ },
+ {
+  "name": "500T",
+  "brand": "Reflx Lab",
+  "kind": "special",
+  "iso": 500,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Vision3 500T with remjet intact for ECN-2: cool shadows, warm lamps, no halation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://gridfiti.com/reflx-lab-sample-photos/"
+  ]
+ },
+ {
+  "name": "400D",
+  "brand": "Reflx Lab",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Daylight cinema color for C-41: soft pastel tones, red halation (250D, no remjet)",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://gridfiti.com/reflx-lab-sample-photos/"
+  ]
+ },
+ {
+  "name": "250D",
+  "brand": "Reflx Lab",
+  "kind": "special",
+  "iso": 250,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Vision3 250D with remjet intact for ECN-2: wide latitude, soft natural daylight color",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://gridfiti.com/reflx-lab-sample-photos/"
+  ]
+ },
+ {
+  "name": "640T",
+  "brand": "Reflx Lab",
+  "kind": "special",
+  "iso": 640,
+  "status": "current",
+  "years": "2025-",
+  "look": "Vision3 500T AHU: tungsten cinema color, teal shadows, clean highlights without halation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 640",
+   "nr": "Low"
+  },
+  "note": "New AHU-base Vision3 (no remjet, built-in antihalation).",
+  "sources": [
+   "https://www.uniquephoto.com/product/reflx-lab-640t-ahu-35mm-36ex-color-film"
+  ]
+ },
+ {
+  "name": "320D",
+  "brand": "Reflx Lab",
+  "kind": "special",
+  "iso": 320,
+  "status": "current",
+  "years": "2025-",
+  "look": "Vision3 250D AHU: soft natural daylight cinema color, clean highlights without halation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 320",
+   "nr": "Normal"
+  },
+  "note": "New AHU-base Vision3 (no remjet, built-in antihalation).",
+  "sources": [
+   "https://www.35mmc.com/?p=123944"
+  ]
+ },
+ {
+  "name": "100R",
+  "brand": "Reflx Lab",
+  "kind": "slide",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2022-",
+  "look": "Color reversal cinema stock: clean, slightly cool slide color with crisp contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 0° 0 · Midtones 215° 3 · Shadows 225° 6 · Balance 0",
+   "color_blender": "Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Presumed Kodak Ektachrome 100D 5294; recipe follows the catalog's Ektachrome E100.",
+  "sources": [
+   "https://gridfiti.com/reflx-lab-sample-photos/"
+  ]
+ },
+ {
+  "name": "Pro 100",
+  "brand": "Reflx Lab",
+  "kind": "neg",
+  "iso": 100,
+  "status": "current",
+  "years": "2023-",
+  "look": "Maskless aerial color negative in many formats: warm reds, muted greens, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 4 · Shadows 170° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -6, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Respooled Kodak Aerocolor IV 2460; recipe shared with the other Aerocolor respools, varied only by rated speed.",
+  "sources": [
+   "https://randomphoto.blogspot.com/2023/07/one-roll-review-reflx-lab-pro-100.html"
+  ]
+ },
+ {
+  "name": "Elektra 100",
+  "brand": "Flic Film",
+  "kind": "neg",
+  "iso": 100,
+  "status": "current",
+  "years": "2023-",
+  "look": "Maskless aerial color negative: punchy warm reds, soft greens, very fine grain (Aerocolor IV)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 4 · Shadows 170° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -6, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Respooled Kodak Aerocolor IV 2460; recipe shared with the other Aerocolor respools, varied only by rated speed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Aurora 400",
+  "brand": "Flic Film",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "2025-",
+  "look": "Punchy everyday color with warm reds (commonly taken to be respooled Kodak UltraMax)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 12 · Midtones 35° 6 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red chroma +12 · Orange chroma +6 · Yellow chroma +8 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Cine Colour 50D",
+  "brand": "Flic Film",
+  "kind": "special",
+  "iso": 50,
+  "status": "current",
+  "years": "2022-",
+  "look": "Vision3 50D with remjet for ECN-2: very fine grain, soft natural daylight color",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 5 · Balance 0",
+   "color_blender": "Red chroma -3 · Green hue -4, chroma -8 · Blue hue -4, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Cine Colour 250D",
+  "brand": "Flic Film",
+  "kind": "special",
+  "iso": 250,
+  "status": "current",
+  "years": "2022-",
+  "look": "Vision3 250D with remjet for ECN-2: wide latitude, gentle daylight cinema color",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Cine Colour 200T",
+  "brand": "Flic Film",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2022-",
+  "look": "Vision3 200T with remjet for ECN-2: cool tungsten-balanced color, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Orange chroma +5 · Green chroma -8 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Cine Colour 500T",
+  "brand": "Flic Film",
+  "kind": "special",
+  "iso": 500,
+  "status": "current",
+  "years": "2022-",
+  "look": "Vision3 500T with remjet for ECN-2: cool shadows and warm practical lights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Chrome 100",
+  "brand": "Flic Film",
+  "kind": "slide",
+  "iso": 100,
+  "status": "current",
+  "years": "2024-",
+  "look": "Respooled Ektachrome 100D: clean neutral-cool slide color with crisp contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 0° 0 · Midtones 215° 3 · Shadows 225° 6 · Balance 0",
+   "color_blender": "Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "XX-250",
+  "brand": "Flic Film",
+  "kind": "bw",
+  "iso": 250,
+  "status": "current",
+  "years": "2022-",
+  "look": "Respooled Kodak Double-X: cinema black and white with rich midtones and classic grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Wolfen 100",
+  "brand": "Flic Film",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2022-",
+  "look": "Cine black and white (Wolfen UN 54): fine grain, gentle contrast, long gray scale",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "UltraPan 100",
+  "brand": "Flic Film",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2024-",
+  "look": "Classic cubic-grain look: deep blacks, soft grays, fine grain (rebadged Fomapan 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "UltraPan 200",
+  "brand": "Flic Film",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "2024-",
+  "look": "Smooth mid-speed black and white with moderate contrast (rebadged Fomapan 200)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "UltraPan 400",
+  "brand": "Flic Film",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2024-",
+  "look": "Old-school soft, grainy look with glowing highlights (rebadged Fomapan 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "RetroChrome 400",
+  "brand": "FPP",
+  "kind": "slide",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Expired government Ektachrome: muted warm color, magenta-brown shadows, heavy grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 20° 8 · Shadows 330° 10 · Balance 0",
+   "color_blender": "Green hue -8, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Eastman Ektachrome made for industrial/government use, expired 2004.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "RetroChrome 320",
+  "brand": "FPP",
+  "kind": "slide",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "c. 2015-2019",
+  "look": "Expired high-speed Ektachrome: faded warm palette, soft contrast, coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 12 · Midtones 25° 8 · Shadows 335° 8 · Balance 0",
+   "color_blender": "Green hue -8, chroma -14 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3 M1",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "note": "Cold-stored expired Kodak Ektachrome; exact stock number not verified.",
+  "sources": [
+   "https://filmphotographystore.com/collections/fpp-exclusive-film-stocks"
+  ]
+ },
+ {
+  "name": "RetroChrome 160",
+  "brand": "FPP",
+  "kind": "slide",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "c. 2014-2020",
+  "look": "Expired Ektachrome news film: warm, slightly magenta vintage color with visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 15° 6 · Shadows 320° 8 · Balance 0",
+   "color_blender": "Green hue -6, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 M1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 160",
+   "nr": "Low"
+  },
+  "note": "Kodak Ektachrome 2239-type government surplus stock.",
+  "sources": [
+   "https://filmphotographystore.com/collections/fpp-exclusive-film-stocks"
+  ]
+ },
+ {
+  "name": "X2 200",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2013-",
+  "look": "Respooled Eastman Double-X: cinema black and white, rich midtones, classic grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Frankenstein 200",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "2019-",
+  "look": "Monster series: medium grain, broad tonal range, moody mid-contrast black and white",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Same emulsion as FPP Cine16 BW 200.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Dracula 64",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 64,
+  "status": "current",
+  "years": "2020-",
+  "look": "Monster series: fine grain, extended red sensitivity, dense blacks and inky contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Svema FN64, sensitive to 750 nm.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Wolfman 100",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2020-",
+  "look": "Monster series: fine to medium grain, high resolving power, crisp classic tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Mummy 400",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2022-",
+  "look": "Monster series: medium grain, medium contrast, forgiving street and portrait film",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Let It Snow 100",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Super-panchromatic Svema Foto 100: fine grain, bright reds, clean wintry contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Blue Sensitive 6",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 6,
+  "status": "current",
+  "years": "c. 2015-",
+  "look": "Blue-sensitive copy film: blank white skies, dark skin and reds, hard contrast, no grain",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 6; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Low ISO Black and White 6",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 6,
+  "status": "current",
+  "years": "c. 2015-",
+  "look": "Blue-sensitive lab film shot in camera: extreme sharpness, hard contrast, grainless",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 6; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Sonic 25",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 25,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Optical sound-recording film: orthochromatic, very high contrast, tiny grain",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Super Positive 1",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 1,
+  "status": "current",
+  "years": "c. 2018-",
+  "look": "Direct-positive fingerprint film: orthochromatic, low contrast, soft pale tones",
+  "hard": true,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 1; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Box speed is ISO 0.8, rounded to 1.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Emulsion X 100",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2020-",
+  "look": "Mystery stock with base fog: gritty grain, soft focus feel, flat vintage tones",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Derev Pan 100",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Aerial surveillance film: extremely sharp, fine grain, firm contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Derev Pan 200",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Aerial film with mild extra red sensitivity: strong blue-green separation, very sharp",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Derev Pan 400",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Fast aerial surveillance film: sharp with tight grain and good latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "New Classic EZ400",
+  "brand": "FPP",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "General-purpose 400 black and white: traditional grain, easy mid contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Maker not disclosed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Low ISO Color 2",
+  "brand": "FPP",
+  "kind": "special",
+  "iso": 2,
+  "status": "current",
+  "years": "c. 2016-",
+  "look": "Kodak duplicating film in C-41: soft, low-saturation shifted color, grainless",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 190° 8 · Midtones 40° 8 · Shadows 210° 10 · Balance 0",
+   "color_blender": "Red chroma -8 · Green chroma -10 · Blue hue -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 2; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Box speed ISO 1.6, rounded to 2.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Blue Ultra 3",
+  "brand": "FPP",
+  "kind": "special",
+  "iso": 3,
+  "status": "current",
+  "years": "2022-",
+  "look": "Cine print film shot in camera: soft blue-violet color cast over everything",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 235° 28 · Midtones 245° 32 · Shadows 260° 28 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -8 · Blue chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 3; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://www.35mmc.com/22/07/2022/film-photography-project-2022-releases-of-35mm-and-16mm-low-iso-films-blue-ultra-and-yeti/"
+  ]
+ },
+ {
+  "name": "ATM 400",
+  "brand": "Street Candy",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2018-2022",
+  "look": "Security-camera film: hard contrast, deep blacks, gritty street grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Stock made for ATM/bank surveillance cameras.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "MTN 100",
+  "brand": "Street Candy",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2021-2022",
+  "look": "Motion-picture black and white: cinematic gradation, fine grain, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Sunny 16",
+  "brand": "Hillvale",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2018-c. 2021",
+  "look": "Melbourne lab's house film: cool, slightly green Fuji-style consumer color",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +6, chroma +8 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Reported by Emulsive as repackaged Fuji ISO 200 film from disposable cameras; recipe follows Fujicolor C200.",
+  "sources": [
+   "https://emulsive.org/articles/every-single-film-stock-still-made-today-part-2-film-ferrania-to-hillvale"
+  ]
+ },
+ {
+  "name": "Fugufilm 400",
+  "brand": "Fugufilm",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2022-c. 2023",
+  "look": "Small-batch ISO 400 slide film: funky strong color, hard contrast, obvious grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 6 · Midtones 0° 0 · Shadows 220° 8 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +6 · Blue chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "E-6 film from Bellamy Hunt and Horatio Tan, sold in beta batches. Look is thinly documented; low confidence.",
+  "sources": [
+   "https://digitalcameraworld.com/news/another-new-film-hits-the-market-fugufilm-400-is-an-entirely-new-emulsion"
+  ]
+ },
+ {
+  "name": "Pan 100",
+  "brand": "Rera",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2014-2018",
+  "look": "127-format classic panchromatic film: smooth grays, moderate contrast, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pan 100S",
+  "brand": "Rera",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2019-",
+  "look": "127-format super-panchromatic film: high contrast, extended red sensitivity, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Sensitive to 750 nm on polyester base.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Pan 400",
+  "brand": "Rera",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2018-",
+  "look": "127-format fast panchromatic film: traditional grain and mid contrast, like RPX 400",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Chrome 100",
+  "brand": "Rera",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2016-2018",
+  "look": "127-format slide film with a distinct yellow cast and moderate saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 14 · Midtones 58° 10 · Shadows 50° 8 · Balance 0",
+   "color_blender": "Yellow chroma +8 · Green hue -6 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "X Film 80",
+  "brand": "CatLABS",
+  "kind": "bw",
+  "iso": 80,
+  "status": "current",
+  "years": "2019-",
+  "look": "Traditional slow film: fine grain, moderate contrast, deep tonal range",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Roll and sheet film converted in China (GP3-type formats).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "X Film 320",
+  "brand": "CatLABS",
+  "kind": "bw",
+  "iso": 320,
+  "status": "current",
+  "years": "2019-",
+  "look": "Hand-rolled Kodak Double-X: distinct grain, firm contrast, pushes well to 1600",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "X Film 320 Pro",
+  "brand": "CatLABS",
+  "kind": "bw",
+  "iso": 320,
+  "status": "current",
+  "years": "2022-",
+  "look": "Polyester-base 320 film: pronounced grain, strong contrast, wide latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "X Film 100 Color",
+  "brand": "CatLABS",
+  "kind": "neg",
+  "iso": 100,
+  "status": "current",
+  "years": "2025-",
+  "look": "Sharp aerial-type color negative: soft tones, vivid warm palette, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 4 · Shadows 170° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -6, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Listed by respool trackers as Kodak Aerocolor IV.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "D100",
+  "brand": "Amber",
+  "kind": "special",
+  "iso": 100,
+  "status": "current",
+  "years": "2022-",
+  "look": "Vision3 50D without remjet: fine-grain daylight cinema color, mild highlight glow",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 5 · Balance 0",
+   "color_blender": "Red chroma -3 · Green hue -4, chroma -8 · Blue hue -4, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "RETO's Amber line (also RETOCOLOR Amber); 27-exposure rolls.",
+  "sources": [
+   "https://filmphotography.eu/?p=59984"
+  ]
+ },
+ {
+  "name": "T200",
+  "brand": "Amber",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2023-",
+  "look": "Tungsten cinema stock without remjet: cool daylight, warm lamps, light halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Orange chroma +5 · Green chroma -8 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Presumed Vision3 200T.",
+  "sources": [
+   "https://catlabs.bigcartel.com/product/amber-d100-t200-and-d400-35mm-color-negative-film-27exp"
+  ]
+ },
+ {
+  "name": "D400",
+  "brand": "Amber",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2023-",
+  "look": "Daylight cinema stock without remjet: soft pastel color with red halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Presumed Vision3 250D.",
+  "sources": [
+   "https://catlabs.bigcartel.com/product/amber-d100-t200-and-d400-35mm-color-negative-film-27exp"
+  ]
+ },
+ {
+  "name": "T800",
+  "brand": "Amber",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "2022-",
+  "look": "Vision 500T without remjet: teal shadows, warm glowing lights, strong red halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://analog.cafe/r/amber-t800-film-review-74ra"
+  ]
+ },
+ {
+  "name": "Xtreme 100",
+  "brand": "Ultrafine",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2011-",
+  "look": "Budget general-purpose film: fine classic grain, moderate contrast, clean grays",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Photo Warehouse house brand; maker undisclosed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Xtreme 400",
+  "brand": "Ultrafine",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2011-",
+  "look": "Budget 400 film: classic grain, medium contrast, pushes well",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Photo Warehouse house brand; maker undisclosed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Finesse 100",
+  "brand": "Ultrafine",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Bulk-roll all-purpose film: smooth tones, gentle contrast, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Finesse 400",
+  "brand": "Ultrafine",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Bulk-roll all-purpose 400 film: soft contrast with visible traditional grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "EDU Ultra 100",
+  "brand": "Arista",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2007-",
+  "look": "Student favorite: deep blacks, soft grays, fine cubic grain (rebadged Fomapan 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Freestyle house brand; well-known rebadge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "EDU Ultra 200",
+  "brand": "Arista",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "2007-",
+  "look": "Smooth mid-speed film with moderate contrast (rebadged Fomapan 200)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Freestyle house brand; well-known rebadge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "EDU Ultra 400",
+  "brand": "Arista",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2007-",
+  "look": "Soft, grainy old-school look with glowing highlights (rebadged Fomapan 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Freestyle house brand; well-known rebadge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Premium 400",
+  "brand": "Arista",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2008-2013",
+  "look": "Gritty classic contrast and deep blacks: Kodak Tri-X sold cheap under Freestyle's label",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Made in USA; universally accepted to be Tri-X 400."
+ },
+ {
+  "name": "Premium 100",
+  "brand": "Arista",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2008-2012",
+  "look": "Smooth mid-tones, snappy contrast and fine grain: Kodak Plus-X under Freestyle's label",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Made in USA; accepted to be Plus-X 125 rated 100."
+ },
+ {
+  "name": "Dawn 200",
+  "brand": "Hands on Film",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2024-",
+  "look": "Vision3 250D with remjet for ECN-2: gentle daylight cinema color, wide latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Edge markings read Eastman 5207.",
+  "sources": [
+   "https://www.35mmc.com/23/01/2026/my-2025-on-colour-film-9-rolls-8-emulsions-6-cameras/"
+  ]
+ },
+ {
+  "name": "Luminar 100",
+  "brand": "Popho",
+  "kind": "neg",
+  "iso": 100,
+  "status": "current",
+  "years": "2023-",
+  "look": "Maskless aerial color negative: warm reds, calm greens, fine grain (Aerocolor IV)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 4 · Shadows 170° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -6, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Respooled Kodak Aerocolor IV 2460; recipe shared with the other Aerocolor respools, varied only by rated speed.",
+  "sources": [
+   "https://www.35mmc.com/05/01/2023/news-luminar-100-35mm-color-film-released-by-popho-camera-company/"
+  ]
+ },
+ {
+  "name": "Karmir 160",
+  "brand": "Karmir",
+  "kind": "neg",
+  "iso": 160,
+  "status": "current",
+  "years": "c. 2023-",
+  "look": "Aerocolor spooled in Yerevan and rated 160: denser contrast, warm reds, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 30° 4 · Shadows 170° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Green hue -6, chroma -8 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Respooled Kodak Aerocolor IV 2460; recipe shared with the other Aerocolor respools, varied only by rated speed.",
+  "sources": [
+   "https://www.bhphotovideo.com/c/product/1936834-REG/karmir_910235_160_black_and_white.html"
+  ]
+ },
+ {
+  "name": "Color 400",
+  "brand": "Yashica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "2019-",
+  "look": "Warm-toned everyday color negative with moderate grain (sold as Yashica 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 12 · Midtones 38° 8 · Shadows 30° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +4 · Green chroma -6 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://petapixel.com/2019/04/27/yashica-unveils-three-film-cameras-and-two-new-films"
+  ]
+ },
+ {
+  "name": "Golden 80s 400",
+  "brand": "Yashica",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "2019-",
+  "look": "Retro 1980s color: golden cast, stronger saturation and contrast, finer grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 16 · Midtones 42° 10 · Shadows 30° 6 · Balance 0",
+   "color_blender": "Red chroma +10 · Yellow chroma +12 · Green chroma -4 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Issued for Yashica's 70th anniversary.",
+  "sources": [
+   "https://petapixel.com/2019/04/27/yashica-unveils-three-film-cameras-and-two-new-films"
+  ]
+ },
+ {
+  "name": "Black and White 400",
+  "brand": "Yashica",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "2019-",
+  "look": "High-contrast black and white with moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://www.thephoblographer.com/?p=139901"
+  ]
+ },
+ {
+  "name": "Bat Country 400T",
+  "brand": "Mr Negative",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2024-",
+  "look": "Tungsten-balanced C-41 color for night and neon: teal shadows, warm lights",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Base not disclosed; presumed remjet-removed cinema stock.",
+  "sources": [
+   "https://analoguewonderland.co.uk/collections/mr-negative"
+  ]
+ },
+ {
+  "name": "Tattoo Flash 200",
+  "brand": "Mr Negative",
+  "kind": "neg",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2024-",
+  "look": "Mixed-light ISO 200 color negative: bold saturated primaries, firm contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 0° 0 · Shadows 210° 6 · Balance 0",
+   "color_blender": "Red chroma +10 · Yellow chroma +6 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Base not disclosed; look from retailer descriptions, low confidence.",
+  "sources": [
+   "https://analoguewonderland.co.uk/collections/mr-negative"
+  ]
+ },
+ {
+  "name": "Arcade 400",
+  "brand": "Mr Negative",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2025-",
+  "look": "Neon-arcade color negative: vivid magentas and blues, punchy night contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 320° 6 · Midtones 0° 0 · Shadows 230° 10 · Balance 0",
+   "color_blender": "Red chroma +8 · Blue chroma +10 · Purple chroma +8 · Magenta chroma +10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift M1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Shibuya Capsule line; base not disclosed, look from marketing, low confidence.",
+  "sources": [
+   "https://analoguewonderland.co.uk/collections/mr-negative"
+  ]
+ },
+ {
+  "name": "Black Market 250",
+  "brand": "Mr Negative",
+  "kind": "bw",
+  "iso": 250,
+  "status": "current",
+  "years": "c. 2024-",
+  "look": "ISO 250 cinema-style black and white: rich midtones, firm blacks, classic grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "note": "Speed suggests Kodak Double-X; not confirmed.",
+  "sources": [
+   "https://analoguewonderland.co.uk/collections/mr-negative"
+  ]
+ },
+ {
+  "name": "Parental Advisory 400",
+  "brand": "Mr Negative",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2024-",
+  "look": "Contrasty ISO 400 black and white with bold blacks and visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Base not disclosed.",
+  "sources": [
+   "https://analoguewonderland.co.uk/collections/mr-negative"
+  ]
+ },
+ {
+  "name": "Motion DBL-X",
+  "brand": "Optik Oldschool",
+  "kind": "bw",
+  "iso": 250,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Respooled Kodak Double-X 5222: cinema black and white with rich midtones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "OptiMono 100",
+  "brand": "Optik Oldschool",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "2026-",
+  "look": "Wolfen-made panchromatic film: fine grain, gentle contrast, long smooth gray scale",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Based on Wolfen UN 54 / NP 100.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Motion 200T",
+  "brand": "Optik Oldschool",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Respooled Vision3 200T: cool tungsten-balanced cinema color, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Orange chroma +5 · Green chroma -8 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Motion 250D",
+  "brand": "Optik Oldschool",
+  "kind": "special",
+  "iso": 250,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Respooled Vision3 250D: soft natural daylight cinema color, wide latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Motion 500T",
+  "brand": "Optik Oldschool",
+  "kind": "special",
+  "iso": 500,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Respooled Vision3 500T: cool shadows, warm practical lights, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "OptiColour 200",
+  "brand": "Optik Oldschool",
+  "kind": "neg",
+  "iso": 200,
+  "status": "current",
+  "years": "2025-",
+  "look": "German-coated color negative: muted warm palette, olive greens, gentle retro contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 45° 8 · Shadows 35° 6 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue -10, chroma -12 · Blue hue -6, chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Improved, orange-masked Wolfen NC200 from InovisCoat; also sold as Kono Color 200.",
+  "sources": [
+   "https://petapixel.com/2026/06/05/film-friday-optik-opticolour-is-a-new-color-film-that-goes-by-many-names/"
+  ]
+ },
+ {
+  "name": "Nanotomic-X 32",
+  "brand": "Argenti",
+  "kind": "bw",
+  "iso": 32,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Technical microfilm-type emulsion: extreme resolution, very high contrast, no grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Probably Agfa-Gevaert stock on polyester.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Scale-X 100",
+  "brand": "Argenti",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Wide tonal scale, fine grain, silvery highlights; also reversal-processed as slides (Scala type)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Pan-X 100",
+  "brand": "Argenti",
+  "kind": "bw",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Cine-derived panchromatic film: fine grain, soft contrast, long gray scale (Wolfen UN 54)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "ARF+ Reporter 400",
+  "brand": "Argenti",
+  "kind": "bw",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2019-",
+  "look": "Fast cine-derived film: moody tones, generous latitude, pronounced grain (Wolfen N 74 plus)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Photo 400",
+  "brand": "Vibe",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Daylight color negative sold in point-and-shoot kits: bright, lightly saturated color",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 8 · Midtones 40° 4 · Shadows 210° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +4 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Maker not disclosed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Photo 800",
+  "brand": "Vibe",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Tungsten 500T without remjet: blue-teal daylight, warm lamps, red halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "IRO 200",
+  "brand": "FilmNeverDie",
+  "kind": "neg",
+  "iso": 200,
+  "status": "current",
+  "years": "2018-",
+  "look": "Clean consumer color with a cool, slightly green Japanese-style palette",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 4 · Shadows 170° 8 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue +6, chroma +6 · Blue hue -4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Rebadged consumer stock; maker not disclosed, look per user reviews.",
+  "sources": [
+   "https://www.35mmc.com/14/04/2019/5-frames-with-film-never-die-iro200-a-leica-m3-leica-summicron-m-50mm-f-2-by-steven-bleistein/"
+  ]
+ },
+ {
+  "name": "IRO 400",
+  "brand": "FilmNeverDie",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2020-",
+  "look": "Everyday ISO 400 color: balanced, mildly warm tones with moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 40° 4 · Shadows 200° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +4 · Green chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Maker not disclosed; low confidence on look.",
+  "sources": [
+   "https://analoguewonderland.co.uk/collections/filmneverdie"
+  ]
+ },
+ {
+  "name": "KIRO 400",
+  "brand": "FilmNeverDie",
+  "kind": "neg",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2023-",
+  "look": "Warm yellow-leaning ISO 400 color negative (kiiro means yellow), moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 14 · Midtones 48° 8 · Shadows 35° 4 · Balance 0",
+   "color_blender": "Orange chroma +4 · Yellow chroma +10 · Blue chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Evolution of the IRO series; look inferred from name and maker's description, low confidence.",
+  "sources": [
+   "https://analoguewonderland.co.uk/collections/filmneverdie"
+  ]
+ },
+ {
+  "name": "SORA 200",
+  "brand": "FilmNeverDie",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2022-",
+  "look": "Daylight-optimised cine-type color: airy blues, soft natural palette, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 5 · Balance 0",
+   "color_blender": "Red chroma -3 · Green hue -4, chroma -8 · Blue hue -4, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Described only as daylight-optimised 200; cinema-stock origin presumed.",
+  "sources": [
+   "https://analoguewonderland.co.uk/products/sora-200-35mm-film"
+  ]
+ },
+ {
+  "name": "UMI 800",
+  "brand": "FilmNeverDie",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Night and low-light color: sea-blue shadows, warm lights, halation glow",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Presumed remjet-removed tungsten cinema stock.",
+  "sources": [
+   "https://analoguewonderland.co.uk/products/umi-800-35mm-film"
+  ]
+ },
+ {
+  "name": "250D",
+  "brand": "Atlanta Film Co",
+  "kind": "special",
+  "iso": 250,
+  "status": "current",
+  "years": "2022-",
+  "look": "DX-coded Vision3 250D with remjet: soft natural daylight cinema color for ECN-2",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://www.35mmc.com/26/09/2022/atlanta-film-co-offers-new-cinema-film-and-ecn-2-processing-in-same-lab-as-major-motion-pictures/"
+  ]
+ },
+ {
+  "name": "500T",
+  "brand": "Atlanta Film Co",
+  "kind": "special",
+  "iso": 500,
+  "status": "current",
+  "years": "2022-",
+  "look": "DX-coded Vision3 500T with remjet: cool shadows, warm practicals, ECN-2 look",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://www.35mmc.com/26/09/2022/atlanta-film-co-offers-new-cinema-film-and-ecn-2-processing-in-same-lab-as-major-motion-pictures/"
+  ]
+ },
+ {
+  "name": "200T",
+  "brand": "Atlanta Film Co",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2022-",
+  "look": "DX-coded Vision3 200T with remjet: clean cool tungsten color, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 8 · Midtones 0° 0 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Orange chroma +5 · Green chroma -8 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://www.35mmc.com/26/09/2022/atlanta-film-co-offers-new-cinema-film-and-ecn-2-processing-in-same-lab-as-major-motion-pictures/"
+  ]
+ },
+ {
+  "name": "Color 100D",
+  "brand": "Marix",
+  "kind": "special",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Daylight movie negative for C-41: fine grain, soft natural color, gentle highlight glow",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 5 · Balance 0",
+   "color_blender": "Red chroma -3 · Green hue -4, chroma -8 · Blue hue -4, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Kodak cinema stock, remjet removed.",
+  "sources": [
+   "https://filmphotography.eu/en-p/films/marix/"
+  ]
+ },
+ {
+  "name": "Color 400D",
+  "brand": "Marix",
+  "kind": "special",
+  "iso": 400,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Daylight movie negative for C-41: pastel color with red halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue -4, chroma -10 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://filmphotography.eu/en-p/films/marix/"
+  ]
+ },
+ {
+  "name": "Color 800T",
+  "brand": "Marix",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Tungsten Vision3 without remjet: teal shadows, glowing warm lights, strong halation",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 10 · Midtones 0° 0 · Shadows 190° 14 · Balance -10",
+   "color_blender": "Orange chroma +6 · Green chroma -8 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://filmphotography.eu/en/marix-color-800t"
+  ]
+ },
+ {
+  "name": "Color Reversal 100D",
+  "brand": "Marix",
+  "kind": "slide",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2022-",
+  "look": "Respooled cinema Ektachrome: clean, slightly cool slide color with crisp contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 0° 0 · Midtones 215° 3 · Shadows 225° 6 · Balance 0",
+   "color_blender": "Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://filmphotography.eu/en/marix-color-reversal-100d"
+  ]
+ },
+ {
+  "name": "Bokeh",
+  "brand": "Hanalogital",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Color negative pre-exposed with soft colored light dots floating over the picture",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 320° 5 · Shadows 220° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://filmphotography.eu/en/hanalogital-bokeh/"
+  ]
+ },
+ {
+  "name": "Veins",
+  "brand": "Hanalogital",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2022-",
+  "look": "Color negative pre-exposed with gradient red stripes running through the frame",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 12 · Midtones 10° 8 · Shadows 0° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://analoguewonderland.co.uk/products/hanalogital-pre-exposed-35mm-film-bundle"
+  ]
+ },
+ {
+  "name": "Leak",
+  "brand": "Hanalogital",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "c. 2021-",
+  "look": "Color negative pre-exposed with warm orange-red light leaks",
+  "hard": true,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 35° 24 · Midtones 25° 14 · Shadows 15° 10 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -6, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A4",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://analoguewonderland.co.uk/products/hanalogital-pre-exposed-35mm-film-bundle"
+  ]
+ }
+]

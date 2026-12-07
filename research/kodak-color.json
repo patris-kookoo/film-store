@@ -1,0 +1,3411 @@
+[
+ {
+  "name": "Kodacolor (1942)",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1942-1963",
+  "look": "First Kodacolor print film: faded warm pastels, weak greens, yellow-brown cast, soft and grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 48° 14 · Midtones 40° 10 · Shadows 30° 8 · Balance 0",
+   "color_blender": "Red chroma -8 · Green hue -8, chroma -14 · Cyan chroma -10 · Blue hue -6, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 25)",
+   "nr": "Low"
+  },
+  "note": "C-22 era and earlier; speed rose from about ASA 20 to 32. Recipe follows how surviving prints look (aged dyes), not fresh film."
+ },
+ {
+  "name": "Kodacolor-X",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1963-1974",
+  "look": "1960s Instamatic snapshot colour: warm, rich reds, olive greens, moderate contrast, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 8 · Shadows 28° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green hue -8, chroma -10 · Blue hue -5, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 64)",
+   "nr": "Low"
+  },
+  "note": "C-22 process, ASA 64 (later 80). Launched with the 126 Instamatic."
+ },
+ {
+  "name": "Kodacolor 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1977-1983",
+  "look": "Kodak's first ISO 400 print film: warm, slightly muddy colour with coarse grain and soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 42° 8 · Shadows 30° 6 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue -6, chroma -10 · Blue hue -4, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Kodacolor HR Disc",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1982-1998",
+  "look": "Disc-camera film: tiny negative gives very grainy, soft, warm prints with flat blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-2",
+   "clarity": "-1",
+   "color_grading": "Highlights 50° 10 · Midtones 42° 8 · Shadows 35° 6 · Balance 0",
+   "color_blender": "Yellow chroma +6 · Green hue -6, chroma -8 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Kodacolor HR (1982), then Kodacolor VR Disc and Gold Disc until 1998. Grain/softness reflect the 8x10 mm frame."
+ },
+ {
+  "name": "Kodacolor VR-G 100",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1986-1988",
+  "look": "First 'Gold' generation: punchy saturated primaries, golden warmth, fine grain (became Kodacolor Gold 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 14 · Midtones 42° 8 · Shadows 35° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +4 · Yellow chroma +10, brightness +3 · Green hue -6, chroma -4 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Kodacolor VR-G 200",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1986-1988",
+  "look": "First 'Gold' generation: vivid warm snapshot colour, a touch more grain than the 100",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 15 · Midtones 42° 9 · Shadows 35° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +5 · Yellow chroma +11, brightness +4 · Green hue -7, chroma -6 · Blue hue -3, chroma -5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Kodacolor VR-G 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1986-1988",
+  "look": "First 'Gold' generation at 400: warm, saturated, noticeable 1980s grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 14 · Midtones 42° 9 · Shadows 32° 5 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +10, brightness +3 · Green hue -7, chroma -8 · Blue hue -4, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Gold 1600",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "c. 1989-1997",
+  "look": "Very fast Gold: warm but muted colour, lower contrast and coarse grain for available light",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 40° 8 · Shadows 30° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Yellow chroma +6 · Green hue -6, chroma -10 · Blue hue -4, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "Sold as Kodacolor Gold 1600 / Kodak Gold 1600; end date approximate."
+ },
+ {
+  "name": "Gold Max 800",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 1998-2007",
+  "look": "Fast Gold: warm yellow-gold cast, saturated but grainy, the classic disposable-camera look (also Max Zoom 800)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 16 · Midtones 42° 10 · Shadows 32° 5 · Balance 0",
+   "color_blender": "Orange chroma +5 · Yellow chroma +10, brightness +3 · Green hue -8, chroma -10 · Blue hue -5, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Also sold as Gold 800, Gold Zoom 800, Max Zoom 800 and Max Versatility Plus 800; replaced by UltraMax 800."
+ },
+ {
+  "name": "Max 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1999-2007",
+  "look": "Gold 400 under the Max name: warm, saturated, friendly skin, moderate grain (also Max Versatility 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 15 · Midtones 42° 9 · Shadows 34° 4 · Balance 0",
+   "color_blender": "Orange chroma +5 · Yellow chroma +10, brightness +3 · Green hue -8, chroma -8 · Blue hue -4, chroma -5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Name used mainly in North America between Gold 400 and UltraMax 400; emulsion lineage is continuous."
+ },
+ {
+  "name": "UltraMax 800",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 800,
+  "status": "current",
+  "years": "2007-",
+  "look": "Warm, saturated and grainy; the stock inside Kodak FunSaver single-use cameras",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 14 · Midtones 42° 9 · Shadows 30° 6 · Balance 0",
+   "color_blender": "Orange chroma +5 · Yellow chroma +9, brightness +3 · Green hue -8, chroma -10 · Blue hue -5, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Since about 2008 sold only loaded in single-use cameras (FunSaver, Power Flash)."
+ },
+ {
+  "name": "Royal Gold 25",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "c. 1994-2002",
+  "look": "Ektar 25 renamed: grainless, razor sharp, saturated and contrasty with clean neutral colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 5 · Midtones 0° 0 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +6 · Green chroma +6 · Blue chroma +8, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25)",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Royal Gold 100",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1994-2002",
+  "look": "Premium fine-grain print film: saturated, sharp, cleaner and less yellow than Gold",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 40° 4 · Shadows 220° 3 · Balance 0",
+   "color_blender": "Red chroma +7 · Yellow chroma +6 · Green chroma +4 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Royal Gold 200",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 1994-2004",
+  "look": "Premium print film: vivid but accurate colour, fine grain, mild warmth",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 9 · Midtones 40° 5 · Shadows 220° 3 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +6 · Green chroma +2 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Royal Gold 1000",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 1000,
+  "status": "discontinued",
+  "years": "c. 1994-2004",
+  "look": "Fast premium print film (ex-Ektar 1000): good colour for the speed, warm, clearly grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 9 · Midtones 40° 6 · Shadows 215° 5 · Balance 0",
+   "color_blender": "Red chroma +3 · Yellow chroma +5 · Green hue -4, chroma -6 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "High Definition 200",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2003-c. 2007",
+  "look": "Very fine-grain consumer film: clean, vivid, sharp, neutral-warm (also sold as Royal Supra 200)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 7 · Midtones 40° 4 · Shadows 215° 3 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +5 · Green chroma +3 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "High Definition 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2003-c. 2007",
+  "look": "Fine-grain ISO 400 consumer film: bright saturated colour, crisp, neutral-warm (also Royal Supra 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 40° 4 · Shadows 215° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +5 · Green chroma +2 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Royal Supra 800",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 2002-2005",
+  "look": "European premium fast film: saturated and fairly fine-grained for 800, warm skin tones",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 42° 6 · Shadows 215° 5 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow chroma +6 · Green hue -4, chroma -4 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Royal Supra 200/400 are covered by the High Definition entries. Dates approximate."
+ },
+ {
+  "name": "Advantix 100",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1996-c. 2002",
+  "look": "APS film: bright, clean, saturated snapshot colour; small negative adds grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 12 · Midtones 42° 6 · Shadows 35° 3 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +8 · Green hue -5, chroma -4 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Advantix 200",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1996-2011",
+  "look": "APS film: warm Gold-style colour, punchy, slightly grainy from the small frame",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 14 · Midtones 42° 8 · Shadows 35° 4 · Balance 0",
+   "color_blender": "Orange chroma +4 · Yellow chroma +10, brightness +3 · Green hue -7, chroma -6 · Blue hue -3, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Advantix 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1996-2011",
+  "look": "APS film: warm saturated colour with obvious grain and slightly crushed shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 14 · Midtones 42° 9 · Shadows 32° 5 · Balance 0",
+   "color_blender": "Orange chroma +4 · Yellow chroma +9, brightness +3 · Green hue -8, chroma -8 · Blue hue -4, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Farbwelt 100",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2000-2006",
+  "look": "German-market Gold variant: bright, clean, saturated holiday colour with gentle warmth",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 12 · Midtones 42° 6 · Shadows 35° 3 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +8, brightness +2 · Green hue -4, chroma -2 · Blue chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Kodak Farbwelt was a Europe (mainly Germany) consumer line; dates approximate."
+ },
+ {
+  "name": "Farbwelt 200",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 2000-2006",
+  "look": "German-market Gold variant: warm, saturated everyday colour, a little cleaner than Gold 200",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 14 · Midtones 42° 8 · Shadows 35° 4 · Balance 0",
+   "color_blender": "Orange chroma +4 · Yellow chroma +9, brightness +3 · Green hue -6, chroma -5 · Blue hue -3, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Farbwelt 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2000-2006",
+  "look": "German-market Gold 400 variant: warm, punchy, moderately grainy all-round film",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 14 · Midtones 42° 9 · Shadows 34° 4 · Balance 0",
+   "color_blender": "Orange chroma +4 · Yellow chroma +9, brightness +3 · Green hue -7, chroma -7 · Blue hue -4, chroma -5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Elite Color 200",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 2004-2009",
+  "look": "European premium consumer film: fine grain, vivid clean colour, crisp (High Definition family)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 7 · Midtones 40° 4 · Shadows 215° 3 · Balance 0",
+   "color_blender": "Red chroma +7 · Yellow chroma +5 · Green chroma +4 · Blue chroma +7"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Dates approximate."
+ },
+ {
+  "name": "Elite Color 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2004-2009",
+  "look": "European premium ISO 400 film: saturated, sharp, fine-grained (later Elite Color 400UC)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 8 · Midtones 40° 4 · Shadows 215° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +5 · Green chroma +4 · Blue chroma +7"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Dates approximate."
+ },
+ {
+  "name": "Profoto XL 100",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2003-2014",
+  "look": "Budget emerging-market film: warm, moderately saturated, pleasant skin, like a softer Pro Image",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 10 · Midtones 40° 6 · Shadows 35° 3 · Balance 0",
+   "color_blender": "Orange chroma +3, brightness +3 · Yellow chroma +6 · Green hue -5, chroma -6 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Sold in Asia, Latin America and Eastern Europe; dates approximate."
+ },
+ {
+  "name": "Ektar 125",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1989-1991",
+  "look": "Original Ektar: extremely sharp, saturated and contrasty with unforgiving exposure latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 5 · Midtones 0° 0 · Shadows 220° 5 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +5 · Green chroma +5 · Blue chroma +8, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ektar 100 (1991)",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1991-1997",
+  "look": "1990s Ektar 100: very fine grain, high sharpness, vivid neutral colour (later Royal Gold 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 6 · Midtones 0° 0 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +6 · Green chroma +5 · Blue chroma +7, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Different emulsion from the 2008 Ektar 100 already in the catalog."
+ },
+ {
+  "name": "Ektar 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1991-1997",
+  "look": "Fast member of the first Ektar line: sharp, saturated, fine grain for a 1990s ISO 400 film",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 7 · Midtones 40° 3 · Shadows 220° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +5 · Green chroma +3 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Existence confirmed (Wikipedia Ektar: 400 available until 1997); introduction year approximate."
+ },
+ {
+  "name": "Ektar 1000",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 1000,
+  "status": "discontinued",
+  "years": "1989-1997",
+  "look": "High-speed Ektar: surprisingly rich colour for ISO 1000, warm, tight but visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 9 · Midtones 40° 6 · Shadows 215° 5 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow chroma +5 · Green hue -4, chroma -5 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Ektacolor Professional Type S",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1956-1975",
+  "look": "Studio portrait negative of the 1960s: soft contrast, warm muted colour, gentle skin tones",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 38° 8 · Shadows 30° 5 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange brightness +4 · Green hue -6, chroma -12 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "C-22 portrait film for short (flash) exposures; speed rose over its life, ASA 100 in its final form."
+ },
+ {
+  "name": "Vericolor II Type S",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1974-1983",
+  "look": "1970s wedding and portrait film: soft, low contrast, warm creamy skin, subdued greens",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 36° 7 · Shadows 35° 4 · Balance 0",
+   "color_blender": "Red chroma -5 · Orange chroma -3, brightness +4 · Green hue -6, chroma -12 · Blue chroma -9"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "VPS 5025/6010, first C-41 pro portrait film (ASA 100, later 125); replaced by Vericolor III."
+ },
+ {
+  "name": "Vericolor II Type L",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1974-1997",
+  "look": "Tungsten-balanced studio negative for long exposures: soft, neutral, low saturation",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 210° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange brightness +3 · Green chroma -8 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "VPL, 3200 K balance; replaced by Pro 100T / Portra 100T."
+ },
+ {
+  "name": "Vericolor HC",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1986-c. 1997",
+  "look": "Higher-contrast Vericolor for commercial work: snappier, more saturated, still neutral skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 35° 4 · Shadows 200° 3 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange brightness +3 · Green chroma -2 · Blue chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "VHC; end date approximate."
+ },
+ {
+  "name": "Vericolor 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1988-1997",
+  "look": "Fast wedding film: soft contrast, warm natural skin, muted greens, fine grain for its day",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 9 · Midtones 35° 6 · Shadows 195° 4 · Balance 0",
+   "color_blender": "Red chroma -5 · Orange chroma -3, brightness +4 · Green hue -5, chroma -11 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "VPH; ancestor of Pro 400 (PPF) and Portra 400NC."
+ },
+ {
+  "name": "Ektacolor Gold 160",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "c. 1986-1997",
+  "look": "Pro version of Gold colour: richer and more saturated than Vericolor, warm, medium contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 12 · Midtones 40° 7 · Shadows 35° 3 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange brightness +3 · Yellow chroma +6 · Green hue -5, chroma -5 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "GPF; later Ektacolor Pro Gold 160 (GPX) and then Pro 100 family. Dates approximate."
+ },
+ {
+  "name": "Pro 100 PRN",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1994-1998",
+  "look": "Natural-colour pro portrait film: low contrast, accurate soft colour, delicate skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 35° 5 · Shadows 195° 3 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -2, brightness +4 · Green hue -4, chroma -8 · Blue chroma -5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Launched as Ektacolor Pro Gold 100; predecessor of Portra 160NC."
+ },
+ {
+  "name": "Pro 400 PPF",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1994-1998",
+  "look": "Pro wedding film: natural low-contrast colour with warm skin; the direct ancestor of Portra 400NC",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 35° 6 · Shadows 192° 4 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -3, brightness +4 · Green hue -5, chroma -11 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Launched as Ektacolor Pro Gold 400."
+ },
+ {
+  "name": "Pro 400 MC PMC",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1996-1998",
+  "look": "Medium-contrast pro film: snappier and more colourful than PPF; ancestor of Portra 400VC",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 9 · Midtones 35° 6 · Shadows 195° 4 · Balance 0",
+   "color_blender": "Red chroma +3 · Orange chroma +3, brightness +3 · Green hue -4, chroma -4 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Pro 1000 PMZ",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 1000,
+  "status": "discontinued",
+  "years": "c. 1994-1999",
+  "look": "Fast pro film for available-light weddings: soft, warm, lower saturation, pronounced grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 9 · Midtones 38° 6 · Shadows 200° 6 · Balance 0",
+   "color_blender": "Red chroma -5 · Orange brightness +3 · Green hue -5, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  },
+  "note": "Launched as Ektacolor Pro Gold 1000 (GPZ lineage); dates approximate."
+ },
+ {
+  "name": "Pro 100T PRT",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1996-1998",
+  "look": "Tungsten-balanced pro negative: neutral, soft, fine-grained; cool blue cast in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 205° 7 · Balance 0",
+   "color_blender": "Red chroma -3 · Orange brightness +3 · Green chroma -6 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Portra 100T",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1998-2006",
+  "look": "Tungsten Portra: soft natural colour under hot lights, cool blue-teal cast in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 200° 8 · Balance 0",
+   "color_blender": "Red chroma -5 · Orange chroma -3, brightness +4 · Green hue -4, chroma -8 · Blue chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Portra 400UC",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2002-2004",
+  "look": "Ultra Color Portra: bold saturated colour and more snap, yet flattering skin and fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 35° 5 · Shadows 200° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +3, brightness +3 · Yellow chroma +5 · Green chroma +5 · Blue chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ultra Color 100UC",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2004-c. 2008",
+  "look": "Vivid pro film for fashion and travel: saturated, sharp, very fine grain, neutral balance",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 205° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +5 · Green chroma +6 · Blue chroma +9, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ultra Color 400UC",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2004-c. 2009",
+  "look": "Portra 400UC renamed: punchy saturated colour, good skin, fine grain for ISO 400",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 35° 4 · Shadows 200° 4 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +3, brightness +3 · Yellow chroma +5 · Green chroma +6 · Blue chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Supra 100",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1999-c. 2003",
+  "look": "Pro all-rounder made for scanning: vivid but accurate colour, very fine grain, medium contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 6 · Midtones 0° 0 · Shadows 210° 3 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +4 · Green chroma +3 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Supra 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1999-c. 2003",
+  "look": "Pro press/commercial film: saturated, neutral, crisp, tight grain; a favourite for scanning",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 7 · Midtones 40° 3 · Shadows 210° 4 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +4 · Green chroma +2 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Supra 800",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1999-c. 2003",
+  "look": "Fast pro press film: solid saturation and neutral colour for 800, pushable, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 48° 8 · Midtones 40° 4 · Shadows 210° 5 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow chroma +4 · Green hue -3, chroma -3 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 800",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Ektapress Gold 100",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1988-c. 2002",
+  "look": "Photojournalist's film: Gold-like saturated colour, fine grain, room-temperature stable (later PJ100)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 40° 5 · Shadows 215° 3 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +7 · Green hue -4, chroma -3 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ektapress Gold 400",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1988-c. 2002",
+  "look": "Newspaper workhorse: punchy warm colour, pushable, moderate grain (later Ektapress PJ400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 11 · Midtones 40° 6 · Shadows 215° 4 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +7 · Green hue -5, chroma -6 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Ektapress Gold 1600",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "1988-c. 1997",
+  "look": "Push-ready press film for sports and night: gritty grain, warm muted colour, flat shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 9 · Midtones 40° 7 · Shadows 210° 7 · Balance 0",
+   "color_blender": "Red chroma -4 · Yellow chroma +4 · Green hue -6, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Ektapress Multispeed PJM",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 640,
+  "status": "discontinued",
+  "years": "c. 1994-1999",
+  "look": "Variable-speed press film (EI 100-1000): warm, medium saturation, grain grows with rating",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 40° 6 · Shadows 212° 5 · Balance 0",
+   "color_blender": "Red chroma +3 · Yellow chroma +5 · Green hue -5, chroma -7 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 640",
+   "nr": "Low"
+  },
+  "note": "Nominal ISO 640; PJM / PJM-2. Dates approximate."
+ },
+ {
+  "name": "Ektapress PJ800",
+  "brand": "Kodak",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 1997-2002",
+  "look": "Fast press film: saturated for its speed, warm, pushable to 3200, clearly grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 50° 10 · Midtones 40° 6 · Shadows 212° 6 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow chroma +5 · Green hue -5, chroma -7 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Kodachrome (1936)",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 10,
+  "status": "discontinued",
+  "years": "1936-1962",
+  "look": "Original Kodachrome: dense jewel-like reds and blues, deep blacks, warm highlights, very slow",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 10 · Midtones 30° 4 · Shadows 230° 10 · Balance 0",
+   "color_blender": "Red chroma +12, brightness -8 · Yellow chroma +6 · Green hue +4, chroma -10, brightness -6 · Blue chroma +8, brightness -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 10)",
+   "nr": "Normal"
+  },
+  "note": "ASA 10 daylight (Type A ASA 16, Type F ASA 12 from 1955). K-11 era."
+ },
+ {
+  "name": "Kodachrome II",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1961-1974",
+  "look": "1960s Kodachrome: rich saturated reds, slightly softer contrast than the original, superb sharpness",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 225° 9 · Balance 0",
+   "color_blender": "Red chroma +13, brightness -6 · Yellow chroma +9 · Green chroma -6, brightness -4 · Blue chroma +7, brightness -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 25)",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Kodachrome II Professional Type A",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1962-1978",
+  "look": "Photoflood-balanced Kodachrome II: classic dense colour indoors, strongly blue in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 225° 10 · Balance 0",
+   "color_blender": "Red chroma +12, brightness -6 · Yellow chroma +8 · Green chroma -6, brightness -4 · Blue chroma +8, brightness -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 40)",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Kodachrome-X",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1962-1974",
+  "look": "Faster 1960s Kodachrome: harder contrast, bolder colour and more grain than Kodachrome II",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 225° 10 · Balance 0",
+   "color_blender": "Red chroma +14, brightness -7 · Yellow chroma +10 · Green chroma -8, brightness -5 · Blue chroma +6, brightness -9"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 M0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64)",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Kodachrome 40 Type A",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1974-2005",
+  "look": "Tungsten Kodachrome of Super 8 fame: saturated reds, deep blacks; cold blue in unfiltered daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 225° 10 · Balance 0",
+   "color_blender": "Red chroma +13, brightness -6 · Yellow chroma +9 · Green chroma -6, brightness -4 · Blue chroma +7, brightness -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 40)",
+   "nr": "Normal"
+  },
+  "note": "35 mm stills 1978-1997 (KPA); Super 8 until 2005. Usually shot in daylight with an 85 filter, in which case use the Kodachrome 25 recipe."
+ },
+ {
+  "name": "Ektachrome (1946)",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 10,
+  "status": "discontinued",
+  "years": "1946-1955",
+  "look": "First user-processed slide film: soft, low saturation with a cool blue-green cast; often faded today",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 6 · Midtones 190° 5 · Shadows 220° 10 · Balance 0",
+   "color_blender": "Red chroma -6 · Yellow chroma -6 · Green hue +6, chroma -6 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 10)",
+   "nr": "Low"
+  },
+  "note": "Process E-1, about ASA 8-12. Recipe is a judgement from period descriptions."
+ },
+ {
+  "name": "Ektachrome (E-2)",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1955-1963",
+  "look": "1950s Ektachrome: cool blue-leaning colour, moderate saturation, grainier and bluer than Kodachrome",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 5 · Midtones 0° 0 · Shadows 225° 10 · Balance 0",
+   "color_blender": "Red chroma -3 · Yellow chroma -4 · Green hue +5, chroma -4 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 32)",
+   "nr": "Low"
+  },
+  "note": "ASA 32 daylight; also Ektachrome Type F for flash."
+ },
+ {
+  "name": "Ektachrome Professional (E-3)",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1959-1977",
+  "look": "Studio sheet and roll Ektachrome: clean neutral-cool colour, moderate contrast, catalogue look",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 4 · Midtones 0° 0 · Shadows 225° 7 · Balance 0",
+   "color_blender": "Red chroma +3 · Green hue +4, chroma -3 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Normal"
+  },
+  "note": "E-3 professional films (daylight ASA 50; Type B tungsten ASA 32)."
+ },
+ {
+  "name": "High Speed Ektachrome",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1959-1977",
+  "look": "1960s available-light slide film: cool blue shadows, gritty grain, harsh contrast when pushed",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 5 · Midtones 0° 0 · Shadows 225° 12 · Balance 0",
+   "color_blender": "Red chroma -4 · Yellow chroma -5 · Green hue +5, chroma -6 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 160",
+   "nr": "Low"
+  },
+  "note": "ASA 160 daylight (Type B ASA 125); E-2 then E-4; famously pushed to 400."
+ },
+ {
+  "name": "High Speed Ektachrome Type B",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1959-1977",
+  "look": "Tungsten High Speed Ektachrome: stage and night-street look, grainy, blue-cold in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 225° 12 · Balance 0",
+   "color_blender": "Red chroma -4 · Yellow chroma -4 · Green hue +5, chroma -6 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 125",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Ektachrome-X",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1963-1977",
+  "look": "Everyday 1960s-70s slide film: bright, cool-neutral with strong blues, less dense than Kodachrome",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 4 · Midtones 0° 0 · Shadows 225° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow chroma -3 · Green hue +4, chroma -2 · Blue chroma +9, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 64)",
+   "nr": "Normal"
+  },
+  "note": "Process E-4."
+ },
+ {
+  "name": "Ektachrome 160 Tungsten",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1977-c. 2007",
+  "look": "E-6 tungsten workhorse: neutral under 3200 K lights, strong blue cast in daylight, medium grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 225° 9 · Balance 0",
+   "color_blender": "Red chroma +3 · Green chroma -3 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "ET / EPT, later Ektachrome 160T Professional; end date approximate."
+ },
+ {
+  "name": "Ektachrome 50 Tungsten",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1977-c. 1990",
+  "look": "Studio tungsten sheet/roll film: very fine grain, neutral product-shot colour, blue in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 3 · Midtones 0° 0 · Shadows 225° 7 · Balance 0",
+   "color_blender": "Red chroma +3 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Normal"
+  },
+  "note": "EPY 50, replaced by Ektachrome 64T."
+ },
+ {
+  "name": "Ektachrome 64T",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "c. 1990-2012",
+  "look": "Tungsten studio standard: clean neutral colour for interiors and products, blue in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 3 · Midtones 0° 0 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red chroma +4 · Green chroma -2 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64)",
+   "nr": "Normal"
+  },
+  "note": "EPY; the last tungsten Ektachrome."
+ },
+ {
+  "name": "Ektachrome 320T",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1992-c. 2004",
+  "look": "Fast tungsten slide film for stage and night: grainy, contrasty, cyan-blue cast in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 220° 10 · Balance 0",
+   "color_blender": "Red chroma +2 · Green chroma -5 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "note": "EPJ; end date approximate."
+ },
+ {
+  "name": "Ektachrome 100 Plus",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1988-2009",
+  "look": "EPP: the catalogue and fashion standard, more saturated than EPN, cool-neutral with crisp blues",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 3 · Midtones 0° 0 · Shadows 225° 7 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +3 · Green chroma +3 · Blue chroma +8, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ektachrome 64X",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1991-c. 2002",
+  "look": "Warm-balanced EPR: fine grain, moderate saturation, pleasant warm skin and neutral shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 40° 3 · Shadows 225° 5 · Balance 0",
+   "color_blender": "Red chroma +5 · Orange chroma +3 · Yellow chroma +4 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64)",
+   "nr": "Normal"
+  },
+  "note": "EPX; end date approximate."
+ },
+ {
+  "name": "Ektachrome 100X",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1991-c. 2002",
+  "look": "Warm-balanced EPP: saturated with a golden cast, popular for fashion and overcast light",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 40° 3 · Shadows 225° 5 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma +3 · Yellow chroma +5 · Green chroma +2 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "EPZ; end date approximate."
+ },
+ {
+  "name": "Ektachrome 400X",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1991-c. 2003",
+  "look": "Fast warm-balanced pro slide film: good colour for 400, warm neutrals, visible grain, pushable",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 225° 7 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow chroma +3 · Green chroma -3 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "EPL; end date approximate."
+ },
+ {
+  "name": "Ektachrome P1600",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "c. 1989-2003",
+  "look": "Push-process press slide film: huge grain, hard contrast, thin cool colour and blocked shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "+1",
+   "color_grading": "Highlights 210° 4 · Midtones 0° 0 · Shadows 230° 12 · Balance 0",
+   "color_blender": "Red chroma -4 · Yellow chroma -5 · Green chroma -8 · Blue chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "EPH, nominal ISO 400 designed for 2-stop push; preceded by Ektachrome P800/1600 (EES, 1983)."
+ },
+ {
+  "name": "Ektachrome 100 HC",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1988-1991",
+  "look": "Consumer 'high colour' Ektachrome: saturated, contrasty, cool blues; forerunner of Elite",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 3 · Midtones 0° 0 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red chroma +7 · Yellow chroma +3 · Green chroma +4 · Blue chroma +9, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Dates approximate; from memory of period Kodak catalogues, worth a second check."
+ },
+ {
+  "name": "Ektachrome Lumiere 100",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1993-1996",
+  "look": "Short-lived pro film: high saturation, neutral-cool balance some found greenish (Panther 100 in Europe)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 180° 4 · Midtones 0° 0 · Shadows 215° 7 · Balance 0",
+   "color_blender": "Red chroma +8 · Yellow chroma +4 · Green hue +4, chroma +6 · Blue chroma +8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "LPP; replaced by E100S."
+ },
+ {
+  "name": "Ektachrome Lumiere 100X",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1993-1996",
+  "look": "Warm-balanced Lumiere: very saturated with golden warmth (Panther 100X in Europe)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 215° 6 · Balance 0",
+   "color_blender": "Red chroma +9 · Orange chroma +4 · Yellow chroma +6 · Green chroma +5 · Blue chroma +7"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "LPZ; replaced by E100SW."
+ },
+ {
+  "name": "Ektachrome Elite 50",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 1990-1998",
+  "look": "Slow consumer slide film: very fine grain, saturated, cool-neutral with bright blues",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 3 · Midtones 0° 0 · Shadows 225° 7 · Balance 0",
+   "color_blender": "Red chroma +7 · Yellow chroma +4 · Green chroma +4 · Blue chroma +9, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Normal"
+  },
+  "note": "Ektachrome 50 HC, Elite 50, Elite II 50; dates approximate."
+ },
+ {
+  "name": "Ektachrome Elite 100",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1989-1998",
+  "look": "1990s consumer slide film: saturated holiday colour, blue skies, cool-neutral (Elite and Elite II)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 3 · Midtones 0° 0 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +4 · Green chroma +3 · Blue chroma +9, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Became Elite Chrome 100 (already in catalog)."
+ },
+ {
+  "name": "Ektachrome Elite 200",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1989-1998",
+  "look": "Mid-speed consumer slide film: bright colour, cool blues, slightly more grain and contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 3 · Midtones 0° 0 · Shadows 225° 8 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +3 · Green chroma +2 · Blue chroma +7"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ektachrome Elite 400",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1989-1998",
+  "look": "Fast consumer slide film: decent saturation, cool shadows, obvious grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 3 · Midtones 0° 0 · Shadows 225° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Green chroma -3 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Elite Chrome 200",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1998-2011",
+  "look": "Consumer E200: natural-to-vivid colour, good latitude for slide, pushable, fine grain for 200",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 3 · Midtones 0° 0 · Shadows 220° 7 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +3 · Green chroma +2 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "ED-3."
+ },
+ {
+  "name": "Elite Chrome 400",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1998-c. 2009",
+  "look": "Fast consumer slide film: moderate saturation, cool-blue shadows, clearly grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 3 · Midtones 0° 0 · Shadows 225° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Green chroma -3 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "EL; end date approximate."
+ },
+ {
+  "name": "Elite Chrome 160T",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1998-c. 2006",
+  "look": "Consumer tungsten slide film: neutral indoors, deep blue cast in daylight, medium grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 225° 9 · Balance 0",
+   "color_blender": "Red chroma +3 · Green chroma -3 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "ET; end date approximate."
+ },
+ {
+  "name": "Elite Chrome Extra Color 100",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1998-2012",
+  "look": "EBX: Kodak's Velvia rival, very saturated warm colour, strong reds and yellows, deep blue skies",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "+3",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 225° 7 · Balance 0",
+   "color_blender": "Red chroma +12 · Orange chroma +5 · Yellow chroma +8 · Green chroma +8 · Blue chroma +10, brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Consumer twin of E100VS; earlier Elite II Extra Colour (1991-) lineage per Wikipedia."
+ },
+ {
+  "name": "Ektachrome E100S",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1996-2002",
+  "look": "Saturated neutral pro film: clean whites, rich colour, good skin; replaced by E100G",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 2 · Midtones 0° 0 · Shadows 225° 6 · Balance 0",
+   "color_blender": "Red chroma +7 · Yellow chroma +4 · Green chroma +4 · Blue chroma +7"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ektachrome E100SW",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1996-2002",
+  "look": "Saturated warm pro film: golden skin and sunlit warmth; replaced by E100GX",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 40° 3 · Shadows 225° 5 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +4 · Yellow chroma +6 · Green chroma +3 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ektachrome E100GX",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2003-2009",
+  "look": "Warm-balanced E100G: extremely fine grain, moderate saturation, gentle golden warmth",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 40° 3 · Shadows 225° 5 · Balance 0",
+   "color_blender": "Red chroma +5 · Orange chroma +3 · Yellow chroma +4 · Green chroma +2 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Ektachrome E200",
+  "brand": "Kodak",
+  "kind": "slide",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1997-2011",
+  "look": "Low-contrast, pushable pro slide film: natural muted colour, open shadows, loved for astro work",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 3 · Midtones 0° 0 · Shadows 220° 6 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +2 · Green chroma -2 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Aerocolor IV 2460",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 125,
+  "status": "current",
+  "years": "c. 1998-",
+  "look": "Aerial negative with no orange mask: soft, slightly desaturated colour, cyan-green lean, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 150° 4 · Shadows 190° 7 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -3 · Green hue +5, chroma -4 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "Respooled as SantaColor 100, Flic Film Elektra 100, Reflx Lab Pro 100, etc. Introduction year approximate; status assumed still made."
+ },
+ {
+  "name": "Instant Color Film PR10",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 150,
+  "status": "discontinued",
+  "years": "1976-1983",
+  "look": "Kodak instant prints: creamy low contrast, warm yellow-green cast, soft detail, satin haze",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-2",
+   "clarity": "-1",
+   "color_grading": "Highlights 65° 12 · Midtones 55° 7 · Shadows 40° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Green hue -6, chroma -10 · Blue hue -8, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2 G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 150",
+   "nr": "Normal"
+  },
+  "note": "PR-10, later PR144-10; withdrawn after the Polaroid patent ruling (all Kodak instant ended January 1986)."
+ },
+ {
+  "name": "Kodamatic Instant HS144",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1982-1986",
+  "look": "Faster Kodak instant: brighter and more saturated than PR10, warm, soft, slightly milky blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-2",
+   "clarity": "-1",
+   "color_grading": "Highlights 60° 10 · Midtones 50° 6 · Shadows 35° 8 · Balance 0",
+   "color_blender": "Red chroma -3 · Yellow chroma +4 · Green hue -6, chroma -8 · Blue hue -6, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 320",
+   "nr": "Normal"
+  },
+  "note": "Also sold as Kodamatic Trimprint (peel-apart thin print)."
+ },
+ {
+  "name": "Eastman Color Negative 5248",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1952-1959",
+  "look": "1950s Eastmancolor: saturated warm primaries, brick reds, teal-leaning blues, dense shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 35° 6 · Shadows 190° 8 · Balance 0",
+   "color_blender": "Red hue +3, chroma +8 · Yellow chroma +5 · Green hue +5, chroma -6 · Blue hue -8, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 25)",
+   "nr": "Low"
+  },
+  "note": "25T. Recipe imitates period prints; the earlier daylight 5247 (1950, EI 16) is left out to avoid clashing with the 1974 5247."
+ },
+ {
+  "name": "Eastman Color Negative 5250",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1959-1962",
+  "look": "Early-60s Eastmancolor: rich warm colour, strong reds, slightly green-teal shadows, grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 9 · Midtones 35° 5 · Shadows 185° 8 · Balance 0",
+   "color_blender": "Red hue +3, chroma +7 · Yellow chroma +5 · Green hue +5, chroma -6 · Blue hue -7, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Eastman Color Negative 5251",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1962-1968",
+  "look": "The 1960s Hollywood stock: lush saturated colour, warm skin, deep teal-blue shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 9 · Midtones 35° 5 · Shadows 195° 8 · Balance 0",
+   "color_blender": "Red chroma +7 · Orange chroma +3 · Yellow chroma +4 · Green hue +4, chroma -5 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Eastman Color Negative 5254",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1968-1977",
+  "look": "New Hollywood look: earthy warm tones, muted greens, soft contrast, brownish shadows, grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 10 · Midtones 35° 7 · Shadows 30° 5 · Balance 0",
+   "color_blender": "Red chroma +3 · Orange chroma +3 · Green hue -6, chroma -12 · Blue hue -6, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "100T; the stock of The Godfather and most early-70s American films."
+ },
+ {
+  "name": "Eastman 7291 100T",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1983-1989",
+  "look": "1980s fine-grain 16mm stock: clean neutral colour, moderate contrast, gentle teal shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 195° 7 · Balance 0",
+   "color_blender": "Red chroma +3 · Green chroma -6 · Blue hue -5, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Eastman 5294 400T",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1983-1986",
+  "look": "First high-speed Eastman negative: grainy, low-key 80s night look with green-teal shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 150° 3 · Shadows 185° 10 · Balance 0",
+   "color_blender": "Red chroma -3 · Green hue +4, chroma -8 · Blue hue -6, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Not to be confused with today's Ektachrome 100D 7294."
+ },
+ {
+  "name": "Eastman 5295 400T",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1986-1989",
+  "look": "Mid-80s fast stock tuned for effects work: sharper than 5294, neutral-cool, firm grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 200° 9 · Balance 0",
+   "color_blender": "Red chroma -2 · Green chroma -7 · Blue hue -5, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Eastman 7292 320T",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1986-1992",
+  "look": "Fast 80s 16mm stock: soft contrast, muted colour, teal shadows, coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 190° 9 · Balance 0",
+   "color_blender": "Red chroma -3 · Green chroma -8 · Blue hue -6, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 320",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Eastman 5297 250D",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "1986-1997",
+  "look": "First fast daylight Eastman stock: natural warm daylight colour, soft contrast, noticeable grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 35° 4 · Shadows 195° 6 · Balance 0",
+   "color_blender": "Red chroma +3 · Orange chroma +3 · Green hue -4, chroma -7 · Blue chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "EXR 50D 5245",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1989-2006",
+  "look": "90s exterior stock: very fine grain, rich saturated daylight colour, deep blue skies, firm contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 200° 5 · Balance 0",
+   "color_blender": "Red chroma +5 · Yellow chroma +4 · Green chroma +3 · Blue chroma +6, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "EXR 100T 5248",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1989-2005",
+  "look": "90s studio stock: fine grain, saturated and contrasty, solid blacks; cool blue-teal in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 200° 8 · Balance 0",
+   "color_blender": "Red chroma +5 · Orange chroma +3 · Green chroma -3 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "EXR 200T 5293",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1992-2004",
+  "look": "90s all-round tungsten stock: punchy colour, crisp, strong blacks, teal-blue daylight cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 198° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma +3 · Green chroma -4 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "EXR 500T 5298",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "1989-2003",
+  "look": "90s night stock: gritty, saturated, hard blacks, green-teal shadows (5296, then 5298 from 1994)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 0° 0 · Shadows 188° 11 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma +4 · Green hue +3, chroma -6 · Blue hue -6, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 500",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Vision 250D 5246",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "1997-2005",
+  "look": "Late-90s daylight stock: neutral natural colour, medium contrast, clean skin tones",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 35° 3 · Shadows 200° 5 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma +3, brightness +2 · Green hue -4, chroma -6 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Vision 200T 5274",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1997-2006",
+  "look": "Late-90s workhorse: sharp, fine grain, neutral skin, saturated but controlled, teal daylight cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 198° 8 · Balance 0",
+   "color_blender": "Red chroma +3 · Orange chroma +3 · Green chroma -4 · Blue hue -5, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Vision 320T 5277",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1996-2005",
+  "look": "Deliberately soft stock: low contrast, pastel desaturated colour, open milky shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 200° 6 · Balance 0",
+   "color_blender": "Red chroma -5 · Orange chroma -2, brightness +3 · Green chroma -8 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 320",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Vision 500T 5279",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "1996-2006",
+  "look": "The late-90s blockbuster stock: rich blacks, saturated colour, steel-teal shadows, tight grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 0° 0 · Shadows 195° 11 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma +4 · Green chroma -6 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Vision 800T 5289",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1998-2004",
+  "look": "Fastest Kodak cine negative: heavy grain, lower saturation, soft blacks, cyan night cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 190° 10 · Balance 0",
+   "color_blender": "Red chroma -3 · Orange chroma +3 · Green chroma -8 · Blue hue -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 800",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Vision Expression 500T 5284",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "2001-2003",
+  "look": "Low-contrast 500T: gentle pastel colour, flattering skin, lifted shadows, soft grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 198° 7 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -2, brightness +3 · Green chroma -8 · Blue hue -5, chroma -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Vision2 50D 5201",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "2005-2012",
+  "look": "Grainless daylight stock: natural accurate colour, long latitude, softer than EXR 50D",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 200° 4 · Balance 0",
+   "color_blender": "Red chroma +3 · Orange brightness +2 · Yellow chroma +3 · Green hue -3, chroma -3 · Blue chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Vision2 250D 5205",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "2004-2009",
+  "look": "2000s daylight stock: neutral, open shadows, natural skin, slightly cool-clean rendering",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 35° 3 · Shadows 200° 5 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma +2, brightness +3 · Green hue -4, chroma -6 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Vision2 100T 5212",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2004-2010",
+  "look": "Sharpest Vision2 stock: very fine grain, neutral colour, smooth tonality, cool in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 0° 0 · Shadows 200° 7 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange brightness +2 · Green chroma -4 · Blue hue -4, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Vision2 200T 5217",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "2004-2010",
+  "look": "2000s general tungsten stock: clean neutral colour, wide latitude, soft teal daylight cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 198° 8 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma +2, brightness +2 · Green chroma -5 · Blue hue -5, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  }
+ },
+ {
+  "name": "Vision2 500T 5218",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "2002-2009",
+  "look": "The 2000s feature-film look: neutral skin, open shadows, fine grain for 500, teal-leaning blues",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 195° 10 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma +4 · Green chroma -7 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Vision2 Expression 500T 5229",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "2003-2011",
+  "look": "Low-contrast, low-saturation 500T: muted pastel palette, soft skin, gentle shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 198° 7 · Balance 0",
+   "color_blender": "Red chroma -5 · Orange chroma -2, brightness +3 · Green chroma -9 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  }
+ },
+ {
+  "name": "Vision3 50D",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 50,
+  "status": "current",
+  "years": "2011-",
+  "look": "Cleanest cine negative: almost grainless, natural rich daylight colour, huge highlight latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 6 · Midtones 0° 0 · Shadows 200° 4 · Balance 0",
+   "color_blender": "Red chroma +3 · Orange chroma +2, brightness +3 · Yellow chroma +3 · Green hue -4, chroma -4 · Blue hue -3, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50)",
+   "nr": "Normal"
+  },
+  "note": "5203/7203; respooled as CineStill 50D (remjet removed, adds halation)."
+ },
+ {
+  "name": "Vision3 200T",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2010-",
+  "look": "Fine-grain tungsten cine stock: neutral skin, smooth tones, cool teal-blue shadows in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 42° 8 · Midtones 0° 0 · Shadows 192° 11 · Balance -5",
+   "color_blender": "Orange chroma +4 · Green chroma -6 · Blue hue -6, chroma +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "5213/7213; consistent with the catalog's Vision3 500T / CineStill 800T family but finer-grained."
+ },
+ {
+  "name": "Verita 200D",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 200,
+  "status": "current",
+  "years": "2026-",
+  "look": "New daylight cine stock: shorter range, deeper blacks and classic print-like contrast, very low grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 7 · Midtones 0° 0 · Shadows 200° 7 · Balance 0",
+   "color_blender": "Red chroma +5 · Orange chroma +3 · Yellow chroma +3 · Green hue -3, chroma -3 · Blue chroma +4, brightness -3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "5206/7206, announced April 2026, sold on request. Recipe drafted from Kodak's description only (shorter dynamic range than Vision3, very low granularity); few independent samples yet."
+ },
+ {
+  "name": "Ektachrome 100D 5285",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1999-2012",
+  "look": "Colour reversal cine stock: intense saturation, hard contrast, vivid blues and reds",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+3",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 0° 0 · Shadows 225° 7 · Balance 0",
+   "color_blender": "Red chroma +10 · Yellow chroma +6 · Green chroma +6 · Blue chroma +9, brightness -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Closely related to E100VS."
+ },
+ {
+  "name": "Ektachrome 100D 7294",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 100,
+  "status": "current",
+  "years": "2018-",
+  "look": "Current reversal cine stock (Super 8/16/35mm): clean neutral whites, moderately rich colour, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 210° 2 · Midtones 0° 0 · Shadows 225° 6 · Balance 0",
+   "color_blender": "Red chroma +6 · Yellow chroma +3 · Green chroma +3 · Blue chroma +6, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Same emulsion family as Ektachrome E100 (5294 in 35mm)."
+ },
+ {
+  "name": "Ektachrome VNF 7240 125T",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1975-2004",
+  "look": "TV-news reversal stock: flat contrast for a slide film, cool cyan-blue cast, grainy 16mm feel",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 4 · Midtones 0° 0 · Shadows 215° 9 · Balance 0",
+   "color_blender": "Red chroma -4 · Yellow chroma -4 · Green hue +4, chroma -5 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 125",
+   "nr": "Low"
+  },
+  "note": "Video News Film, process VNF-1; end date approximate."
+ },
+ {
+  "name": "Ektachrome VNF 7239 160D",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1975-2004",
+  "look": "Daylight news reversal stock: slightly washed colour, cool shadows, visible grain, documentary feel",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 3 · Midtones 0° 0 · Shadows 215° 8 · Balance 0",
+   "color_blender": "Red chroma -3 · Yellow chroma -3 · Green hue +4, chroma -5 · Blue chroma +5"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 160",
+   "nr": "Low"
+  },
+  "note": "End date approximate."
+ }
+]

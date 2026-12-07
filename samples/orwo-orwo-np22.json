@@ -1,0 +1,34 @@
+[
+ {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/NP22_von_Orwo_%28Schwarz-Wei%C3%9F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:NP22_von_Orwo_(Schwarz-Wei%C3%9F).jpg",
+  "title": "NP22 von Orwo (Schwarz-Wei\u00df)",
+  "credit": "Talonola",
+  "license": "CC BY-SA 4.0",
+  "pack": false
+ },
+ {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Orwo-np22.jpg/960px-Orwo-np22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Orwo-np22.jpg",
+  "title": "Orwo-np22",
+  "credit": "Ralf Roletschek (User:Marcela)",
+  "license": "CC BY-SA 3.0",
+  "pack": true
+ },
+ {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hubschrauber_Mil-Mi-8_Teleobjektiv_300mm_NP22_6400dpi_1985.jpg/960px-Hubschrauber_Mil-Mi-8_Teleobjektiv_300mm_NP22_6400dpi_1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Hubschrauber_Mil-Mi-8_Teleobjektiv_300mm_NP22_6400dpi_1985.jpg",
+  "title": "Hubschrauber Mil-Mi-8 Teleobjektiv 300mm NP22 6400dpi 1985",
+  "credit": "VSchagow",
+  "license": "CC BY-SA 4.0",
+  "pack": false
+ },
+ {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Certo_SL110.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Certo_SL110.JPG",
+  "title": "Certo SL110",
+  "credit": "Markscheider",
+  "license": "CC BY 3.0",
+  "pack": false
+ }
+]

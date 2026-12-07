@@ -1,0 +1,2723 @@
+[
+ {
+  "name": "Fujicolor Negative (1958)",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1958-1961",
+  "look": "Fuji's first colour negative: unmasked, soft, faded warm-yellow colour with coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 12 · Midtones 45° 8 · Shadows 140° 6 · Balance 0",
+   "color_blender": "Red chroma -8 · Orange chroma -4 · Green hue +4, chroma -14 · Blue chroma -14"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "ISO 32 unmasked film; recipe is an estimate from period prints, which have usually faded.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor N50",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1961-1963",
+  "look": "Early 1960s unmasked Fuji negative: muted, warm, low-saturation colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 11 · Midtones 45° 7 · Shadows 145° 6 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue +4, chroma -12 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Sold as Fujicolor N (ISO 50). Estimate from period prints.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor N64",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1963-1965",
+  "look": "First masked Fuji negative: warm, slightly yellow, gentle colour and visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 9 · Midtones 45° 6 · Shadows 150° 6 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue +4, chroma -12 · Blue chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Estimate; few reliable fresh-film references exist.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor N100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1965-1974",
+  "look": "1960s Fuji print film: warm yellowish cast, soft greens, moderate contrast, grainy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 8 · Midtones 50° 5 · Shadows 150° 6 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -2 · Green hue +4, chroma -10 · Blue chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Covers N100 (1965) and New N100 (1971); own C-22-type process era.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor F-II",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1974-1983",
+  "look": "1970s Fuji C-41 film: slightly muted with a green-yellow lean and soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 65° 6 · Midtones 120° 4 · Shadows 165° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue +5, chroma -4 · Blue hue -4, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A1 G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Fuji's first C-41 compatible film.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor F-II 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1976-1983",
+  "look": "First ISO 400 colour negative: coarse grain, muted greenish colour, flat shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 65° 6 · Midtones 125° 5 · Shadows 170° 10 · Balance 0",
+   "color_blender": "Red chroma -8 · Orange chroma -6 · Green hue +5, chroma -6 · Blue hue -4, chroma -10"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Also sold simply as Fujicolor 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor HR 200",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1983-1986",
+  "look": "Mid-80s Fuji colour: cool green-blue bias, moderate saturation and grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 70° 3 · Midtones 150° 4 · Shadows 170° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue +6, chroma +4 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor HR 1600",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "1984-1986",
+  "look": "First ISO 1600 print film: very coarse grain, weak cool-green colour, murky shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 70° 3 · Midtones 150° 6 · Shadows 175° 12 · Balance 0",
+   "color_blender": "Red chroma -10 · Orange chroma -8 · Green hue +6, chroma -6 · Blue hue -4, chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super HR 100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1986-1989",
+  "look": "Late-80s Fuji colour: bright, clean, cool greens and fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +6, chroma +8 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super HR 200",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1986-1989",
+  "look": "Late-80s everyday Fuji film: bright cool-green colour with moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +6, chroma +8 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super HR 1600",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "c. 1986-1989",
+  "look": "Late-80s ultra-fast film: heavy grain and thin, cool-green colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 6 · Shadows 175° 12 · Balance 0",
+   "color_blender": "Red chroma -8 · Orange chroma -6 · Green hue +6, chroma -4 · Blue hue -5, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "Exact launch year not confirmed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super HG 100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1989-1992",
+  "look": "Around-1990 Fuji colour: vivid greens, clean reds, crisp fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 9 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma -2 · Green hue +6, chroma +10 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super HG 200",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1989-1992",
+  "look": "Around-1990 holiday-snap colour: vivid greens and blues, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 9 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma -2 · Green hue +6, chroma +10 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Later Super HG II 200 added the fourth colour layer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super HG 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1989-1992",
+  "look": "Fast early-90s Fuji film: saturated cool greens with noticeable grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 9 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma -2 · Green hue +6, chroma +10 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super HG 1600",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "1989-1990s",
+  "look": "Classic ISO 1600 print film: big grain, subdued cool colour, greenish shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 5 · Shadows 175° 12 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -6 · Green hue +6, chroma -2 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "Stayed on sale through the Super G years until Superia 1600.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super G 100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1992-1995",
+  "look": "1990s Fuji colour: strongly saturated with rich greens and fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 8 · Balance 0",
+   "color_blender": "Red chroma +8 · Green hue +6, chroma +14 · Blue hue -5, chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super G 200",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1992-1995",
+  "look": "1990s Fuji snapshot colour: saturated, strong greens, mild grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 8 · Balance 0",
+   "color_blender": "Red chroma +8 · Green hue +6, chroma +14 · Blue hue -5, chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super G 800",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 1993-1995",
+  "look": "Fast 1990s zoom-compact film: saturated but grainy, with green-cyan shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 145° 5 · Shadows 170° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue +6, chroma +8 · Blue hue -5, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super G Plus 100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1995-1998",
+  "look": "Mid-90s Fuji colour: vivid and clean, lush greens, slightly better skin than Super G",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 4 · Midtones 140° 4 · Shadows 165° 8 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +2 · Green hue +5, chroma +12 · Blue hue -4, chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super G Plus 200",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1995-1998",
+  "look": "Mid-90s Fuji snapshot film: vivid colour, lush greens, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 4 · Midtones 140° 4 · Shadows 165° 8 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +2 · Green hue +5, chroma +12 · Blue hue -4, chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super G Plus 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1995-1998",
+  "look": "Mid-90s fast Fuji film: punchy saturated colour with strong greens",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 4 · Midtones 140° 4 · Shadows 165° 8 · Balance 0",
+   "color_blender": "Red chroma +8 · Orange chroma +2 · Green hue +5, chroma +12 · Blue hue -4, chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Super G Plus 800",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1995-1998",
+  "look": "Mid-90s ISO 800: saturated for its speed, grainy, green-cyan shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 4 · Midtones 145° 5 · Shadows 170° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue +5, chroma +8 · Blue hue -4, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Sold as Super G Plus 800 CZ.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Reala Ace 100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1996-2013",
+  "look": "Japan-market Reala: very accurate colour, clean neutral greens, gentle contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 2 · Midtones 0° 0 · Shadows 170° 3 · Balance 0",
+   "color_blender": "Orange brightness +2 · Green hue +4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Japanese name for the later Reala generations (Superia Reala elsewhere); close to the catalog's Reala 100.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Superia 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1998-2003",
+  "look": "First Superia 400: punchy cool greens and blues, grainier than later X-Tra 400",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 10 · Balance 0",
+   "color_blender": "Red chroma +6 · Orange chroma -4 · Green hue +6, chroma +10 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Predecessor of Superia X-Tra 400; kept separate because name and emulsion changed in 2003.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Superia Venus 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2003-2012",
+  "look": "Japan-market 400: natural skin, restrained greens, cleaner than X-Tra 400",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 40° 4 · Midtones 0° 0 · Shadows 170° 5 · Balance 0",
+   "color_blender": "Orange chroma -2, brightness +3 · Green hue +4, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Dates approximate; replaced by Superia Premium 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "True Definition 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2004-2008",
+  "look": "US-market 400 tuned for true-to-life colour: lower saturation and softer contrast than Superia",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 3 · Midtones 0° 0 · Shadows 175° 4 · Balance 0",
+   "color_blender": "Red chroma -2 · Green hue +3, chroma -2 · Blue chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "US only; end date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor 100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "current",
+  "years": "c. 2010-",
+  "look": "Japan-market everyday film: clean, natural colour with slightly cool greens and fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 3 · Midtones 140° 3 · Shadows 168° 6 · Balance 0",
+   "color_blender": "Red chroma +2 · Green hue +5, chroma +6 · Blue hue -4, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Status uncertain: several pack sizes were cut in 2020-2022; check availability.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujifilm 200",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 200,
+  "status": "current",
+  "years": "2021-",
+  "look": "US-made replacement for C200: warm golden colour very close to Kodak Gold 200",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 52° 16 · Midtones 42° 9 · Shadows 35° 4 · Balance 0",
+   "color_blender": "Orange chroma +6 · Yellow chroma +10, brightness +4 · Green hue -6, chroma -6 · Blue hue -4, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Widely reported to be Kodak Gold 200 made by Eastman Kodak; recipe follows the catalog's Gold 200.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor Industrial 100",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1990s-2020",
+  "look": "Japanese business-use film: neutral, slightly cool, crisp everyday colour (Gyomu-yo 100)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 3 · Midtones 145° 4 · Shadows 170° 7 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -2 · Green hue +5, chroma +6 · Blue hue -4, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Also called Gyomu-yo / Kiroku-yo 100; believed close to Fujicolor 100. Dates approximate.",
+  "sources": [
+   "https://www.japancamerahunter.com/"
+  ]
+ },
+ {
+  "name": "Fujicolor Industrial 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1990s-2020",
+  "look": "Japanese business-use 400: cool greens, moderate contrast, honest grain (Gyomu-yo 400)",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +6, chroma +6 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Believed to be Superia-family emulsion in plain packaging. Dates approximate.",
+  "sources": [
+   "https://www.japancamerahunter.com/"
+  ]
+ },
+ {
+  "name": "Nexia A200",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1996-2011",
+  "look": "APS snapshot film: bright Superia-like colour, cool greens, grain shows in the small frame",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -2 · Green hue +6, chroma +8 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "APS (IX240) only; end date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Nexia H400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1996-2011",
+  "look": "Fast APS film: punchy cool colour with obvious grain from the small negative",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +6, chroma +8 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "APS (IX240) only; end date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Nexia 800",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 2000-2011",
+  "look": "ISO 800 APS film: grainy, slightly muted cool colour for zoom compacts",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 5 · Shadows 175° 12 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -6 · Green hue +6, chroma -2 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "APS (IX240) only; dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor 160 Professional S",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1984-1995",
+  "look": "1980s portrait negative for daylight and flash: soft contrast, muted colour, cool-neutral skin",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 70° 3 · Midtones 150° 3 · Shadows 180° 6 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4, brightness +3 · Green hue +6, chroma -4 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Code NSP; end date approximate (replaced by NPS 160).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor 160 Professional L",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "1984-1995",
+  "look": "1980s tungsten studio negative: soft and muted, blue-cool when shot in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 10 · Midtones 215° 8 · Shadows 215° 12 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue +6, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Code NLP; tungsten balanced for long exposures. End date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor NHG 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1990-1998",
+  "look": "1990s wedding and portrait 400: moderate contrast, neutral-cool skin, cleaner greens than Super HG",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 3 · Shadows 175° 6 · Balance 0",
+   "color_blender": "Red chroma -2 · Orange chroma -3, brightness +3 · Green hue +6, chroma +2 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Sold as Fujicolor Super HG 400 Professional (NHG). Dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor NHG II 800",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 1996-2000",
+  "look": "1990s wedding 800: soft-neutral colour and fine grain for its speed",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 55° 3 · Midtones 150° 3 · Shadows 180° 7 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -4, brightness +3 · Green hue +6, chroma -2 · Blue hue -4, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Dates approximate; replaced by NPZ 800.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor NPS 160",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "c. 1995-2004",
+  "look": "Classic portrait negative: low contrast, soft neutral colour, gentle cool-green cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 150° 3 · Midtones 0° 0 · Shadows 185° 6 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -5, brightness +4 · Green hue +6, chroma -6, brightness +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Predecessor of Pro 160S; start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor NPL 160",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "c. 1995-2004",
+  "look": "Tungsten portrait and studio negative: soft, low contrast, blue-cool in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 220° 10 · Midtones 215° 8 · Shadows 215° 12 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -5, brightness +4 · Green hue +6, chroma -6, brightness +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B3",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Tungsten balanced for long exposures; start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor NPC 160",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "c. 2000-2004",
+  "look": "Higher-contrast pro 160 for commercial work: crisp, saturated, cool-neutral",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 150° 3 · Midtones 0° 0 · Shadows 185° 6 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue +6, chroma +4 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Predecessor of Pro 160C; start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor NPH 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1998-2004",
+  "look": "Wedding favourite before 400H: soft pastel colour, mint-leaning greens, slightly more grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 160° 5 · Midtones 165° 4 · Shadows 185° 8 · Balance +10",
+   "color_blender": "Red chroma -6 · Orange chroma -6, brightness +4 · Green hue +8, chroma -4, brightness +4 · Cyan chroma +4 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1 B0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Renamed and refined as Pro 400H in 2004; start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor NPZ 800",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "c. 1999-2004",
+  "look": "Fast wedding film: soft pastel colour, cool-green shadows, visible but pleasant grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 150° 4 · Midtones 165° 4 · Shadows 185° 9 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -5, brightness +4 · Green hue +7, chroma -4, brightness +3 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pro 800Z",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "2004-2009",
+  "look": "Pro ISO 800: soft natural skin, pastel greens, smooth grain for the speed",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 150° 4 · Midtones 165° 3 · Shadows 185° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -5, brightness +4 · Green hue +7, chroma -6, brightness +4 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Pro 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2004-2021",
+  "look": "Japan-market pro 400 (PN400N): more neutral and a touch more contrast than Pro 400H",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 150° 3 · Midtones 0° 0 · Shadows 185° 6 · Balance 0",
+   "color_blender": "Red chroma -3 · Orange chroma -3, brightness +3 · Green hue +6, chroma -3, brightness +3"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Mostly sold in 120 in Japan; dates approximate.",
+  "sources": [
+   "https://www.japancamerahunter.com/"
+  ]
+ },
+ {
+  "name": "Press 400",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Photojournalist's Superia 400: punchy cool greens and blues, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 140° 5 · Shadows 165° 10 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +6, chroma +6 · Blue hue -5, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Cold-stored professional pack of the consumer 400 emulsion.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Press 800",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1990s-2008",
+  "look": "Newspaper workhorse 800: grainy, cool, slightly muted colour that pushes well",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 5 · Shadows 175° 11 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -6 · Green hue +6, chroma -2 · Blue hue -5, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 800",
+   "nr": "Low"
+  },
+  "note": "Professional pack of Super G 800 / Superia 800 emulsions.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Press 1600",
+  "brand": "Fujifilm",
+  "kind": "neg",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "1990s-2000s",
+  "look": "Available-light press film: coarse grain, muted cool colour, green-cyan shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 5 · Shadows 175° 12 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -6 · Green hue +6, chroma -4 · Blue hue -5, chroma -6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G1",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "Professional pack of the consumer 1600 emulsion.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujicolor R100",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1961-1972",
+  "look": "1960s Fuji slide film: soft warm colour, modest saturation, coarse grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 8 · Midtones 40° 5 · Shadows 200° 5 · Balance 0",
+   "color_blender": "Red chroma -2 · Green hue +4, chroma -10 · Blue chroma -8"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A2",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Covers R100 (1961) and New R100 (1966). Estimate from period slides.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujichrome R100",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1972-1978",
+  "look": "Pre-E-6 Fujichrome: moderate colour with cool blue-green shadows and visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 150° 3 · Shadows 200° 8 · Balance 0",
+   "color_blender": "Red chroma -2 · Green hue +5, chroma -4 · Blue hue -4, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "E-4 type process; start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujichrome 50D",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1983-1994",
+  "look": "Fine-grain 1980s pro slide film (RFP): clean restrained colour, cool greens, crisp contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "+1",
+   "clarity": "0",
+   "color_grading": "Highlights 70° 2 · Midtones 150° 3 · Shadows 190° 7 · Balance 0",
+   "color_blender": "Red chroma -2 · Green hue +6, chroma +6 · Blue hue -4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Fujichrome 50 Professional D; Velvia's predecessor in the ISO 50 slot.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujichrome 400D",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1980-1994",
+  "look": "Fast 1980s slide film (RHP): grainy, cool, slightly thin colour with bluish shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 3 · Midtones 160° 3 · Shadows 210° 9 · Balance 0",
+   "color_blender": "Red chroma -4 · Green hue +6, chroma +2 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Fujichrome 400 Professional D and consumer Fujichrome 400.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujichrome 1600D",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "1984-1994",
+  "look": "Push-process slide film (RSP): very grainy, contrasty, muted cool colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 4 · Midtones 180° 4 · Shadows 220° 10 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green chroma -6 · Blue chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "note": "Fujichrome 1600 Professional D, a P800/1600 push film.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Provia 100",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1994-2000",
+  "look": "Original Provia (RDP II): neutral, natural slide colour with a slight cool-blue lean",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 0° 0 · Midtones 0° 0 · Shadows 220° 5 · Balance 0",
+   "color_blender": "Green hue +3, chroma +4 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Provia 400",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1994-2000",
+  "look": "1990s fast pro slide film (RHP II): neutral-cool colour, noticeable grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 3 · Midtones 0° 0 · Shadows 220° 8 · Balance 0",
+   "color_blender": "Green hue +3, chroma +2 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Provia 1600",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 1600,
+  "status": "discontinued",
+  "years": "1994-2000",
+  "look": "Push slide film for sport and stage (RSP II): heavy grain, hard contrast, cool muted colour",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 4 · Midtones 200° 3 · Shadows 225° 10 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -4 · Green chroma -6 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 1600",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Provia 400F",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2000-2006",
+  "look": "Fine-grained fast slide film (RHP III): neutral Provia colour, slightly cool shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 0° 0 · Midtones 0° 0 · Shadows 220° 6 · Balance 0",
+   "color_blender": "Green chroma +4 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Astia 100",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1997-2003",
+  "look": "Original Astia (RAP): soft-contrast slide film with faithful, warm-leaning skin tones",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 30° 5 · Midtones 30° 3 · Shadows 0° 0 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -2, brightness +4 · Green chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift A0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Trebi 100C",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "2003-2011",
+  "look": "Japan-market consumer slide film: vivid, crisp colour between Sensia and Velvia",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 0° 0 · Midtones 0° 0 · Shadows 250° 4 · Balance 0",
+   "color_blender": "Red chroma +6 · Green chroma +8, brightness -2 · Blue chroma +8, brightness -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Japan only; dates approximate.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Fuji_film"
+  ]
+ },
+ {
+  "name": "Trebi 400",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1999-2011",
+  "look": "Japan-market fast consumer slide film: lively colour, cool shadows, moderate grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 3 · Midtones 0° 0 · Shadows 220° 7 · Balance 0",
+   "color_blender": "Red chroma +4 · Green chroma +4 · Blue chroma +6"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Japan only; dates approximate.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Fuji_film"
+  ]
+ },
+ {
+  "name": "Fujichrome T64",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "2005-2012",
+  "look": "Last Fuji tungsten slide film: fine grain, neutral under studio lamps, deep blue in daylight",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 225° 20 · Midtones 225° 18 · Shadows 230° 22 · Balance 0",
+   "color_blender": "Blue chroma +6 · Cyan chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B4",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Replaced Fujichrome 64T (RTP II); end date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Fujichrome MS 100/1000",
+  "brand": "Fujifilm",
+  "kind": "slide",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 1996-2004",
+  "look": "Multi-speed slide film: neutral-cool colour, more grain and contrast the further it is pushed",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 215° 3 · Midtones 0° 0 · Shadows 220° 7 · Balance 0",
+   "color_blender": "Green chroma +2 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100",
+   "nr": "Low"
+  },
+  "note": "Code RMS; rated ISO 100 to 1000 with push processing. Recipe is for a moderate push. Dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Neopan F",
+  "brand": "Fujifilm",
+  "kind": "bw",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "c. 1954-2000s",
+  "look": "Ultra-fine-grain slow film: smooth tones, crisp detail, brisk contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Neopan S",
+  "brand": "Fujifilm",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "c. 1954-1960s",
+  "look": "1950s slow panchromatic film: fine grain, classic mid-century tonality",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "End date not documented.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Neopan SSS",
+  "brand": "Fujifilm",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "c. 1954-1980s",
+  "look": "Fuji's old high-speed film: open shadows, soft gradation, coarse old-style grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Neopan 400CN",
+  "brand": "Fujifilm",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2003-2020",
+  "look": "Chromogenic C-41 film: smooth, nearly grainless highlights, long gentle tonal scale",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Made with Ilford (XP2 Super technology); sold mainly in the UK.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Eterna 250T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "2006-2013",
+  "look": "Cinema tungsten stock: soft, muted, cool with gentle contrast and fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-2",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 190° 4 · Shadows 200° 11 · Balance -10",
+   "color_blender": "Red chroma -8 · Orange chroma -4 · Green hue +6, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  },
+  "note": "Code 8553; shot as stills from short ends (ECN-2).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Eterna 400T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "2005-2011",
+  "look": "Low-contrast tungsten cinema stock: very soft, desaturated, wide latitude",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-3",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 3 · Midtones 190° 4 · Shadows 200° 10 · Balance -10",
+   "color_blender": "Red chroma -8 · Orange chroma -4 · Green hue +6, chroma -12"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "High",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Code 8583; the lowest-contrast Eterna.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Eterna Vivid 160T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 160,
+  "status": "discontinued",
+  "years": "2007-2013",
+  "look": "Punchy cinema tungsten stock: higher contrast and saturation, deep blacks, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 190° 3 · Shadows 205° 10 · Balance -10",
+   "color_blender": "Red chroma +4 · Green hue +6, chroma +4 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 160",
+   "nr": "Normal"
+  },
+  "note": "Code 8543.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Eterna Vivid 250D",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "2010-2013",
+  "look": "Daylight cinema stock with bite: saturated, contrasty, cool Fuji greens",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 3 · Shadows 185° 8 · Balance 0",
+   "color_blender": "Red chroma +4 · Green hue +6, chroma +6 · Blue hue -4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 250",
+   "nr": "Normal"
+  },
+  "note": "Code 8546.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Eterna Vivid 500T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "2009-2013",
+  "look": "Fast tungsten cinema stock with vivid colour, firm contrast and teal shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "+1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 5 · Midtones 190° 4 · Shadows 200° 12 · Balance -10",
+   "color_blender": "Red chroma +4 · Green hue +6, chroma +2 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "note": "Code 8547.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Reala 500D",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "2001-2011",
+  "look": "Fast daylight cinema stock with fourth colour layer: natural colour, clean greens, soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 3 · Shadows 185° 7 · Balance 0",
+   "color_blender": "Red chroma -4 · Orange chroma -4 · Green hue +5, chroma -4 · Blue hue -4, chroma -2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "note": "Code 8592.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Super F-64D",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1999-2000s",
+  "look": "Slow daylight cinema stock: very fine grain, clean rich colour, cool greens, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 3 · Shadows 180° 6 · Balance 0",
+   "color_blender": "Red chroma +2 · Green hue +6, chroma +4 · Blue hue -4, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Code 8522; succeeded the 1988 F-64D (8520).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Super F-125T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1999-2000s",
+  "look": "Fine-grain tungsten cinema stock: smooth, slightly muted, cool with green-cyan shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 185° 4 · Shadows 195° 10 · Balance -10",
+   "color_blender": "Red chroma -4 · Orange chroma -2 · Green hue +6, chroma -4 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "Code 8532; succeeded the 1988 F-125 (8530).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Super F-250T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "1999-2000s",
+  "look": "General tungsten cinema stock: muted cool colour, soft contrast, light grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 185° 4 · Shadows 195° 11 · Balance -10",
+   "color_blender": "Red chroma -4 · Orange chroma -2 · Green hue +6, chroma -4 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "note": "Code 8552; succeeded the 1988 F-250 (8550).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Super F-250D",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "1999-2000s",
+  "look": "Daylight cinema stock: soft contrast, restrained colour with a green-cyan lean",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 150° 4 · Shadows 185° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green hue +6, chroma -6 · Blue hue -4, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "note": "Code 8562; succeeded the 1988 F-250D (8560).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Super F-400T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1999-2000s",
+  "look": "Soft tungsten cinema stock: low contrast, pastel muted colour, visible grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-2",
+   "saturation": "-2",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 3 · Midtones 185° 4 · Shadows 195° 10 · Balance -10",
+   "color_blender": "Red chroma -4 · Orange chroma -2 · Green hue +6, chroma -4 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Low"
+  },
+  "note": "Code 8582; low-contrast member of the Super F series.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Super F-500T",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "1999-2000s",
+  "look": "1990s-2000s high-speed cinema look: grainy, cool, greenish shadows, moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 45° 4 · Midtones 180° 5 · Shadows 190° 12 · Balance -10",
+   "color_blender": "Red chroma -4 · Orange chroma -2 · Green hue +6, chroma -4 · Blue hue -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B2",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "note": "Code 8572; succeeded the 1988 F-500 (8570).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_motion_picture_film_stocks"
+  ]
+ },
+ {
+  "name": "Instax Mini",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "1998-",
+  "look": "Instant colour: punchy contrast, cool blue-green shadows, easily blown highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 200° 4 · Midtones 150° 3 · Shadows 215° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +5, chroma -6 · Blue hue -4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5 G0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "Credit-card size frame; the white border is not part of the recipe.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Instax Wide",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "1999-",
+  "look": "Wide-format Instax colour: contrasty, cool-leaning, crisp for instant film",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 4 · Midtones 150° 3 · Shadows 215° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +5, chroma -6 · Blue hue -4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5 G0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "Same emulsion as Mini; larger frame looks sharper. Originally sold as Instax 100/200 film.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Instax Square",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "2017-",
+  "look": "Square Instax colour: contrasty, cool shadows, bright slightly thin highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+2",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 4 · Midtones 150° 3 · Shadows 215° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -4 · Green hue +5, chroma -6 · Blue hue -4, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5 G0.5",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "Same emulsion as Mini in a 62 x 62 mm frame.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Instax Mini Monochrome",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "2016-",
+  "look": "Instant black and white: hard contrast, dense blacks, bright whites, faint cool tone",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "Dye-based monochrome, so tone is not perfectly neutral.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Instax Wide Monochrome",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "2017-",
+  "look": "Wide instant black and white: strong contrast, deep blacks, smooth mid-tones",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "Availability varies by region.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Instax Square Monochrome",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "current",
+  "years": "2018-",
+  "look": "Square instant black and white: contrasty with dense shadows and clean whites",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "Availability varies by region.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_photographic_films"
+  ]
+ },
+ {
+  "name": "Fotorama FI-10",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 150,
+  "status": "discontinued",
+  "years": "1981-1990s",
+  "look": "1980s Japanese integral instant film: soft, low-contrast colour with a cool cyan cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 190° 6 · Midtones 170° 4 · Shadows 210° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -4 · Green chroma -8 · Blue hue -6, chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5 G0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 150",
+   "nr": "Normal"
+  },
+  "note": "Fuji's first instant system (F series), Kodak-instant compatible. Estimate; surviving prints have shifted.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Fuji_Fotorama"
+  ]
+ },
+ {
+  "name": "Fotorama 800",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 800,
+  "status": "discontinued",
+  "years": "1984-2010",
+  "look": "Japanese integral instant film: bright, fairly contrasty colour with cool shadows",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 200° 4 · Midtones 160° 3 · Shadows 215° 8 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -4 · Green chroma -6 · Blue hue -4, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 800",
+   "nr": "Normal"
+  },
+  "note": "FI-800 and later ACE film; the ancestor of Instax. End date approximate.",
+  "sources": [
+   "https://camera-wiki.org/wiki/Fuji_Fotorama"
+  ]
+ },
+ {
+  "name": "FP-100C",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2003-2016",
+  "look": "Peel-apart instant colour: rich but natural, cool-neutral with cyan-green shadows, deep blacks",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "+1",
+   "saturation": "0",
+   "sharpening": "0",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 3 · Midtones 170° 3 · Shadows 190° 9 · Balance 0",
+   "color_blender": "Red chroma +4 · Orange chroma -2 · Green hue +4, chroma -4 · Blue hue -6, chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Last pack film made; also in 4x5 as FP-100C45.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "FP-100C Silk",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2003-2016",
+  "look": "FP-100C on a silk-textured surface: same cool-neutral colour, softer and less glossy",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "-1",
+   "color_grading": "Highlights 60° 3 · Midtones 170° 3 · Shadows 190° 8 · Balance 0",
+   "color_blender": "Red chroma +2 · Orange chroma -2 · Green hue +4, chroma -4 · Blue hue -6, chroma +2"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift G0.5",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Same emulsion as FP-100C; the texture itself cannot be reproduced.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "FP-100B",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "c. 2003-2011",
+  "look": "Peel-apart instant black and white: smooth long tonal scale, fine detail, neutral tone",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Discontinuation date sources differ (2011-2016).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "FP-3000B",
+  "brand": "Fujifilm",
+  "kind": "special",
+  "iso": 3200,
+  "status": "discontinued",
+  "years": "c. 2003-2013",
+  "look": "Fast peel-apart instant black and white: crisp contrast, bright whites, surprisingly fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 3200",
+   "nr": "Normal"
+  },
+  "note": "Rated ISO 3000; replaced Polaroid 667-type films for many users.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ }
+]

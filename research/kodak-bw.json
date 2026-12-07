@@ -1,0 +1,858 @@
+[
+ {
+  "name": "N.C. Film",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1903-c. 1931",
+  "look": "Early orthochromatic roll film: pale skies, dark lips and reds, soft glow, coarse old-time grain",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "0",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Non-Curling ortho roll film, Kodak's standard amateur film before Verichrome. Pre-dates speed standards; ISO 25 is an approximate modern equivalent, end year approximate."
+ },
+ {
+  "name": "Verichrome",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1931-1956",
+  "look": "Orthochromatic snapshot film: huge latitude, bright skies, dark reds, gentle box-camera tonality",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "High",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Double-coated ortho film replaced by Verichrome Pan in 1956. ASA 50 daylight per 1940s-50s data; Wikipedia gives dates.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Super Sensitive Panchromatic",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 32,
+  "status": "discontinued",
+  "years": "1931-c. 1939",
+  "look": "Early panchromatic film: smooth greys, soft contrast, visible grain and slight highlight glow",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 32; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Kodak SS Pan roll/pack/cine film of the 1930s. Speed is an approximate modern equivalent of Weston 24; end date approximate. Moderate confidence."
+ },
+ {
+  "name": "Panatomic",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 25,
+  "status": "discontinued",
+  "years": "1933-c. 1939",
+  "look": "First fine-grain pan film for miniature cameras: smooth tones, moderate contrast, 1930s softness",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 25; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Original Panatomic, replaced by Panatomic-X about 1938-39. Speed approximate (Weston 16-24).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Super-X",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 40,
+  "status": "discontinued",
+  "years": "1935-1938",
+  "look": "Mid-1930s fast pan film: soft gradation, open shadows, noticeable grain, slight halation glow",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 100 (film was ISO 40; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Eastman Super X 1227 cine negative, also sold as Kodak Super-X 35mm still film; replaced by Plus-X in 1938. Speed approximate (Weston 32).",
+  "sources": [
+   "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  ]
+ },
+ {
+  "name": "Super-XX",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1940-1992",
+  "look": "Long straight-line tonal scale, rich midtones, coarse classic grain; the old press and zone-system film",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Rated ASA 100 before the 1960 standard change, 200 after. Roll sizes ended around 1960; sheet film 4142 lasted to 1992.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Super Panchro-Press Type B",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 250,
+  "status": "discontinued",
+  "years": "c. 1940-1960s",
+  "look": "Press sheet film: punchy flashbulb-era contrast, strong blacks, medium grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 250",
+   "nr": "Low"
+  },
+  "note": "Sheet/pack press film; ASA 125 before 1960, 250 after. Dates approximate, moderate confidence.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Kodak_Black&White_Printing_Paper.html"
+  ]
+ },
+ {
+  "name": "Plus-X Pan Professional",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 125,
+  "status": "discontinued",
+  "years": "1960s-2011",
+  "look": "Studio version of Plus-X: longer toe, smooth skin, brilliant highlights, fine grain (PXP, later 125PX)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 125",
+   "nr": "Normal"
+  },
+  "note": "120/220/sheet version with retouching surface and a different curve from 35mm Plus-X (softer shadows, steeper highlights). Start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Tri-X 320 Professional",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 320,
+  "status": "current",
+  "years": "1940-",
+  "look": "Studio Tri-X: soft open shadows, bright crisp highlights, smoother and less gritty than Tri-X 400",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 320",
+   "nr": "Normal"
+  },
+  "note": "TXP / 320TXP (Tri-X Pan Professional). Descends from 1940 sheet Tri-X; 120/220 ended about 2010, sheet film still listed. Upswept curve suits studio lighting.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kodak_Tri-X"
+  ]
+ },
+ {
+  "name": "Tri-X Ortho",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1960s-1990s",
+  "look": "Fast orthochromatic sheet film: rugged dark skin tones, pale skies, strong texture in male portraits",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 320",
+   "nr": "Low"
+  },
+  "note": "Tri-X Ortho 4163, ASA 320 daylight / 200 tungsten. Dates approximate, moderate confidence."
+ },
+ {
+  "name": "Royal Pan",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1954-1980s",
+  "look": "Fast studio sheet film: moderate contrast, generous shadow detail, medium grain, smooth portraits",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Royal Pan 4141, ISO 400 sheet/pack film. End date uncertain (1980s).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Royal-X Pan",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 1250,
+  "status": "discontinued",
+  "years": "1956-c. 1987",
+  "look": "Ultra-fast available-light film: coarse golf-ball grain, soft low contrast, glowing highlights",
+  "hard": false,
+  "recipe": {
+   "base": "Flat Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 1250",
+   "nr": "Low"
+  },
+  "note": "ASA 1250 in 120/620 and sheet; often pushed. Dates from Wikipedia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.photrio.com/forum/threads/kodak-royal-x-film-history.130764/"
+  ]
+ },
+ {
+  "name": "Ektapan",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1960s-2002",
+  "look": "Smooth, neutral studio sheet film: long gentle scale, very fine grain, made for electronic flash portraits",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "Ektapan 4162; also used as a proofing match for colour negative work. Start date approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Recording Film 2475",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 1000,
+  "status": "discontinued",
+  "years": "1960s-1990s",
+  "look": "Surveillance-grade speed: huge gritty grain, harsh pushed contrast, extended red sensitivity",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Large",
+   "grain_intensity": 6,
+   "iso": "ISO 1000",
+   "nr": "Low"
+  },
+  "note": "EI 1000-4000 depending on development; Estar-AH base 35mm. Superseded by T-Max P3200 (1988). Dates approximate.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/what-is-kodak-recording-film-2475.79558/"
+  ]
+ },
+ {
+  "name": "Academy 200",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1990s-2000",
+  "look": "Budget student film: old-style coarse grain, wide latitude, soft greys (also sold as Panchromatic 200)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "Low-cost film sold in Europe, Asia and India. Start year unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+   "https://www.photrio.com/forum/threads/kodak-academy-200.7263"
+  ]
+ },
+ {
+  "name": "T-Max T400CN",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "1997-2004",
+  "look": "Chromogenic C-41 mono: creamy grainless highlights, long smooth scale, slightly soft contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "High",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "First Kodak C-41 B&W film, replaced by BW400CN. Kept close to the catalog's BW400CN recipe but a touch softer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Portra 400BW",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 2001-2004",
+  "look": "Portrait chromogenic mono: very smooth skin, soft shoulder, almost no grain, prints warm on colour paper",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "-1",
+   "filter": "Off",
+   "sharpening": "-1",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "High",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Professional C-41 B&W tuned for printing on colour paper; replaced by BW400CN. Dates approximate.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films"
+  ]
+ },
+ {
+  "name": "Black and White +400",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 400,
+  "status": "discontinued",
+  "years": "c. 1998-2004",
+  "look": "Consumer C-41 mono for minilabs: smooth, low grain, medium contrast (Select B&W+ 400, also in Advantix APS)",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "-1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 400",
+   "nr": "Normal"
+  },
+  "note": "Consumer sibling of T400CN with an orange mask; minilab prints often came out sepia or tinted. Dates approximate, moderate confidence."
+ },
+ {
+  "name": "Commercial Ortho",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 50,
+  "status": "discontinued",
+  "years": "1930s-1970s",
+  "look": "Orthochromatic studio sheet film: crisp, fairly contrasty, dark reds and pale blues, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 50; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Sheet film for commercial and copy work, also used for male portraits. The blue-sensitive Commercial Film 4127 was its sister product. Dates approximate.",
+  "sources": [
+   "https://photomemorabilia.co.uk/Kodak_Black&White_Printing_Paper.html"
+  ]
+ },
+ {
+  "name": "Kodalith Ortho Type 3",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 12,
+  "status": "discontinued",
+  "years": "1931-c. 2002",
+  "look": "Lith film in camera: near pure black and white, no midtones, razor edges, ortho response",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Green",
+   "sharpening": "+1",
+   "clarity": "+2"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 12; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Graphic-arts lith film famously used for posterised, high-contrast pictorial work; EI about 6-12. End date approximate."
+ },
+ {
+  "name": "High Contrast Copy 5069",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 64,
+  "status": "discontinued",
+  "years": "1960s-c. 1980",
+  "look": "Extreme fine grain and steep contrast: stark blacks, clean whites, biting sharpness",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+3",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 1,
+   "iso": "ISO 100 (film was ISO 64; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "35mm copy film widely shot as an ultra-fine-grain camera film with soft developers (H&W Control); predecessor of Technical Pan. ASA 64 tungsten; dates approximate.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/kodak-high-contrast-copy-film.62607"
+  ]
+ },
+ {
+  "name": "Direct Positive Pan 5246",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1950s-1990s",
+  "look": "Black and white slides: dense blacks, sparkling highlights, crisp projection contrast, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Direct Positive Panchromatic reversal film, ASA 80 daylight / 64 tungsten (1969 Kodak data). Dates approximate.",
+  "sources": [
+   "https://www.photrio.com/forum/threads/kodak-direct-positive-panchromatic-film-5246.16726/"
+  ]
+ },
+ {
+  "name": "Eastman Plus-X 5231",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 80,
+  "status": "discontinued",
+  "years": "1941-2010",
+  "look": "Classic Hollywood mono negative: silky greys, moderate contrast, fine tight grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "0",
+   "filter": "Yellow",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100 (film was ISO 80; 100 is the Zf minimum)",
+   "nr": "Normal"
+  },
+  "note": "Motion picture negative (5231/7231), ISO 80 daylight / 64 tungsten, commonly respooled for stills. 1941 is the safety-base 5231 date; nitrate Plus-X was 1938.",
+  "sources": [
+   "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  ]
+ },
+ {
+  "name": "Eastman 4-X 5224",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 500,
+  "status": "discontinued",
+  "years": "1964-1990",
+  "look": "Fast cine negative: grainy, gritty night-exterior look with open shadows and moderate contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+1",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Normal",
+   "grain_size": "Large",
+   "grain_intensity": 5,
+   "iso": "ISO 500",
+   "nr": "Low"
+  },
+  "note": "Motion picture negative, ISO 500 daylight / 400 tungsten. Dates from Kodak chronology as recalled; moderate confidence.",
+  "sources": [
+   "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  ]
+ },
+ {
+  "name": "Tri-X Reversal 7266",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 200,
+  "status": "current",
+  "years": "1955-",
+  "look": "B&W reversal cine film: inky blacks, snappy contrast, lively visible grain, home-movie punch",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "0",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Medium",
+   "grain_intensity": 4,
+   "iso": "ISO 200",
+   "nr": "Low"
+  },
+  "note": "ISO 200 daylight / 160 tungsten. 7266 (2003) replaced 7278; Super 8 and 16mm, also shot as stills slides.",
+  "sources": [
+   "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  ]
+ },
+ {
+  "name": "Plus-X Reversal 7265",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 100,
+  "status": "discontinued",
+  "years": "1955-2010",
+  "look": "B&W reversal cine film: deep blacks, bright clean highlights, fine grain, crisp slide-like contrast",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Off",
+   "sharpening": "+1",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Off",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 100",
+   "nr": "Normal"
+  },
+  "note": "ISO 100 daylight / 80 tungsten; 7265 (2003) replaced ISO 50 type 7276.",
+  "sources": [
+   "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  ]
+ },
+ {
+  "name": "Plus-X Aerographic 2402",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 200,
+  "status": "discontinued",
+  "years": "1960s-2010s",
+  "look": "Aerial film respooled for stills: haze-cutting red sensitivity, dark skies, hard contrast, fine grain",
+  "hard": false,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Orange",
+   "sharpening": "+1",
+   "clarity": "+1"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Small",
+   "grain_intensity": 2,
+   "iso": "ISO 200",
+   "nr": "Normal"
+  },
+  "note": "Aerial film with extended red sensitivity, often bulk-loaded or respooled; EI about 125-200 in normal developers. Dates approximate."
+ },
+ {
+  "name": "Infrared Film IR135",
+  "brand": "Kodak",
+  "kind": "bw",
+  "iso": 20,
+  "status": "discontinued",
+  "years": "1930s-1960s",
+  "look": "Early infrared film: black skies, white foliage, fine-ish grain, less glow than High Speed Infrared",
+  "hard": true,
+  "recipe": {
+   "base": "Monochrome",
+   "contrast": "+2",
+   "filter": "Red",
+   "sharpening": "0",
+   "clarity": "0"
+  },
+  "camera": {
+   "wb": "Auto",
+   "adl": "Low",
+   "grain_size": "Medium",
+   "grain_intensity": 3,
+   "iso": "ISO 100 (film was ISO 20; 100 is the Zf minimum)",
+   "nr": "Low"
+  },
+  "note": "Pre-HIE Kodak Infrared Film (35mm IR135 and sheet). Speed is approximate, about EI 20 through a red No. 25 filter. Moderate confidence on dates and speed."
+ },
+ {
+  "name": "Instant Color Film PR10",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 150,
+  "status": "discontinued",
+  "years": "1976-1986",
+  "look": "Kodak instant print: satin surface, soft contrast, pastel colour that fades to cool blue-cyan",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "-1",
+   "saturation": "-1",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 200° 5 · Midtones 190° 5 · Shadows 220° 8 · Balance 0",
+   "color_blender": "Red chroma -6 · Orange chroma -6 · Yellow chroma -8 · Green hue +6, chroma -8 · Blue chroma -4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B1",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 150",
+   "nr": "Normal"
+  },
+  "note": "Integral film exposed through the back; later packs labelled PR144-10 and ISO 160. Withdrawn in 1986 after the Polaroid patent ruling. Recipe reflects how surviving prints look.",
+  "sources": [
+   "https://instantphoto.eu/other/kodak_instant.htm",
+   "https://en.wikipedia.org/wiki/Instant_film"
+  ]
+ },
+ {
+  "name": "Kodamatic HS144",
+  "brand": "Kodak",
+  "kind": "special",
+  "iso": 320,
+  "status": "discontinued",
+  "years": "1982-1986",
+  "look": "Faster Kodak instant print: brighter and more saturated than PR10, soft detail, slight cool cast",
+  "hard": false,
+  "recipe": {
+   "base": "Flexible Color",
+   "contrast": "0",
+   "saturation": "0",
+   "sharpening": "-1",
+   "clarity": "0",
+   "color_grading": "Highlights 60° 4 · Midtones 190° 4 · Shadows 215° 8 · Balance 0",
+   "color_blender": "Red chroma +4 · Yellow chroma -6 · Green hue +5, chroma -6 · Blue chroma +4"
+  },
+  "camera": {
+   "wb": "Direct Sunlight, shift B0.5",
+   "adl": "Normal",
+   "grain_size": "Medium",
+   "grain_intensity": 2,
+   "iso": "ISO 320",
+   "nr": "Normal"
+  },
+  "note": "HS144-10 for Kodamatic cameras; Trimprint version (1983-84) let the print be peeled from the pack backing. ISO 320.",
+  "sources": [
+   "https://instantphoto.eu/other/kodak_instant.htm"
+  ]
+ }
+]

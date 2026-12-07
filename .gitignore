@@ -1,0 +1,9 @@
+# personal data and things built on this machine
+state.json
+phone-key.txt
+output/
+card-backup/
+web/
+__pycache__/
+.playwright-mcp/
+.DS_Store
