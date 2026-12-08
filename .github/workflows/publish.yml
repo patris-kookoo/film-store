@@ -31,7 +31,7 @@ jobs:
           python3 make_np3.py
           python3 build_web.py --requests "https://github.com/${{ github.repository }}/issues/new?template=film-request.md"
           python3 build_site.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: web
       - id: deploy
