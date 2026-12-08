@@ -1,0 +1,30 @@
+{
+ "street": {
+  "title": "Tram 28 Lisbon Portuguese.jpg",
+  "artist": "Ввласенко",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tram_28_Lisbon_Portuguese.jpg"
+ },
+ "alley": {
+  "title": "Callejonhabana.JPG",
+  "artist": "Kirua",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Callejonhabana.JPG"
+ },
+ "night": {
+  "title": "Kabukicho red gate and colorful neon street signs at night, Shinjuku, Tokyo, Japan.jpg",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kabukicho_red_gate_and_colorful_neon_street_signs_at_night,_Shinjuku,_Tokyo,_Japan.jpg"
+ },
+ "coast": {
+  "title": "Olkhon Island, Capes, cliffs at sunset, Lake Baikal, Russia.jpg",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Olkhon_Island,_Capes,_cliffs_at_sunset,_Lake_Baikal,_Russia.jpg"
+ }
+}

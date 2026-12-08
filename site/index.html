@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Film Store — every film, in your camera</title>
+<meta name="description" content="Film Store turns 1,104 film stocks into looks your camera can load: Picture Controls for Nikon, LUTs for Lumix and every other camera. Free, open source, no account.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../fonts.css">
+<style>
+/* Film Store — public site
+   Builds on the app's design system: Barlow for text, Barlow Condensed in tracked capitals for labels,
+   monospace for read-outs, one signal red. Here on a near-black field so photos and film cans carry the colour. */
+:root{
+  --bg:#0a0a0a;--bg2:#101010;--card:#141414;--card2:#1a1a1a;--line:#252525;--ink:#f2f2ef;--mute:#9b9b97;--dim:#6b6b68;--accent:#ff4d5e;--red:#c8102e;
+  --sans:"Barlow",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --cond:"Barlow Condensed","Barlow","Arial Narrow",-apple-system,system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --r:28px;--max:1180px;--ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font:600 13px/1 var(--cond);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;margin:0}
+h2{font-size:clamp(38px,6vw,76px);line-height:1}
+.lede{color:var(--mute);font-size:clamp(17px,1.6vw,21px);max-width:620px;margin:22px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 20px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid var(--line);background:#161616;transition:background .2s,border-color .2s,transform .2s var(--ease)}
+.btn:hover{background:#1f1f1f;border-color:#333}
+.btn.primary{background:var(--ink);color:#0a0a0a;border-color:var(--ink)}
+.btn.primary:hover{background:#fff}
+.btn:active{transform:scale(.97)}
+
+/* ---------- navigation ---------- */
+.nav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);width:min(var(--max),calc(100% - 24px));display:flex;align-items:center;gap:22px;padding:10px 10px 10px 20px;border-radius:999px;background:rgba(20,20,20,.62);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border:1px solid rgba(255,255,255,.07)}
+.brand{display:flex;align-items:center;gap:9px;font:600 16px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.brand::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.nav nav{display:flex;gap:22px;margin-left:auto}
+.nav nav a{font-size:15px;color:var(--mute);text-decoration:none;transition:color .2s}
+.nav nav a:hover{color:var(--ink)}
+.nav .btn{padding:10px 16px;font-size:14px}
+@media (max-width:760px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+
+/* ---------- scene 1: loading the camera ---------- */
+#load{position:relative;height:640vh}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
+.pin::before{content:"";position:absolute;inset:-20%;background:radial-gradient(50% 40% at 50% 46%,rgba(255,255,255,.07),transparent 70%);pointer-events:none}
+.vf{position:absolute;inset:0;opacity:0;pointer-events:none}
+.vf canvas{width:100%;height:100%;object-fit:cover;display:block}
+.vf::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(0,0,0,.55))}
+.vf .hud{position:absolute;left:0;right:0;bottom:28px;display:flex;justify-content:center;gap:28px;font:500 13px/1 var(--mono);letter-spacing:.08em;color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.vf .hud b{color:#ffd36b;font-weight:500}
+.stage{position:absolute;left:50%;top:50%;margin:-230px 0 0 -380px;width:760px;height:460px;transform-origin:50% 50%;will-change:transform}
+.caps{position:absolute;left:0;right:0;top:clamp(84px,13vh,140px);text-align:center;pointer-events:none;padding:0 20px}
+.cap{position:absolute;left:0;right:0;opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .7s var(--ease)}
+.cap.on{opacity:1;transform:none}
+.cap h1,.cap h2{font-size:clamp(40px,7vw,92px);line-height:.98}
+.cap p{color:var(--mute);font-size:clamp(16px,1.5vw,20px);max-width:560px;margin:16px auto 0}
+.cap.low{top:auto}
+.capsB{position:absolute;left:0;right:0;bottom:clamp(40px,9vh,96px);text-align:center;pointer-events:none;padding:0 20px}
+.capsB .cap p{margin-top:0}
+.hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font:600 12px/1 var(--cond);letter-spacing:.24em;text-transform:uppercase;color:var(--dim);display:flex;flex-direction:column;align-items:center;gap:10px;transition:opacity .4s}
+.hint::after{content:"";width:1px;height:34px;background:linear-gradient(var(--dim),transparent);animation:drip 1.8s var(--ease) infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* the camera, seen from the back. Drawn at 760 x 460 and scaled to fit. */
+.cam{position:absolute;inset:0;transform-origin:150px 95px;will-change:transform}
+.knob{position:absolute;top:6px;height:34px;border-radius:6px 6px 2px 2px;background:linear-gradient(90deg,#2a2a2a,#8d8d89 22%,#d8d8d4 38%,#7a7a77 60%,#1d1d1d);box-shadow:inset 0 -6px 8px rgba(0,0,0,.35)}
+.knob.rew{left:92px;width:86px}
+.knob.rew::after{content:"";position:absolute;left:50%;top:-6px;width:34px;height:8px;margin-left:-17px;border-radius:3px;background:linear-gradient(90deg,#222,#999 40%,#333)}
+.knob.dial{left:500px;width:96px;background:repeating-linear-gradient(90deg,#3a3a3a 0 3px,#9b9b97 3px 5px,#5a5a57 5px 8px)}
+.knob.btn2{left:618px;width:48px;top:14px;height:26px;border-radius:14px 14px 2px 2px;background:linear-gradient(90deg,#1b1b1b,#aaa 35%,#eee 48%,#777 70%,#1a1a1a)}
+.knob.lever{left:610px;width:120px;top:22px;height:12px;border-radius:6px;transform-origin:10px 50%;background:linear-gradient(#e2e2de,#8c8c88);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.body{position:absolute;left:0;top:40px;width:760px;height:410px;border-radius:30px;background:#151515;box-shadow:0 60px 120px -30px rgba(0,0,0,.9),0 30px 60px -20px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.08);}
+.leather{position:absolute;inset:0;border-radius:inherit;background-color:#171717;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");background-blend-mode:overlay;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04),inset 0 -20px 40px rgba(0,0,0,.5)}
+.plate{position:absolute;left:0;top:0;right:0;height:100px;border-radius:30px 30px 6px 6px;background:linear-gradient(180deg,#f0f0ec 0%,#c9c9c5 36%,#a4a4a0 70%,#7e7e7a 100%);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.25)}
+.plate::after{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
+.eye{position:absolute;left:104px;top:24px;width:92px;height:62px;border-radius:14px;background:#0b0b0b;box-shadow:0 0 0 5px #222,0 0 0 6px #555,0 6px 10px rgba(0,0,0,.5)}
+.eye::before{content:"";position:absolute;inset:10px 12px;border-radius:6px;background:radial-gradient(80% 90% at 30% 25%,rgba(130,170,255,.35),rgba(20,30,60,.6) 50%,#05060a);box-shadow:inset 0 0 8px rgba(0,0,0,.9)}
+.eye::after{content:"";position:absolute;left:20px;top:14px;width:22px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);filter:blur(2px)}
+.counter{position:absolute;left:560px;top:28px;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a2a2a,#050505 70%);box-shadow:0 0 0 4px #b9b9b5,0 0 0 5px #6a6a67,inset 0 2px 6px rgba(0,0,0,.9);display:grid;place-items:center;font:600 22px/1 var(--cond);color:#f4f1e6;letter-spacing:.02em}
+.counter span{display:block;transition:transform .35s var(--ease),opacity .35s}
+.engrave{position:absolute;left:260px;top:40px;font:600 13px/1 var(--cond);letter-spacing:.34em;color:#4c4c49;text-transform:uppercase;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.engrave small{display:block;margin-top:9px;font-size:10px;letter-spacing:.28em;color:#6e6e6a}
+.redot{position:absolute;left:236px;top:42px;width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:inset 0 -1px 2px rgba(0,0,0,.4)}
+.bay{position:absolute;left:34px;top:120px;width:692px;height:262px;border-radius:14px;background:#0b0b0b;box-shadow:inset 0 6px 18px rgba(0,0,0,.95),inset 0 0 0 1px rgba(255,255,255,.04);overflow:hidden}
+.chamber{position:absolute;left:14px;top:20px;width:128px;height:222px;border-radius:10px;background:linear-gradient(90deg,#060606,#141414 50%,#060606);box-shadow:inset 0 0 12px #000}
+.gate{position:absolute;left:176px;top:28px;width:332px;height:206px;border-radius:4px;background:linear-gradient(#0e0e0e,#050505);box-shadow:inset 0 0 0 1px #1d1d1d}
+.gate::before,.gate::after{content:"";position:absolute;left:-22px;right:-22px;height:8px;border-radius:4px;background:linear-gradient(#c8c8c4,#6a6a67)}
+.gate::before{top:-14px}.gate::after{bottom:-14px}
+.gate i{position:absolute;inset:26px 18px;border:1px solid #1b1b1b;background:#020202;border-radius:2px}
+.sprocket{position:absolute;left:532px;top:36px;width:22px;height:190px;border-radius:11px;background:repeating-linear-gradient(180deg,#9a9a96 0 6px,#3a3a38 6px 13px);box-shadow:0 0 0 1px #000}
+.spool{position:absolute;left:570px;top:24px;width:104px;height:214px;border-radius:14px;background:linear-gradient(90deg,#111,#4a4a47 20%,#a9a9a5 42%,#4a4a47 64%,#0d0d0d);overflow:hidden}
+.spool::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 10px,rgba(0,0,0,.35) 10px 12px)}
+.spool.turn::before{animation:spin .45s linear infinite}
+@keyframes spin{to{background-position:24px 0}}
+.leader{position:absolute;left:118px;top:42px;height:178px;width:0;background:linear-gradient(180deg,#3d1d0c,#6a3412 8%,#8c4a1c 50%,#6a3412 92%,#3d1d0c);box-shadow:0 0 12px rgba(0,0,0,.6);overflow:hidden}
+.leader::before,.leader::after{content:"";position:absolute;left:0;right:0;height:9px;background:repeating-linear-gradient(90deg,transparent 0 6px,#0b0b0b 6px 13px)}
+.leader::before{top:6px}.leader::after{bottom:6px}
+.leader i{position:absolute;left:8px;top:22px;bottom:22px;right:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,0) 0 150px,rgba(0,0,0,.35) 150px 156px);mix-blend-mode:multiply}
+.door{position:absolute;left:34px;top:120px;width:692px;height:262px;transform-origin:0 50%;transform-style:preserve-3d;will-change:transform;z-index:6}
+.door .face{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.door .front{background:#191919;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 2px 0 rgba(255,255,255,.05),0 0 0 2px #0a0a0a}
+.door .front .leather{border-radius:14px}
+.door .back{transform:rotateY(180deg);background:linear-gradient(90deg,#3a3a38,#8a8a86 30%,#cfcfcb 50%,#8a8a86 70%,#3a3a38);box-shadow:inset 0 0 0 10px #161616}
+.memo{position:absolute;left:26px;top:30px;width:150px;height:96px;border-radius:8px;background:#0c0c0c;box-shadow:inset 0 2px 8px rgba(0,0,0,.9),0 0 0 2px #2b2b2b;overflow:hidden}
+.memo::after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(255,255,255,.18),transparent 40%);pointer-events:none}
+.memo .end{position:absolute;inset:8px;border-radius:4px;opacity:0;transition:opacity .4s;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between}
+.memo .end b{font:600 34px/.9 var(--cond);letter-spacing:-.01em}
+.memo .end small{font:600 10px/1.15 var(--cond);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.latch{position:absolute;right:-6px;top:96px;width:18px;height:70px;border-radius:5px;background:linear-gradient(90deg,#666,#ddd 50%,#777)}
+.strap{position:absolute;top:150px;width:16px;height:40px;border-radius:5px;background:linear-gradient(#ddd,#777)}
+.strap.l{left:-10px}.strap.r{right:-10px}
+
+/* ---------- film can, reused everywhere. Sized by font-size: 1em = a tenth of its width ---------- */
+.can{--c:#c77b2c;--t:#140d06;position:relative;width:10em;height:17.6em;flex:none}
+.can .nub{position:absolute;left:3.5em;top:0;width:3em;height:1.5em;border-radius:.35em .35em .1em .1em;background:linear-gradient(90deg,#0c0c0c,#4d4d4b 30%,#8a8a87 42%,#2b2b2a 62%,#050505)}
+.can .nub::after{content:"";position:absolute;left:1em;right:1em;top:.25em;height:.6em;border-radius:.2em;background:#050505}
+.can .cap{position:absolute;left:-.35em;right:-.35em;height:1.55em;border-radius:.55em/.45em;background:linear-gradient(90deg,#050505,#2c2c2b 14%,#6b6b69 30%,#262625 48%,#101010 75%,#030303)}
+.can .cap.top{top:1.25em}
+.can .cap.bot{bottom:0}
+.can .shell{position:absolute;left:0;right:0;top:2.6em;bottom:1.35em;background:var(--c);overflow:hidden;color:var(--t)}
+.can .shell::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.18) 9%,rgba(255,255,255,.1) 20%,rgba(255,255,255,.42) 27%,rgba(255,255,255,.05) 36%,rgba(0,0,0,0) 55%,rgba(0,0,0,.2) 78%,rgba(0,0,0,.68) 100%);pointer-events:none}
+.can .lbl{position:absolute;inset:.9em .8em .6em 1.05em;display:flex;flex-direction:column}
+.can .k{font:600 .78em/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.can .iso{font:600 4.1em/.86 var(--cond);letter-spacing:-.035em;margin-top:.12em}
+.can .iso.long{font-size:3.1em}
+.can .nm{font:600 1.18em/1.02 var(--sans);letter-spacing:-.01em;margin-top:.35em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.can .br{font:600 .74em/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;margin-top:auto;opacity:.75}
+.can .dx{position:absolute;left:0;right:0;bottom:0;height:1.05em;background:repeating-linear-gradient(90deg,#111 0 .7em,#e9e4d6 .7em 1.25em,#111 1.25em 1.6em,#d8d2c2 1.6em 2.4em);opacity:.85}
+.can .band{position:absolute;left:0;right:0;top:0;height:.55em;background:rgba(255,255,255,.22)}
+.can .tongue{position:absolute;right:-2.6em;top:5.2em;width:2.95em;height:8.2em;z-index:-1;background:linear-gradient(90deg,#4a230d,#8d4b1d 40%,#a35a25 60%,#6f3814);clip-path:polygon(0 0,100% 9%,100% 91%,0 100%);transition:transform .45s var(--ease)}
+.can .tongue::before,.can .tongue::after{content:"";position:absolute;left:0;right:0;height:.5em;background:repeating-linear-gradient(90deg,transparent 0 .35em,#0b0b0b .35em .75em)}
+.can .tongue::before{top:.55em}.can .tongue::after{bottom:.55em}
+.can .lip{position:absolute;right:-.25em;top:4.6em;width:.55em;height:9.4em;border-radius:.2em;background:linear-gradient(90deg,#0d0d0d,#2a2a29);z-index:1}
+.can.bw .shell{background:var(--c)}
+
+/* hero can: flies into the chamber */
+.hcan{position:absolute;left:48px;top:146px;font-size:10.8px;z-index:5;will-change:transform;transform-origin:50% 50%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.65))}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.sec{padding:clamp(90px,14vw,180px) 0}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* film looks viewer */
+.viewer{margin-top:56px}
+.frame{position:relative;aspect-ratio:3/2;border-radius:var(--r);overflow:hidden;background:#111;box-shadow:0 40px 100px -40px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.05);touch-action:pan-y}
+.frame canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tag{position:absolute;top:18px;padding:8px 12px;border-radius:999px;background:rgba(10,10,10,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font:600 12px/1 var(--cond);letter-spacing:.18em;text-transform:uppercase;transition:opacity .3s}
+.tag.a{left:18px;opacity:0}
+.tag.b{right:18px}
+.frame.split .tag.a{opacity:1}
+.handle{position:absolute;top:0;bottom:0;width:44px;margin-left:-22px;left:50%;display:none;cursor:ew-resize;touch-action:none}
+.handle::before{content:"";position:absolute;left:21px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.9);box-shadow:0 0 12px rgba(0,0,0,.5)}
+.handle::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:rgba(255,255,255,.95) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22' fill='none' stroke='%23111' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 6 3 11l5 5M14 6l5 5-5 5'/%3E%3C/svg%3E") center no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+.frame.split .handle{display:block}
+.vbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.chips{display:flex;gap:6px;padding:4px;border-radius:999px;background:#151515;border:1px solid var(--line)}
+.chips{max-width:100%;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{white-space:nowrap;flex:none;border:0;background:none;padding:8px 14px;border-radius:999px;font:600 14px/1 var(--sans);color:var(--mute);cursor:pointer;transition:background .2s,color .2s}
+.chips button[aria-pressed=true]{background:#2a2a2a;color:var(--ink)}
+.vbar .grow{flex:1}
+.meta{display:grid;grid-template-columns:1fr auto;gap:8px 30px;align-items:end;margin-top:34px}
+.meta h3{font-size:clamp(30px,4vw,48px);line-height:1}
+.meta .sub{font:600 13px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.meta p{margin:12px 0 0;color:var(--mute);max-width:560px}
+.specs{display:flex;gap:26px;font:500 13px/1.4 var(--mono);color:var(--mute)}
+.specs b{display:block;color:var(--ink);font:600 22px/1.1 var(--cond);letter-spacing:.02em}
+@media (max-width:760px){.meta{grid-template-columns:1fr}.specs{gap:18px;flex-wrap:wrap}}
+.strip{display:flex;gap:18px;overflow-x:auto;padding:34px 6px 18px;margin:20px -6px 0;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#333 transparent;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.pick{flex:none;border:0;background:none;padding:0 22px 0 4px;cursor:pointer;scroll-snap-align:center;font-size:6.4px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;transition:transform .4s var(--ease),opacity .3s;opacity:.55}
+.pick:hover{opacity:.9;transform:translateY(-6px)}
+.pick[aria-pressed=true]{opacity:1;transform:translateY(-10px)}
+.pick .nmx{font:600 12px/1.2 var(--sans);font-size:12px;color:var(--mute);max-width:84px;text-align:left}
+.pick[aria-pressed=true] .nmx{color:var(--ink)}
+.pick[aria-pressed=true] .tongue{transform:translateX(.9em)}
+
+/* numbers */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.stat{background:var(--bg2);padding:34px 28px 30px}
+.stat b{display:block;font:600 clamp(44px,5.5vw,72px)/1 var(--cond);letter-spacing:-.02em}
+.stat span{display:block;margin-top:10px;color:var(--mute);font-size:15px}
+@media (max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* how it works */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
+@media (max-width:960px){.cards{grid-template-columns:1fr}}
+.card{position:relative;border-radius:var(--r);background:var(--card);border:1px solid rgba(255,255,255,.05);padding:30px 28px 32px;overflow:hidden;min-height:440px;display:flex;flex-direction:column}
+.card::before{content:"";position:absolute;inset:auto -30% -50% -30%;height:70%;background:radial-gradient(50% 50% at 50% 50%,var(--glow,rgba(255,77,94,.16)),transparent 70%);pointer-events:none}
+.card .n{font:500 13px/1 var(--mono);color:var(--dim)}
+.card h3{font-size:28px;line-height:1.08;margin-top:14px}
+.card p{color:var(--mute);margin:12px 0 0;font-size:16px}
+.card .art{margin-top:auto;padding-top:30px;position:relative}
+.bag{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;align-items:end;font-size:3.2px}
+.bag .slot{display:flex;flex-direction:column;align-items:center;gap:7px}
+.bag .slot span{font:500 9px/1 var(--mono);color:var(--dim)}
+.sd{width:150px;height:190px;border-radius:10px 34px 10px 10px;background:linear-gradient(160deg,#2b2b2b,#141414);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 20px 40px rgba(0,0,0,.5);position:relative;margin-left:4px}
+.sd::before{content:"";position:absolute;left:14px;right:40px;top:12px;height:22px;background:repeating-linear-gradient(90deg,#d6b25a 0 9px,transparent 9px 14px);opacity:.85}
+.sd b{position:absolute;left:16px;bottom:18px;font:600 12px/1.2 var(--cond);letter-spacing:.2em;color:var(--mute)}
+.tree{position:absolute;left:180px;bottom:4px;right:0;font:500 12.5px/1.75 var(--mono);color:var(--mute);white-space:nowrap}
+.tree em{font-style:normal;color:#ffd36b}
+@media (max-width:420px){.tree{left:120px;font-size:11px}.sd{width:104px;height:140px}}
+.readout{font:500 64px/1 var(--mono);letter-spacing:-.02em;display:flex;align-items:baseline;gap:6px}
+.readout small{font-size:22px;color:var(--dim)}
+.frames{display:grid;grid-template-columns:repeat(18,1fr);gap:4px;margin-top:18px}
+.frames i{height:22px;border-radius:2px;background:#262626}
+.frames i.on{background:linear-gradient(#ffd36b,#e09a3a)}
+.cams{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+@media (max-width:960px){.cams{grid-template-columns:1fr}}
+.cam2{border-radius:20px;border:1px solid var(--line);padding:22px 24px;background:var(--bg2)}
+.cam2 b{display:block;font:600 13px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase}
+.cam2 p{margin:10px 0 0;color:var(--mute);font-size:15px}
+.cam2 code{font:500 13px/1 var(--mono);color:var(--ink)}
+
+/* catalogue */
+.cat-head{display:flex;flex-wrap:wrap;align-items:end;gap:20px 40px;justify-content:space-between}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;align-items:center;position:sticky;top:76px;z-index:20;padding:10px 0;background:linear-gradient(var(--bg) 70%,transparent)}
+.search{flex:1;min-width:200px;max-width:320px;margin-left:auto;border-radius:999px;border:1px solid var(--line);background:#151515;padding:11px 16px;font:500 15px/1 var(--sans);color:var(--ink)}
+.search::placeholder{color:var(--dim)}
+@media (max-width:760px){.filters{position:static}.search{max-width:none;margin-left:0}}
+.count{font:500 13px/1 var(--mono);color:var(--dim);margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:48px 18px;margin-top:40px}
+.film{position:relative;display:flex;flex-direction:column;align-items:center;text-decoration:none;font-size:8.4px;padding-top:12px;content-visibility:auto;contain-intrinsic-size:150px 240px}
+.film .can{transition:transform .5s var(--ease)}
+.film:hover .can,.film:focus-visible .can{transform:translateY(-8px) rotate(-2deg)}
+.film:hover .tongue{transform:translateX(1.1em)}
+.film .t{margin-top:16px;font:600 15px/1.2 var(--sans);text-align:center;max-width:150px}
+.film .s{margin-top:5px;font:600 11px/1 var(--cond);letter-spacing:.18em;text-transform:uppercase;color:var(--dim);text-align:center}
+.film .gone{color:#a77a42}
+.peek{position:fixed;z-index:60;width:260px;border-radius:16px;overflow:hidden;background:#111;box-shadow:0 30px 60px -10px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08);pointer-events:none;opacity:0;transform:translateY(8px) scale(.97);transition:opacity .25s,transform .35s var(--ease)}
+.peek.on{opacity:1;transform:none}
+.peek canvas{display:block;width:100%;aspect-ratio:3/2}
+.peek div{padding:10px 12px 12px;font-size:13px;color:var(--mute);line-height:1.35}
+.peek div b{display:block;color:var(--ink);font-size:14px}
+.more{display:flex;justify-content:center;margin-top:60px}
+
+/* open source */
+.open{border-radius:36px;padding:clamp(40px,7vw,90px);background:radial-gradient(70% 90% at 85% 0%,rgba(255,77,94,.16),transparent 60%),radial-gradient(60% 80% at 0% 100%,rgba(255,190,90,.10),transparent 60%),var(--card);border:1px solid rgba(255,255,255,.06);overflow:hidden;position:relative}
+.open .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.open ul{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.open li{border-top:1px solid var(--line);padding-top:16px;color:var(--mute);font-size:15px}
+.open li b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+@media (max-width:860px){.open ul{grid-template-columns:1fr}}
+
+footer{padding:70px 0 60px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);margin-top:60px}
+footer p{margin:0 0 10px;max-width:880px}
+footer a{color:var(--mute)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  #load{height:auto}
+  .pin{position:relative;height:100svh}
+  .reveal{opacity:1;transform:none}
+  .hint{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Film Store, back to top">Film Store</a>
+  <nav aria-label="Sections"><a href="#looks">Looks</a><a href="#how">How it works</a><a href="#films">All films</a><a href="#open">Open source</a></nav>
+  <a class="btn primary app-link" href="https://patris-kookoo.github.io/film-store/">Open the app</a>
+</header>
+
+<main id="top">
+<!-- Scene 1: a film goes into the camera -->
+<section id="load" aria-label="Load a film into your camera">
+  <div class="pin">
+    <div class="vf" id="vf" aria-hidden="true"><canvas id="vfCanvas"></canvas><div class="hud"><span>ISO <b id="hudIso">800</b></span><span id="hudFilm">CineStill 800T</span><span>1/60 · f/2</span><span><b>1</b>/36</span></div></div>
+
+    <div class="caps">
+      <div class="cap on" data-a="0" data-b=".1"><h1>Every film.<br>In your camera.</h1><p>1,104 film stocks, from the ones on the shelf today to the ones that stopped being made decades ago.</p></div>
+      <div class="cap" data-a=".1" data-b=".36"><h2>Pick a film.</h2></div>
+      <div class="cap" data-a=".36" data-b=".64"><h2>Load it.</h2></div>
+      <div class="cap" data-a=".64" data-b=".76"><h2>Shoot the roll.</h2></div>
+      <div class="cap" data-a=".9" data-b="1.01"><h2 style="text-shadow:0 2px 30px rgba(0,0,0,.6)">See it through the film.</h2></div>
+    </div>
+    <div class="capsB">
+      <div class="cap" data-a=".1" data-b=".36"><p>Choose from Kodak, Fujifilm, Ilford, Agfa, Konica and 60 more makers.</p></div>
+      <div class="cap" data-a=".36" data-b=".64"><p>Film Store writes the look to your memory card: a Picture Control on a Nikon, a LUT on a Lumix.</p></div>
+      <div class="cap" data-a=".64" data-b=".76"><p>12, 24 or 36 frames. The film stays loaded until the roll is done.</p></div>
+    </div>
+
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="cam" id="cam">
+        <div class="knob rew"></div><div class="knob dial"></div><div class="knob lever" id="lever"></div><div class="knob btn2"></div>
+        <div class="body">
+          <div class="leather"></div>
+          <div class="strap l"></div><div class="strap r"></div>
+          <div class="plate">
+            <div class="eye"></div>
+            <div class="redot"></div>
+            <div class="engrave">Film Store<small>35 · Auto</small></div>
+            <div class="counter"><span id="frameNo">S</span></div>
+          </div>
+          <div class="bay">
+            <div class="chamber"></div>
+            <div class="gate"><i></i></div>
+            <div class="sprocket"></div>
+            <div class="spool" id="spool"></div>
+            <div class="leader" id="leaderEl"><i></i></div>
+          </div>
+          <div class="hcan" id="hcan"></div>
+          <div class="door" id="door">
+            <div class="face front"><div class="leather"></div><div class="memo"><div class="end" id="memo"></div></div><div class="latch"></div></div>
+            <div class="face back"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hint" id="hint">Scroll</div>
+  </div>
+</section>
+
+<!-- Scene 2: the looks -->
+<section id="looks" class="sec">
+  <div class="wrap">
+    <p class="eyebrow reveal">Film looks</p>
+    <h2 class="reveal">One photo.<br>Every film.</h2>
+    <p class="lede reveal">Pick a film and watch the picture change. Every look on this page is the same file your camera loads, running live in your browser.</p>
+    <div class="viewer reveal">
+      <div class="frame" id="frame">
+        <canvas id="view" aria-label="Sample photo shown through the selected film"></canvas>
+        <span class="tag a">Original</span><span class="tag b" id="tagB">Portra 400</span>
+        <div class="handle" id="handle" role="slider" aria-label="Compare with the original" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"></div>
+      </div>
+      <div class="vbar">
+        <div class="chips" id="scenes" role="group" aria-label="Sample photo">
+          <button aria-pressed="true" data-scene="street">Street</button><button aria-pressed="false" data-scene="alley">Alley</button><button aria-pressed="false" data-scene="night">Night</button><button aria-pressed="false" data-scene="coast">Coast</button>
+        </div>
+        <div class="grow"></div>
+        <div class="chips"><button id="compare" aria-pressed="false">Compare with original</button></div>
+      </div>
+      <div class="meta">
+        <div><div class="sub" id="mSub">Kodak · Colour negative</div><h3 id="mName">Portra 400</h3><p id="mLook"></p></div>
+        <div class="specs"><div><b id="mIso">400</b>ISO</div><div><b id="mGrain">2</b>Grain</div><div><b id="mStatus">On sale</b>Status</div></div>
+      </div>
+      <div class="strip" id="strip" role="group" aria-label="Choose a film"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><b id="sTotal">1,104</b><span>film stocks in the catalogue</span></div>
+      <div class="stat"><b id="sGone">780</b><span>no longer made, still yours to shoot</span></div>
+      <div class="stat"><b>9</b><span>films in a Nikon at once</span></div>
+      <div class="stat"><b>0</b><span>accounts, ads or subscriptions</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section id="how" class="sec" style="padding-top:40px">
+  <div class="wrap">
+    <p class="eyebrow reveal">How it works</p>
+    <h2 class="reveal">From the shelf<br>to the shutter.</h2>
+    <div class="cards">
+      <article class="card reveal" style="--glow:rgba(255,170,80,.18)">
+        <span class="n">01</span><h3>Fill your camera bag.</h3><p>Choose up to nine films for each camera. Save a bag for travel, one for portraits, one for the night.</p>
+        <div class="art"><div class="bag" id="bag"></div></div>
+      </article>
+      <article class="card reveal" style="--glow:rgba(110,160,255,.16)">
+        <span class="n">02</span><h3>Write it to the card.</h3><p>In Chrome and Edge, Film Store writes straight to your memory card. Anything already there is backed up first.</p>
+        <div class="art" style="min-height:200px"><div class="sd"><b>SD · 64 GB</b></div>
+          <div class="tree">NIKON/<br>&nbsp;└ CUSTOMPC/<br>&nbsp;&nbsp;&nbsp;├ <em>PICCON01.NP3</em><br>&nbsp;&nbsp;&nbsp;├ <em>PICCON02.NP3</em><br>&nbsp;&nbsp;&nbsp;└ …</div></div>
+      </article>
+      <article class="card reveal" style="--glow:rgba(255,77,94,.18)">
+        <span class="n">03</span><h3>Shoot the roll.</h3><p>Load one film for 12, 24 or 36 frames. Film Store counts them from the card and keeps the film loaded until you finish.</p>
+        <div class="art"><div class="readout" id="readout">24<small>/36</small></div><div class="frames" id="frames"></div></div>
+      </article>
+    </div>
+    <div class="cams reveal">
+      <div class="cam2"><b>Nikon Z</b><p>Each film becomes a Picture Control. Nine fit in the camera: <code>NIKON/CUSTOMPC</code>.</p></div>
+      <div class="cam2"><b>Lumix</b><p>Each film becomes a LUT for the camera's LUT Library, on the S9, S5II, GH7, G9II and more.</p></div>
+      <div class="cam2"><b>Any camera</b><p>Download any film as a <code>.cube</code> LUT and apply it in your editor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- All films -->
+<section id="films" class="sec" style="padding-top:60px">
+  <div class="wrap">
+    <div class="cat-head">
+      <div><p class="eyebrow reveal">The catalogue</p><h2 class="reveal">All the films.</h2></div>
+      <p class="lede reveal" style="max-width:440px;margin:0">Hover a film to see it on the sample photo. Open one to load it in the app.</p>
+    </div>
+    <div class="filters">
+      <div class="chips" id="kinds" role="group" aria-label="Type of film">
+        <button aria-pressed="true" data-kind="all">All</button><button aria-pressed="false" data-kind="neg">Colour</button><button aria-pressed="false" data-kind="slide">Slide</button><button aria-pressed="false" data-kind="bw">Black &amp; white</button><button aria-pressed="false" data-kind="special">Cinema &amp; special</button>
+      </div>
+      <div class="chips" id="stat" role="group" aria-label="Availability">
+        <button aria-pressed="true" data-st="all">Any</button><button aria-pressed="false" data-st="current">On sale</button><button aria-pressed="false" data-st="discontinued">Discontinued</button>
+      </div>
+      <input class="search" id="q" type="search" placeholder="Search films or makers" aria-label="Search films or makers">
+    </div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn" id="more">Show more films</button></div>
+  </div>
+</section>
+
+<!-- Open source -->
+<section id="open" class="sec" style="padding-top:40px">
+  <div class="wrap">
+    <div class="open reveal">
+      <p class="eyebrow">Open source</p>
+      <h2>Free. Open source.<br>No account.</h2>
+      <p class="lede">Film Store runs entirely in your browser. Your bags, rolls and files stay on your device. The code and every recipe are public, so anyone can check a look, tune it, or add a film.</p>
+      <div class="row">
+        <a class="btn primary app-link" href="https://patris-kookoo.github.io/film-store/">Open the app</a>
+        <a class="btn" href="https://github.com/patris-kookoo/film-store">Source code</a>
+        <a class="btn" href="https://github.com/patris-kookoo/film-store/issues/new?template=film-request.md">Request a film</a>
+      </div>
+      <ul>
+        <li><b>Works offline</b>One page, no server. Save it and it keeps working.</li>
+        <li><b>Nothing to sign up for</b>No account, no tracking, no subscription.</li>
+        <li><b>Recipes you can read</b>Every setting of every film is in the open.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Film Store recreates the look of film stocks with camera settings and LUTs. The looks are interpretations, not measurements, and are best tuned by eye. Film and brand names are trademarks of their owners and are used only to say which film a look is inspired by. Film Store is not affiliated with or endorsed by any film or camera maker.</p>
+    <p id="credits">Sample photos from Wikimedia Commons, shown with film looks applied:</p>
+  </div>
+</footer>
+
+<script src="../lut.js"></script>
+<script>
+(() => {
+'use strict';
+const APP = 'https://patris-kookoo.github.io/film-store/';
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = s => document.querySelector(s);
+const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const KIND = { neg: 'Colour negative', slide: 'Slide', bw: 'Black & white', special: 'Cinema & special', recipe: 'Nikon look' };
+const PROC = { neg: 'C-41', slide: 'E-6', bw: 'B&W', special: 'Special', recipe: 'Look' };
+const SCENES = ['street', 'alley', 'night', 'coast'];
+const FEATURED = ['kodak-portra-400', 'cinestill-cinestill-800t', 'kodak-ektar-100', 'fujifilm-velvia-50', 'kodak-gold-200', 'kodak-kodachrome-64',
+  'fujifilm-pro-400h', 'kodak-tri-x-400', 'ilford-hp5-plus-400', 'fujifilm-superia-x-tra-400', 'kodak-ektachrome-e100', 'kodak-vision3-500t',
+  'agfa-agfa-vista-200', 'lomography-lomochrome-purple', 'fujifilm-natura-1600', 'ilford-delta-3200', 'kodak-ultramax-400', 'fujifilm-neopan-100-acros-ii'];
+const HERO = 'cinestill-cinestill-800t';
+const BRANDS = ['Kodak', 'Fujifilm', 'Ilford', 'CineStill', 'Lomography', 'Harman', 'Kentmere', 'Foma', 'Rollei', 'Adox', 'Agfa', 'Konica', 'Polaroid'];
+
+let FILMS = [], BY = {};
+
+/* ---------- colour of a film can: a base per kind, turned a little per film, then run through the film's own look ---------- */
+function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619) } return h >>> 0 }
+function hsl(h, s, l) { const k = n => (n + h / 30) % 12, a = s * Math.min(l, 1 - l), f = n => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1)); return [f(0), f(8), f(4)] }
+function toHsl(r, g, b) { const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn; if (!d) return [0, 0, l]; const s = d / (1 - Math.abs(2 * l - 1)); let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return [(h * 60 + 360) % 360, s, l] }
+const BASE = { neg: [28, .78, .5], slide: [212, .7, .42], special: [330, .6, .42], recipe: [160, .5, .4] };
+const parsed = {};
+const P = f => parsed[f.id] || (parsed[f.id] = LUT.parse(f));
+function canColour(f) {
+  const h = hash(f.id), j = (h % 1000) / 1000 - .5;
+  if (f.kind === 'bw') {
+    const dark = f.iso >= 800 || (h % 5 === 0);
+    const l = dark ? .14 + (h % 7) * .012 : .82 + (h % 6) * .02;
+    const g = Math.round(l * 255), tint = dark ? 0 : 4;
+    return { c: `rgb(${g},${g - tint},${g - tint * 2})`, t: dark ? '#f1efe8' : '#111' };
+  }
+  const [bh, bs, bl] = BASE[f.kind] || BASE.neg;
+  let [r, g, b] = hsl((bh + j * 44 + 360) % 360, bs, bl + ((h >> 10) % 9 - 4) * .025);
+  if (LUT.hasLut(f)) [r, g, b] = LUT.shade(P(f), r, g, b);
+  let [H, S, L] = toHsl(r, g, b); S = clamp(S * 1.15, .35, .92); L = clamp(L, .3, .62);
+  [r, g, b] = hsl(H, S, L);
+  const lum = .2126 * r + .7152 * g + .0722 * b;
+  return { c: `rgb(${r * 255 | 0},${g * 255 | 0},${b * 255 | 0})`, t: lum > .46 ? '#120c06' : '#fbf7ee' };
+}
+function shortName(f) {
+  const n = f.name.replace(new RegExp('\\s' + f.iso + '\\b'), '').replace(/\s{2,}/g, ' ').trim();
+  return n || f.name;
+}
+function canHTML(f) {
+  const { c, t } = canColour(f), isoLabel = /\d+[TD]\b/.test(f.name) ? f.name.match(/\d+[TD]\b/)[0] : String(f.iso || '');
+  const nm = isoLabel && f.name.includes(isoLabel) && isoLabel !== String(f.iso) ? f.name.replace(isoLabel, '').trim() || f.name : shortName(f);
+  const esc = s => s.replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]);
+  return `<div class="can ${f.kind}" style="--c:${c};--t:${t}"><div class="tongue"></div><div class="nub"></div><div class="cap top"></div>` +
+    `<div class="shell"><div class="band"></div><div class="lbl"><span class="k">${PROC[f.kind] || ''} · ${esc(f.status === 'current' ? '35mm' : 'Archive')}</span>` +
+    `<b class="iso${isoLabel.length > 4 ? ' long' : ''}">${esc(isoLabel)}</b><span class="nm">${esc(nm)}</span><span class="br">${esc(f.brand)}</span></div><i class="dx"></i></div>` +
+    `<div class="lip"></div><div class="cap bot"></div></div>`;
+}
+
+/* ---------- LUT tables (CPU) ---------- */
+const tables = {};
+function table(f) {
+  if (tables[f.id]) return tables[f.id];
+  const N = LUT.SIZE, n = N - 1, T = new Float32Array(N * N * N * 3), L = P(f); let i = 0;
+  for (let b = 0; b < N; b++) for (let g = 0; g < N; g++) for (let r = 0; r < N; r++) { const o = LUT.shade(L, r / n, g / n, b / n); T[i++] = o[0]; T[i++] = o[1]; T[i++] = o[2] }
+  return tables[f.id] = T;
+}
+function rgba8(f) {
+  const T = table(f), out = new Uint8Array(T.length / 3 * 4);
+  for (let i = 0, j = 0; i < T.length; i += 3, j += 4) { out[j] = T[i] * 255 + .5; out[j + 1] = T[i + 1] * 255 + .5; out[j + 2] = T[i + 2] * 255 + .5; out[j + 3] = 255 }
+  return out;
+}
+function applyCPU(src, dst, f) {  // ImageData -> ImageData, trilinear
+  const T = table(f), N = LUT.SIZE, n = N - 1, s = src.data, d = dst.data;
+  for (let p = 0; p < s.length; p += 4) {
+    const x = s[p] / 255 * n, y = s[p + 1] / 255 * n, z = s[p + 2] / 255 * n;
+    const x0 = x | 0, y0 = y | 0, z0 = z | 0, x1 = Math.min(x0 + 1, n), y1 = Math.min(y0 + 1, n), z1 = Math.min(z0 + 1, n), fx = x - x0, fy = y - y0, fz = z - z0;
+    for (let c = 0; c < 3; c++) {
+      const g = (xx, yy, zz) => T[((zz * N + yy) * N + xx) * 3 + c];
+      const c00 = g(x0, y0, z0) * (1 - fx) + g(x1, y0, z0) * fx, c10 = g(x0, y1, z0) * (1 - fx) + g(x1, y1, z0) * fx;
+      const c01 = g(x0, y0, z1) * (1 - fx) + g(x1, y0, z1) * fx, c11 = g(x0, y1, z1) * (1 - fx) + g(x1, y1, z1) * fx;
+      d[p + c] = ((c00 * (1 - fy) + c10 * fy) * (1 - fz) + (c01 * (1 - fy) + c11 * fy) * fz) * 255;
+    }
+    d[p + 3] = 255;
+  }
+  return dst;
+}
+
+/* ---------- images ---------- */
+const imgs = {};
+function loadImg(k) { return imgs[k] || (imgs[k] = new Promise((ok, no) => { const i = new Image(); i.decoding = 'async'; i.onload = () => ok(i); i.onerror = no; i.src = 'img/' + k + '.jpg' })) }
+const smalls = {};
+async function small(k, w = 360, h = 240) {  // a 3:2 crop as ImageData, for thumbnails
+  if (smalls[k]) return smalls[k];
+  const im = await loadImg(k), c = document.createElement('canvas'); c.width = w; c.height = h;
+  const x = c.getContext('2d', { willReadFrequently: true }), s = Math.max(w / im.width, h / im.height);
+  x.drawImage(im, (w - im.width * s) / 2, (h - im.height * s) / 2, im.width * s, im.height * s);
+  return smalls[k] = x.getImageData(0, 0, w, h);
+}
+
+/* ---------- WebGL viewer: photo + two LUTs, a soft sweep from one film to the next ---------- */
+function Viewer(canvas) {
+  const gl = canvas.getContext('webgl2', { antialias: false, premultipliedAlpha: false });
+  if (!gl) return null;
+  const vs = `#version 300 es
+  in vec2 p; out vec2 v; void main(){ v = p * .5 + .5; gl_Position = vec4(p, 0., 1.); }`;
+  const fs = `#version 300 es
+  precision highp float; precision highp sampler3D;
+  in vec2 v; out vec4 o;
+  uniform sampler2D img; uniform sampler3D la, lb;
+  uniform float t, split, ga, gb, time, cover; uniform vec2 scale;
+  float rnd(vec2 q){ return fract(sin(dot(q, vec2(12.9898, 78.233))) * 43758.5453); }
+  vec3 look(sampler3D l, vec3 c){ return texture(l, c * (32. / 33.) + .5 / 33.).rgb; }
+  void main(){
+    vec2 uv = (v - .5) * scale + .5; uv.y = 1. - uv.y;
+    vec3 c = texture(img, uv).rgb;
+    float edge = v.x * .82 + (1. - v.y) * .18;
+    float w = t * 1.5 - .25;
+    float m = 1. - smoothstep(w - .25, w + .25, edge);
+    vec3 col = mix(look(la, c), look(lb, c), m);
+    float glow = exp(-pow((edge - w) / .07, 2.)) * step(.001, t) * step(t, .999);
+    col += glow * vec3(1., .55, .22) * .22;
+    float g = (rnd(v * 1000. + time) - .5) * mix(ga, gb, m) * .09;
+    col += g;
+    if (v.x < split) col = c;
+    o = vec4(col, 1.);
+  }`;
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(s); return s };
+  const pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(pr); gl.useProgram(pr);
+  const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  const U = n => gl.getUniformLocation(pr, n);
+  const u = { img: U('img'), la: U('la'), lb: U('lb'), t: U('t'), split: U('split'), ga: U('ga'), gb: U('gb'), time: U('time'), scale: U('scale') };
+  gl.uniform1i(u.img, 0); gl.uniform1i(u.la, 1); gl.uniform1i(u.lb, 2);
+  const tex2 = gl.createTexture(), luts = [gl.createTexture(), gl.createTexture()];
+  let a = 0, imgW = 3, imgH = 2, state = { t: 0, split: 0, ga: 0, gb: 0 }, anim = null;
+  function setImg(im) {
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex2);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    imgW = im.naturalWidth || im.width; imgH = im.naturalHeight || im.height; draw();
+  }
+  function upload(slot, f) {
+    gl.activeTexture(slot ? gl.TEXTURE2 : gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_3D, luts[(a + slot) % 2]);
+    gl.texImage3D(gl.TEXTURE_3D, 0, gl.RGBA8, 33, 33, 33, 0, gl.RGBA, gl.UNSIGNED_BYTE, rgba8(f));
+    for (const p of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_3D, p, gl.LINEAR);
+    for (const p of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T, gl.TEXTURE_WRAP_R]) gl.texParameteri(gl.TEXTURE_3D, p, gl.CLAMP_TO_EDGE);
+  }
+  function bindBoth() {
+    gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_3D, luts[a]);
+    gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_3D, luts[1 - a]);
+  }
+  function size() {
+    const r = canvas.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+    canvas.width = Math.min(2400, Math.round(r.width * d)); canvas.height = Math.min(1600, Math.round(r.height * d));
+    gl.viewport(0, 0, canvas.width, canvas.height); draw();
+  }
+  function draw() {
+    const va = canvas.width / canvas.height, ia = imgW / imgH;
+    gl.uniform2f(u.scale, va > ia ? 1 : va / ia, va > ia ? ia / va : 1);
+    gl.uniform1f(u.t, state.t); gl.uniform1f(u.split, state.split); gl.uniform1f(u.ga, state.ga); gl.uniform1f(u.gb, state.gb);
+    gl.uniform1f(u.time, (performance.now() / 1000) % 100);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  const grain = f => (f.camera && f.camera.grain_intensity || 0) / 6;
+  return {
+    setImg, size, draw,
+    first(f) { upload(0, f); state.ga = state.gb = grain(f); state.t = 0; bindBoth(); draw() },
+    go(f, ms = 1100) {
+      if (anim) { cancelAnimationFrame(anim.raf); a = 1 - a; state.ga = state.gb }
+      upload(1, f); bindBoth(); state.gb = grain(f);
+      const t0 = performance.now();
+      const step = now => {
+        const k = clamp((now - t0) / (REDUCED ? 1 : ms)); state.t = ease(k); draw();
+        if (k < 1) anim.raf = requestAnimationFrame(step);
+        else { a = 1 - a; state.t = 0; state.ga = state.gb; bindBoth(); draw(); anim = null }
+      };
+      anim = { raf: requestAnimationFrame(step) };
+    },
+    split(x) { state.split = x; draw() },
+  };
+}
+
+/* ---------- scene 1 ---------- */
+function setupHero() {
+  const f = BY[HERO], scene = $('#load'), stage = $('#stage'), cam = $('#cam'), door = $('#door'), hcan = $('#hcan'), leader = $('#leaderEl'),
+    spool = $('#spool'), memo = $('#memo'), frameNo = $('#frameNo'), vf = $('#vf'), lever = $('#lever'), hint = $('#hint');
+  hcan.innerHTML = canHTML(f);
+  const { c, t } = canColour(f);
+  memo.style.background = c; memo.style.color = t;
+  memo.innerHTML = `<small>${PROC[f.kind]} · 36 exp</small><b>800T</b><small>${f.brand}</small>`;
+  $('#hudFilm').textContent = f.brand + ' ' + f.name.replace(f.brand, '').trim(); $('#hudIso').textContent = f.iso;
+  // the viewfinder photo, with the film's look baked in
+  (async () => {
+    const im = await loadImg('night'), cv = $('#vfCanvas'), W = 1400, H = Math.round(W * im.height / im.width);
+    cv.width = W; cv.height = H; const x = cv.getContext('2d'); x.drawImage(im, 0, 0, W, H);
+    const d = x.getImageData(0, 0, W, H); x.putImageData(applyCPU(d, d, f), 0, 0);
+    cv.style.objectFit = 'cover';
+  })();
+  const caps = [...document.querySelectorAll('.cap')];
+  let fit = 1, last = -1;
+  const resize = () => { fit = Math.min(innerWidth * .9 / 760, innerHeight * .46 / 460, 1.2); last = -1; frame() };
+  const seg = (p, a, b) => clamp((p - a) / (b - a));
+  function frame() {
+    const r = scene.getBoundingClientRect(), span = scene.offsetHeight - innerHeight;
+    const p = REDUCED ? .7 : clamp(-r.top / span);
+    if (Math.abs(p - last) < 1e-4) return; last = p;
+    const open = ease(seg(p, .1, .2)) - ease(seg(p, .56, .64));
+    door.style.transform = `perspective(2400px) rotateY(${-104 * open}deg)`;
+    const fly = ease(seg(p, .18, .38));
+    hcan.style.transform = `translate(${(1 - fly) * 170}px,${(1 - fly) * -600}px) rotate(${(1 - fly) * 38}deg) scale(${1 + (1 - fly) * .5})`;
+    hcan.style.opacity = p < .12 ? 0 : 1;
+    hcan.style.zIndex = p < .5 ? 7 : 5;
+    const lead = ease(seg(p, .38, .52));
+    leader.style.width = lead * 470 + 'px';
+    spool.classList.toggle('turn', lead > 0 && lead < 1);
+    lever.style.transform = `rotate(${-28 * Math.sin(Math.PI * seg(p, .64, .7))}deg)`;
+    memo.style.opacity = seg(p, .6, .64);
+    const n = p < .65 ? 'S' : '1'; if (frameNo.textContent !== n) frameNo.textContent = n;
+    const z = ease(seg(p, .74, .95));
+    const lift = (1 - ease(seg(p, 0, .1))) * 26;
+    const c = ease(seg(p, .72, .84));
+    cam.style.transform = `translate(${(380 - 150) * c}px,${(230 - 95) * c + lift}px) scale(${1 + 22 * z * z * z})`;
+    stage.style.transform = `translateY(${innerHeight * .09 * (1 - z)}px) scale(${fit})`;
+    stage.style.opacity = 1 - seg(p, .88, .94);
+    vf.style.opacity = seg(p, .84, .94);
+    hint.style.opacity = 1 - seg(p, 0, .04);
+    for (const el of caps) el.classList.toggle('on', p >= +el.dataset.a && p < +el.dataset.b);
+  }
+  addEventListener('resize', resize); addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
+  resize();
+}
+
+/* ---------- scene 2: viewer ---------- */
+async function setupViewer() {
+  const canvas = $('#view'), frameEl = $('#frame'), strip = $('#strip');
+  let scene = 'street', current = BY[FEATURED[0]], auto = true, timer;
+  const v = Viewer(canvas);
+  let fallback = null;
+  if (!v) { fallback = canvas.getContext('2d') }
+  const feats = FEATURED.map(id => BY[id]).filter(f => f && LUT.hasLut(f));
+  strip.innerHTML = feats.map(f => `<button class="pick" data-id="${f.id}" aria-pressed="false">${canHTML(f)}<span class="nmx">${f.name}</span></button>`).join('');
+  function info(f) {
+    $('#mName').textContent = f.name; $('#tagB').textContent = f.name;
+    $('#mSub').textContent = f.brand + ' · ' + (KIND[f.kind] || '');
+    $('#mLook').textContent = f.look || '';
+    $('#mIso').textContent = f.iso || '—'; $('#mGrain').textContent = (f.camera && f.camera.grain_intensity) ?? '—';
+    $('#mStatus').textContent = f.status === 'current' ? 'On sale' : 'Discontinued';
+    for (const b of strip.children) b.setAttribute('aria-pressed', b.dataset.id === f.id);
+  }
+  async function cpuDraw() {
+    const im = await loadImg(scene), r = canvas.getBoundingClientRect(), W = Math.min(1400, Math.round(r.width * (devicePixelRatio || 1))), H = Math.round(W * 2 / 3);
+    canvas.width = W; canvas.height = H; const s = Math.max(W / im.width, H / im.height);
+    fallback.drawImage(im, (W - im.width * s) / 2, (H - im.height * s) / 2, im.width * s, im.height * s);
+    const d = fallback.getImageData(0, 0, W, H); fallback.putImageData(applyCPU(d, d, current), 0, 0);
+  }
+  function choose(f, user) {
+    if (user) { auto = false; clearInterval(timer) }
+    if (f === current && !user) return;
+    current = f; info(f);
+    if (v) v.go(f); else cpuDraw();
+    const btn = strip.querySelector(`[data-id="${f.id}"]`);
+    if (btn && user !== 'scroll') { const sr = strip.getBoundingClientRect(), br = btn.getBoundingClientRect(); strip.scrollBy({ left: br.left - sr.left - sr.width / 2 + br.width / 2, behavior: REDUCED ? 'auto' : 'smooth' }) }
+  }
+  strip.addEventListener('click', e => { const b = e.target.closest('.pick'); if (b) choose(BY[b.dataset.id], true) });
+  $('#scenes').addEventListener('click', async e => {
+    const b = e.target.closest('button'); if (!b) return;
+    scene = b.dataset.scene; for (const x of $('#scenes').children) x.setAttribute('aria-pressed', x === b);
+    const im = await loadImg(scene);
+    canvas.animate([{ opacity: 1 }, { opacity: .2 }, { opacity: 1 }], { duration: REDUCED ? 1 : 420 });
+    setTimeout(() => { if (v) v.setImg(im); else cpuDraw() }, REDUCED ? 0 : 200);
+  });
+  // compare with the original
+  let splitOn = false, sx = .5;
+  const setSplit = x => { sx = clamp(x, .02, .98); $('#handle').style.left = sx * 100 + '%'; $('#handle').setAttribute('aria-valuenow', Math.round(sx * 100)); if (v) v.split(splitOn ? sx : 0) };
+  $('#compare').addEventListener('click', e => {
+    splitOn = !splitOn; e.currentTarget.setAttribute('aria-pressed', splitOn); frameEl.classList.toggle('split', splitOn); auto = false; clearInterval(timer);
+    if (!v) { alertLess(); return } setSplit(.5);
+  });
+  function alertLess() { $('#compare').textContent = 'Compare needs WebGL 2' }
+  const h = $('#handle');
+  h.addEventListener('pointerdown', e => { h.setPointerCapture(e.pointerId); const mv = ev => { const r = frameEl.getBoundingClientRect(); setSplit((ev.clientX - r.left) / r.width) }; h.onpointermove = mv; h.onpointerup = () => { h.onpointermove = null } });
+  h.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') setSplit(sx - .05); if (e.key === 'ArrowRight') setSplit(sx + .05) });
+  info(current);
+  const im = await loadImg(scene);
+  if (v) { v.setImg(im); v.first(current); v.size(); new ResizeObserver(() => v.size()).observe(canvas) }
+  else await cpuDraw();
+  // walk through the films on its own until someone picks one, and only while it is on screen
+  let visible = false;
+  new IntersectionObserver(es => { visible = es[0].isIntersecting }, { threshold: .4 }).observe(frameEl);
+  if (!REDUCED) timer = setInterval(() => { if (!auto || !visible) return; const i = feats.indexOf(current); choose(feats[(i + 1) % feats.length], false) }, 3600);
+  // grain moves a little, like it does in a viewfinder
+  if (v && !REDUCED) { let lastT = 0; const tick = now => { if (visible && now - lastT > 80) { v.draw(); lastT = now } requestAnimationFrame(tick) }; requestAnimationFrame(tick) }
+}
+
+/* ---------- how it works ---------- */
+function setupHow() {
+  const ids = ['kodak-portra-400', 'kodak-gold-200', 'fujifilm-velvia-50', 'kodak-tri-x-400', 'cinestill-cinestill-800t', 'kodak-ektar-100', 'ilford-hp5-plus-400', 'fujifilm-pro-400h', 'kodak-kodachrome-64'];
+  $('#bag').innerHTML = ids.filter(id => BY[id]).map((id, i) => `<div class="slot">${canHTML(BY[id])}<span>C${i + 1}</span></div>`).join('');
+  const fr = $('#frames'); fr.innerHTML = Array.from({ length: 36 }, (_, i) => `<i class="${i < 24 ? 'on' : ''}"></i>`).join('');
+  // the roll counter moves when the card comes into view
+  const ro = $('#readout');
+  new IntersectionObserver(es => { if (!es[0].isIntersecting || REDUCED) return; let k = 0; const it = setInterval(() => { k++; ro.firstChild.textContent = k; fr.children[k - 1] && fr.children[k - 1].classList.add('on'); if (k >= 24) clearInterval(it) }, 45); [...fr.children].forEach(i => i.classList.remove('on')) }, { threshold: .6 }).observe(ro);
+}
+
+/* ---------- catalogue ---------- */
+function setupCatalogue() {
+  const grid = $('#grid'), more = $('#more'), q = $('#q'), count = $('#count');
+  let kind = 'all', st = 'all', shown = 48, list = [];
+  function filter() {
+    const s = q.value.trim().toLowerCase();
+    list = FILMS.filter(f => (kind === 'all' || f.kind === kind || (kind === 'special' && f.kind === 'recipe')) && (st === 'all' || f.status === st) && (!s || (f.brand + ' ' + f.name).toLowerCase().includes(s)));
+    const rank = f => { const i = FEATURED.indexOf(f.id); if (i >= 0) return i; const j = BRANDS.indexOf(f.brand); return 100 + (j < 0 ? 50 : j) + (f.status === 'current' ? 0 : 100) };
+    list.sort((a, b) => rank(a) - rank(b) || a.brand.localeCompare(b.brand) || (a.iso || 0) - (b.iso || 0));
+    render();
+  }
+  function render() {
+    const part = list.slice(0, shown);
+    grid.innerHTML = part.map(f => `<a class="film" href="${APP}#/films/${f.id}" data-id="${f.id}">${canHTML(f)}<span class="t">${f.name}</span><span class="s">${f.brand} · ${f.iso || '—'}${f.status !== 'current' ? ' · <span class="gone">Archive</span>' : ''}</span></a>`).join('');
+    count.textContent = list.length.toLocaleString('en') + (list.length === 1 ? ' film' : ' films');
+    more.style.display = shown < list.length ? '' : 'none';
+    more.textContent = `Show more films (${(list.length - shown).toLocaleString('en')} left)`;
+  }
+  const group = (el, key, set) => el.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; for (const x of el.children) x.setAttribute('aria-pressed', x === b); set(b.dataset[key]); shown = 48; filter() });
+  group($('#kinds'), 'kind', v => kind = v); group($('#stat'), 'st', v => st = v);
+  q.addEventListener('input', () => { shown = 48; filter() });
+  more.addEventListener('click', () => { shown += 96; render() });
+  filter();
+  // hover: the film on the sample photo, floating above the can
+  const peek = document.createElement('div'); peek.className = 'peek'; peek.innerHTML = '<canvas width="360" height="240"></canvas><div></div>'; document.body.append(peek);
+  const pc = peek.querySelector('canvas').getContext('2d'), pt = peek.lastChild, cache = {};
+  let cur = null;
+  if (matchMedia('(hover: hover)').matches) {
+    grid.addEventListener('pointerover', async e => {
+      const a = e.target.closest('.film'); if (!a || a === cur) return; cur = a;
+      const f = BY[a.dataset.id], r = a.querySelector('.can').getBoundingClientRect();
+      peek.style.left = clamp(r.left + r.width / 2 - 130, 10, innerWidth - 270) + 'px';
+      peek.style.top = Math.max(10, r.top - 220) + 'px';
+      pt.innerHTML = `<b>${f.name}</b>${f.look || ''}`;
+      const sm = await small('street');
+      if (cur !== a) return;
+      if (!LUT.hasLut(f)) { pc.putImageData(sm, 0, 0); pt.innerHTML += '<br><i>A Nikon-only look: no LUT preview.</i>' }
+      else { const d = cache[f.id] || (cache[f.id] = applyCPU(sm, new ImageData(360, 240), f)); pc.putImageData(d, 0, 0) }
+      peek.classList.add('on');
+    });
+    grid.addEventListener('pointerout', e => { const a = e.target.closest('.film'); if (a && !a.contains(e.relatedTarget)) { cur = null; peek.classList.remove('on') } });
+    addEventListener('scroll', () => { cur = null; peek.classList.remove('on') }, { passive: true });
+  }
+}
+
+/* ---------- reveal on scroll, credits ---------- */
+function setupReveal() {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } }), { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+async function credits() {
+  try {
+    const c = await (await fetch('img/credits.json')).json(), p = $('#credits');
+    p.innerHTML += ' ' + Object.values(c).map(x => `<a href="${x.page}">${x.title.replace(/\.(jpe?g|png)$/i, '')}</a> by ${x.artist}, <a href="${x.license_url}">${x.license}</a>`).join('; ') + '.';
+  } catch (e) { }
+}
+
+async function main() {
+  setupReveal(); credits();
+  FILMS = await (await fetch('../films.json')).json();
+  FILMS.forEach(f => BY[f.id] = f);
+  $('#sTotal').textContent = FILMS.length.toLocaleString('en');
+  $('#sGone').textContent = FILMS.filter(f => f.status !== 'current').length.toLocaleString('en');
+  setupHero(); setupHow(); setupCatalogue(); setupViewer();
+}
+main();
+})();
+</script>
+</body>
+</html>
