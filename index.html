@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme:light)">
-<meta name="theme-color" content="#121212" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="color-scheme" content="dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <title>Film Store</title>
@@ -45,25 +45,30 @@ input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);
 .chips i{flex:none;width:1px;height:20px;background:var(--line);margin:0 4px}
 .chip.clear{border-color:transparent;background:none;color:var(--accent);font-weight:600}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.box{position:relative;display:flex;flex-direction:column;aspect-ratio:4/5;font-size:15px;background:var(--bg);color:var(--fg);border-radius:.3em;overflow:hidden;box-shadow:inset -.6em 0 0 rgba(0,0,0,.13),inset 0 0 0 1px rgba(0,0,0,.18),0 .6em 1.1em -.4em rgba(0,0,0,.4)}
-.box::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,.2),transparent 35%,transparent 70%,rgba(0,0,0,.1));pointer-events:none}
-.box .bm{padding:.75em 1.3em 0 .8em;font:800 1.35em/1 "Helvetica Neue",Arial,sans-serif;color:var(--mk);letter-spacing:-.01em}
-.box .band{margin:auto 0;background:var(--ac);color:var(--acfg);padding:.6em 1.3em .6em .8em;font-weight:700;line-height:1.15}
-.box .band.long{font-size:.85em}
-.box .ft{display:flex;align-items:flex-end;justify-content:space-between;gap:.4em;padding:0 1.3em .7em .8em}
-.box .ft b{font:800 1.9em/.9 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em}
-.box .ft span{font-size:.68em;text-transform:uppercase;letter-spacing:.08em;opacity:.85;text-align:right;line-height:1.3}
-.box[data-brand="Kodak"] .bm{font-style:italic;font-weight:900}
-.box[data-brand="Fujifilm"] .bm{text-transform:uppercase;font-weight:900;font-size:1.2em;letter-spacing:.01em}
-.box[data-brand="Ilford"] .bm,.box[data-brand="ORWO"] .bm,.box[data-brand="Foma"] .bm{text-transform:uppercase;letter-spacing:.16em;font-size:1.1em}
-.box[data-brand="CineStill"] .bm{text-transform:uppercase;font-weight:500;letter-spacing:.14em;font-size:1.05em}
-.box[data-brand="Lomography"] .bm{text-transform:lowercase;font-size:1.2em}
-.box[data-brand="Polaroid"] .band{border-top:.45em solid;border-image:linear-gradient(90deg,#e94b35,#f29c1f,#f7d038,#3aa655,#2a7fc9) 1}
-.box[data-brand="3M"] .bm{font-size:2em;font-weight:900}
-.box[data-brand="Fuji X Weekly"] .bm{font:italic 700 1.1em/1 Georgia,serif}
+.box{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:4/5;font-size:15px;color:inherit}
+.box .can{--c:#c77b2c;--t:#140d06;position:relative;display:block;width:10em;height:17.6em;flex:none;font-size:.7em;margin-right:.9em}
+.box .can>span,.box .can i{position:absolute;display:block}
+.c-nub{left:3.5em;top:0;width:3em;height:1.5em;border-radius:.35em .35em .1em .1em;background:linear-gradient(90deg,#0c0c0c,#4d4d4b 30%,#8a8a87 42%,#2b2b2a 62%,#050505)}
+.c-cap{left:-.35em;right:-.35em;height:1.55em;border-radius:.55em/.45em;background:linear-gradient(90deg,#050505,#2c2c2b 14%,#6b6b69 30%,#262625 48%,#101010 75%,#030303)}
+.c-cap.top{top:1.25em}.c-cap.bot{bottom:0}
+.c-shell{left:0;right:0;top:2.6em;bottom:1.35em;background:var(--c);overflow:hidden;color:var(--t)}
+.c-shell::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.18) 9%,rgba(255,255,255,.1) 20%,rgba(255,255,255,.42) 27%,rgba(255,255,255,.05) 36%,rgba(0,0,0,0) 55%,rgba(0,0,0,.2) 78%,rgba(0,0,0,.68) 100%);pointer-events:none}
+.c-band{position:absolute;left:0;right:0;top:0;height:.55em;background:rgba(255,255,255,.22)}
+.c-lbl{position:absolute;inset:.9em .8em .6em 1.05em;display:flex;flex-direction:column;text-align:left}
+.c-k{font:600 .78em/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.c-iso{font:600 4.1em/.86 var(--cond);letter-spacing:-.035em;margin-top:.12em}.c-iso.long{font-size:3.1em}
+.c-nm{font:600 1.18em/1.02 var(--sans);letter-spacing:-.01em;margin-top:.35em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.c-br{font:600 .74em/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;margin-top:auto;opacity:.75}
+.c-dx{position:absolute;left:0;right:0;bottom:0;height:1.05em;background:repeating-linear-gradient(90deg,#111 0 .7em,#e9e4d6 .7em 1.25em,#111 1.25em 1.6em,#d8d2c2 1.6em 2.4em);opacity:.85}
+.box .c-tongue{right:-2.6em;top:5.2em;width:2.95em;height:8.2em;z-index:-1;background:linear-gradient(90deg,#4a230d,#8d4b1d 40%,#a35a25 60%,#6f3814);clip-path:polygon(0 0,100% 9%,100% 91%,0 100%);transition:transform .45s cubic-bezier(.2,.7,.1,1)}
+.c-tongue::before,.c-tongue::after{content:"";position:absolute;left:0;right:0;height:.5em;background:repeating-linear-gradient(90deg,transparent 0 .35em,#0b0b0b .35em .75em)}.c-tongue::before{top:.55em}.c-tongue::after{bottom:.55em}
+.c-lip{right:-.25em;top:4.6em;width:.55em;height:9.4em;border-radius:.2em;background:linear-gradient(90deg,#0d0d0d,#2a2a29);z-index:1}
+.box .can{filter:drop-shadow(0 .5em .7em rgba(0,0,0,.55))}
+.film:hover .c-tongue,.tile:hover .c-tongue,.card:hover .c-tongue,.picks button.on .c-tongue,.mq button.on .c-tongue{transform:translateX(.9em)}
+.box.mini .c-lbl>*:not(.c-iso){visibility:hidden}
 .box.big,.box.mini{width:var(--w);font-size:calc(var(--w)/10);flex:none}
 .box.big{--w:clamp(112px,30vw,170px)}
-.box.mini{--w:40px}.box.mini .ft{visibility:hidden}
+.box.mini{--w:40px}
 .hero{display:flex;gap:16px;align-items:flex-start;margin:8px 0 6px}
 .hero h2{margin-top:0}
 .src{font-size:12.5px;color:var(--mute)}.src a{color:inherit}
@@ -213,7 +218,7 @@ dialog .steps li{margin:7px 0}
 .bagrid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;margin:10px 0 4px}
 .bslot{aspect-ratio:4/5;border:1px dashed var(--line);border-radius:6px;background:none;padding:0;color:var(--mute);font:700 11px/1 var(--mono);display:grid;place-items:center;position:relative}
 button.bslot{border:0;cursor:pointer}
-.bslot .box{--w:100%;width:100%;font-size:6px}.bslot .box .ft span{display:none}
+.bslot .box{--w:100%;width:100%;font-size:6px}
 .bslot i{position:absolute;left:3px;top:3px;z-index:1;font-style:normal;background:rgba(0,0,0,.72);color:#fff;border-radius:3px;padding:2px 3px;font-size:9.5px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 4px}
 .stats div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
@@ -244,7 +249,7 @@ button.bslot{border:0;cursor:pointer}
 .card>small{display:block;color:var(--mute);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:26px}
 .card .star{position:absolute;right:0;bottom:0;width:44px;height:44px;opacity:.8}
 .card.drag{transition:none}.card.gone{transform:translateY(-140px) scale(.9);opacity:0}
-.bslot .box .bm{visibility:hidden}
+
 #cam{max-width:42vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:640px){.top .count{display:none}.top{flex-wrap:nowrap}}
 textarea{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;width:100%;resize:vertical}
@@ -397,6 +402,62 @@ details.nik{margin-top:18px;border-top:1px solid var(--line)}details.nik summary
 .kitrow{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
 .kitrow .t{flex:1;min-width:0}.kitrow b{display:block;font-weight:600}.kitrow small{color:var(--mute);font-size:13px}
 .ob .tile{cursor:default}
+/* ---------- the public site's look: near-black field, frosted header, pill controls, soft cards ---------- */
+:root{color-scheme:dark;--bg:#0a0a0a;--panel:#141414;--ink:#f2f2ef;--mute:#9b9b97;--line:#252525;--accent:#ff4d5e;--ok:#6fcf97;--warn:#f2b84b;--chip:#1b1b1b;--star:#f5b301;--r1:6px;--r2:999px;--r3:24px;--ease:cubic-bezier(.2,.7,.1,1)}
+body{background:var(--bg);-webkit-font-smoothing:antialiased;font-size:16px}
+header{background:none;border-bottom:1px solid rgba(255,255,255,.06);padding-bottom:12px}
+header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(10,10,10,.72);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px)}
+h1{font-size:17px;letter-spacing:.2em}
+nav{gap:4px;padding:4px;border-radius:999px;background:#141414;border:1px solid var(--line);width:max-content;max-width:100%}
+nav button{border:0;border-radius:999px;padding:9px 16px;color:var(--mute);transition:background .2s,color .2s}
+nav button:hover{color:var(--ink)}
+nav button.on{background:#2a2a2a;color:var(--ink)}
+.help{color:var(--mute);text-decoration:none}.help:hover{color:var(--ink)}
+.btn{border-radius:999px;background:#161616;border-color:var(--line);padding:10px 18px;transition:background .2s,border-color .2s,transform .2s var(--ease)}
+.btn:hover{background:#1f1f1f;border-color:#333}.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--ink);color:#0a0a0a;border-color:var(--ink)}.btn.primary:hover{background:#fff}
+.btn.danger{background:transparent}
+input[type=search],select,textarea{background:#151515;border-color:var(--line)}
+input[type=search]{border-radius:999px;padding:11px 18px}select{border-radius:14px}textarea{border-radius:16px}
+.chip{background:#151515;border-color:var(--line);color:var(--mute);transition:background .2s,color .2s}
+.chip:hover{color:var(--ink)}
+.chip.on{background:#2a2a2a;color:var(--ink);border-color:#3a3a3a}
+.seg{border-radius:999px;background:#151515;padding:3px;gap:2px;border-color:var(--line)}
+.seg button{background:none;border-radius:999px;color:var(--mute)}.seg button.on{background:#2a2a2a;color:var(--ink)}
+.panel{background:var(--panel);border:1px solid rgba(255,255,255,.05);border-radius:var(--r3);padding:24px;position:relative;overflow:hidden}
+.panel h2{font-size:22px;letter-spacing:-.015em}
+.dash{gap:18px}
+.dash .panel::before{content:"";position:absolute;inset:auto -30% -60% -30%;height:70%;background:radial-gradient(50% 50% at 50% 50%,rgba(255,77,94,.07),transparent 70%);pointer-events:none}
+.stats div,.browse button,.card,.slot.full{background:#101010;border-color:var(--line);border-radius:16px}
+.note{background:#181818;border-radius:14px}
+.tag{background:#1f1f1f}
+.film{border-color:#1c1c1c;border-radius:14px;padding-top:8px;padding-bottom:8px;transition:background .2s}
+.film:hover{background:#151515}
+.film.sel{background:#1c1c1c;color:var(--ink);box-shadow:inset 3px 0 0 var(--accent)}
+.film.sel .t small{color:var(--mute);opacity:1}
+.film.sel .star.on{color:var(--star)}
+.film .box{box-shadow:none}
+.shelfh{background:rgba(10,10,10,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+aside{background:#0f0f0f;border-left-color:var(--line)}
+.dfoot{background:#0f0f0f;border-top-color:var(--line)}
+.dhead{border-bottom-color:var(--line)}
+dialog{background:#141414;border-color:rgba(255,255,255,.07);border-radius:var(--r3);box-shadow:0 40px 100px -20px rgba(0,0,0,.8)}
+dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
+.toast{background:var(--ink);color:#0a0a0a;border-radius:999px;font-weight:600}
+.strip>*{border-radius:12px}
+.ph{border-radius:18px}
+#onb{background:var(--bg)}
+.ob h2{font-size:34px;letter-spacing:-.025em;line-height:1.05}
+.ob .foot{background:rgba(10,10,10,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top-color:var(--line)}
+#gcard{background:#161616;border:1px solid rgba(255,255,255,.07)}
+.counter{font-weight:500}
+@media (min-width:900px){body[data-tab=shelf] main{border-right-color:var(--line)}body[data-tab=shelf] aside{background:var(--bg)}.dfoot{background:var(--bg)}}
+@media (max-width:640px){
+  nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;padding:4px;border-radius:24px;background:rgba(20,20,20,.72);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border:1px solid rgba(255,255,255,.08);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  nav button{border-top:0;margin-top:0;border-radius:20px;padding:8px 2px 7px}
+  main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+  .panel{padding:18px}
+}
 </style>
 </head>
 <body>
@@ -460,39 +521,30 @@ details.nik{margin-top:18px;border-top:1px solid var(--line)}details.nik summary
 <!--lut-->
 <!--backend-->
 <script>
-// Box colours per brand: bg, text, brand mark, and the band behind the film name (fixed, per film type, or 'hash' = one hue per film)
-const LIVERY={
-  Kodak:{bg:'#f7b500',fg:'#1a1a1a',mk:'#d81e1e',ac:{neg:'#d81e1e',slide:'#1c4fa1',bw:'#1a1a1a',special:'#7a2d8f'}},
-  Fujifilm:{bg:'#0a8f4f',fg:'#fff',mk:'#fff',ac:{neg:'#e60012',slide:'#3a2f8f',bw:'#111',special:'#e60012'}},
-  Ilford:{bg:'#f3f2ee',fg:'#111',mk:'#111',ac:'hash'},
-  Agfa:{bg:'#f26b1d',fg:'#fff',mk:'#fff',ac:{neg:'#0b4ea2',slide:'#0b4ea2',bw:'#111',special:'#c8102e'}},
-  CineStill:{bg:'#141414',fg:'#f4f1ea',mk:'#f4f1ea',ac:'#c8102e'},
-  Lomography:{bg:'#f4efe4',fg:'#111',mk:'#e5007d',ac:'hash'},
-  Foma:{bg:'#f1f1ee',fg:'#12233f',mk:'#12233f',ac:'hash'},
-  ORWO:{bg:'#161616',fg:'#fff',mk:'#fff',ac:'#ef7d00'},
-  Polaroid:{bg:'#f7f5f0',fg:'#111',mk:'#111',ac:'#111'},
-  '3M':{bg:'#e1001a',fg:'#fff',mk:'#fff',ac:'#111'},
-  Konica:{bg:'#0b4da2',fg:'#fff',mk:'#fff',ac:{neg:'#f39200',slide:'#e60012',bw:'#111',special:'#f39200'}},
-  Ferrania:{bg:'#f4f1e8',fg:'#14213d',mk:'#c8102e',ac:{neg:'#14407a',slide:'#c8102e',bw:'#111',special:'#14407a'}},
-  Ansco:{bg:'#c8102e',fg:'#fff',mk:'#fff',ac:{neg:'#14213d',slide:'#14213d',bw:'#111',special:'#14213d'}},
-  Adox:{bg:'#f2f2f0',fg:'#111',mk:'#d2001a',ac:'hash'},
-  Rollei:{bg:'#101010',fg:'#fff',mk:'#fff',ac:'hash'},
-  Efke:{bg:'#f6f3ea',fg:'#1b2a5c',mk:'#1b2a5c',ac:'hash'},
-  Gevaert:{bg:'#e30613',fg:'#fff',mk:'#fff',ac:'#111'},
-  Perutz:{bg:'#0f6e3a',fg:'#fff',mk:'#fff',ac:'#c8102e'},
-  Forte:{bg:'#f6d200',fg:'#111',mk:'#c8102e',ac:'hash'},
-  Svema:{bg:'#1f4e9c',fg:'#fff',mk:'#fff',ac:'#c8102e'},
-  Lucky:{bg:'#c8102e',fg:'#fff',mk:'#ffd200',ac:'#7a0a1c'},
-  Shanghai:{bg:'#111',fg:'#fff',mk:'#e60012',ac:'#e60012'},
-  Mitsubishi:{bg:'#f4f4f2',fg:'#111',mk:'#e60012',ac:'#e60012'},
-  DuPont:{bg:'#f4f4f2',fg:'#111',mk:'#e1001a',ac:'#111'},
-  'Fuji X Weekly':{bg:'#2b3a55',fg:'#f1ede4',mk:'#f1ede4',ac:'#d9a441',acfg:'#1a1a1a'}};
+// Film can, the same one the public site draws. Its colour is a base per kind of film, turned a little per film,
+// then run through the film's own look, so the can carries the look rather than a maker's packaging.
+const CAN_BASE={neg:[28,.78,.5],slide:[212,.7,.42],special:[330,.6,.42],recipe:[160,.5,.4]}, CAN_PROC={neg:'C-41',slide:'E-6',bw:'B&W',special:'Special',recipe:'Look'}, CANC={};
+const canHash=t=>{let h=2166136261;for(const c of t){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0};
+const canHsl=(h,s,l)=>{const k=n=>(n+h/30)%12,a=s*Math.min(l,1-l),f=n=>l-a*Math.max(-1,Math.min(k(n)-3,9-k(n),1));return[f(0),f(8),f(4)]};
+function canColour(f){
+  const id=f.of||f.id; if(CANC[id])return CANC[id];
+  const g=f.of?film(f.of)||f:f, h=canHash(id), j=(h%1000)/1000-.5;
+  if(g.kind==='bw'){const dark=g.iso>=800||h%5===0, l=dark?.14+(h%7)*.012:.82+(h%6)*.02, v=Math.round(l*255), t=dark?0:4;
+    return CANC[id]={c:`rgb(${v},${v-t},${v-2*t})`,t:dark?'#f1efe8':'#111'}}
+  const [bh,bs,bl]=CAN_BASE[g.kind]||CAN_BASE.neg; let [r,gg,b]=canHsl((bh+j*44+360)%360,bs,bl+((h>>10)%9-4)*.025);
+  try{if(window.LUT&&LUT.hasLut(g))[r,gg,b]=LUT.shade(LUT.parse(g),r,gg,b)}catch(e){}
+  const mx=Math.max(r,gg,b),mn=Math.min(r,gg,b),L=(mx+mn)/2,d=mx-mn; let H=0,S=0;
+  if(d){S=d/(1-Math.abs(2*L-1));H=mx===r?((gg-b)/d)%6:mx===gg?(b-r)/d+2:(r-gg)/d+4;H=(H*60+360)%360}
+  [r,gg,b]=canHsl(H,Math.min(.92,Math.max(.35,S*1.15)),Math.min(.62,Math.max(.3,L)));
+  return CANC[id]={c:`rgb(${r*255|0},${gg*255|0},${b*255|0})`,t:(.2126*r+.7152*gg+.0722*b)>.46?'#120c06':'#fbf7ee'};
+}
 function box(f,size){
-  let l=LIVERY[f.brand]; if(!l){let h=0;for(const ch of f.brand)h=(h*37+ch.charCodeAt(0))%360;l={bg:`hsl(${h} 28% 24%)`,fg:'#fff',mk:'#fff',ac:'hash'}}
-  let ac=l.ac; if(ac==='hash'){let h=0;for(const ch of (f.of||f.id))h=(h*31+ch.charCodeAt(0))%360;ac=`hsl(${h} 62% 38%)`} else if(typeof ac==='object') ac=ac[f.kind]||ac.neg;
-  return `<span class="box ${size||''} ${f.expired?'exp':''}" data-brand="${esc(f.brand)}" style="--bg:${l.bg};--fg:${l.fg};--mk:${l.mk};--ac:${ac};--acfg:${l.acfg||'#fff'}">
-    <span class="bm">${esc(f.brand)}</span><span class="band ${bare(f).length>18?'long':''}">${esc(bare(f))}</span>${f.expired?'<span class="stamp">Expired</span>':''}
-    <span class="ft"><b>${f.iso||''}</b><span>${KIND[f.kind]}<br>135 · 36</span></span></span>`;
+  const g=f.of?film(f.of)||f:f, name=bare(f), m=name.match(/\d+[TD]\b/), lab=m?m[0]:String(g.iso||'');
+  let nm=m?name.replace(lab,'').trim():name.replace(new RegExp('\\s'+g.iso+'\\b'),'').trim(); nm=nm||name;
+  const {c,t}=canColour(f);
+  return `<span class="box ${size||''} ${f.expired?'exp':''}" data-brand="${esc(f.brand)}"><span class="can" style="--c:${c};--t:${t}"><span class="c-tongue"></span><span class="c-nub"></span><span class="c-cap top"></span>`+
+    `<span class="c-shell"><span class="c-band"></span><span class="c-lbl"><span class="c-k">${CAN_PROC[g.kind]||''} · 135</span><b class="c-iso${lab.length>4?' long':''}">${esc(lab)}</b><span class="c-nm">${esc(nm)}</span><span class="c-br">${esc(f.brand)}</span></span><i class="c-dx"></i></span>`+
+    `<span class="c-lip"></span><span class="c-cap bot"></span></span>${f.expired?'<span class="stamp">Expired</span>':''}</span>`;
 }
 const bare=f=>f.expired?film(f.of).name:f.name;   // an expired film's box carries the film's own name, with a stamp
 const KIND={bw:'B&W',neg:'Color neg',slide:'Slide',special:'Special',recipe:'Recipe'};
