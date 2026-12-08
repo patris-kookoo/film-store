@@ -44,6 +44,8 @@ http://127.0.0.1:8485/.
 
 ## Public site
 
+The sample photos come in two sizes: `name.jpg` (1400 px) and `name-s.jpg` (820 px, loaded on phones). The app is dark by default; the sun/moon button in its header switches to a light theme and remembers the choice. Help in the header holds the guided walk, the five lessons and the story.
+
 `site/index.html` is the public homepage: a scroll scene that loads a film into a camera, the film looks
 running live on sample photos (`site/img/`, from Wikimedia Commons, credited in the page), and the whole catalog.
 `python3 build_site.py`, run after `build_web.py`, puts it in front of the app: the site at `web/index.html`,
@@ -98,7 +100,7 @@ The three photos in the onboarding are from Unsplash, used under the Unsplash li
 
 **How it works** (top right) starts a step-by-step walk through the real app: it moves from screen to screen and points at one thing at a time (your camera, the films, a film page, live preview, the bag, the roll, film cameras). Next, Back and Skip, or the arrow keys and Esc. It starts by itself once, right after the first-run welcome.
 
-## Film cameras
+## Shoot film (film cameras)
 
 For people shooting actual film. Pick a camera (Kodak Ektar H35, Ektar H35N, Pentax 17), set its switches (flash, star filter, bulb) and pick the film that is loaded. For each kind of light the page says whether that pair copes (good, with care, or not), shows roughly how light or dark the frame comes out, and says what to do instead. **Try it on the phone** opens the live preview locked to that camera: fixed aperture and shutter, half-frame lines, and the same verdict from the light meter.
 

@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0a">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
+<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <title>Film Store</title>
@@ -403,72 +404,77 @@ details.nik{margin-top:18px;border-top:1px solid var(--line)}details.nik summary
 .kitrow .t{flex:1;min-width:0}.kitrow b{display:block;font-weight:600}.kitrow small{color:var(--mute);font-size:13px}
 .ob .tile{cursor:default}
 /* ---------- the public site's look: near-black field, frosted header, pill controls, soft cards ---------- */
-:root{color-scheme:dark;--bg:#0a0a0a;--panel:#141414;--ink:#f2f2ef;--mute:#9b9b97;--line:#252525;--accent:#ff4d5e;--ok:#6fcf97;--warn:#f2b84b;--chip:#1b1b1b;--star:#f5b301;--r1:6px;--r2:999px;--r3:24px;--ease:cubic-bezier(.2,.7,.1,1)}
+:root{color-scheme:dark;--bg:#0a0a0a;--panel:#141414;--ink:#f2f2ef;--mute:#9b9b97;--line:#252525;--accent:#ff4d5e;--ok:#6fcf97;--warn:#f2b84b;--chip:#1b1b1b;--s0:#101010;--s1:#151515;--s2:#1f1f1f;--on:#2a2a2a;--line2:#333;--glass:rgba(10,10,10,.72);--hair:rgba(255,255,255,.07);--star:#f5b301;--r1:6px;--r2:999px;--r3:24px;--ease:cubic-bezier(.2,.7,.1,1)}
 body{background:var(--bg);-webkit-font-smoothing:antialiased;font-size:16px}
-header{background:none;border-bottom:1px solid rgba(255,255,255,.06);padding-bottom:12px}
-header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(10,10,10,.72);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px)}
+header{background:none;border-bottom:1px solid var(--hair);padding-bottom:12px}
+header::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--glass);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px)}
 h1{font-size:21px;letter-spacing:.2em}
 h1::before{width:13px;height:13px}
-nav{gap:4px;padding:4px;border-radius:999px;background:#141414;border:1px solid var(--line);width:max-content;max-width:100%}
+nav{gap:4px;padding:4px;border-radius:999px;background:var(--panel);border:1px solid var(--line);width:max-content;max-width:100%}
 nav button{border:0;border-radius:999px;padding:9px 16px;color:var(--mute);transition:background .2s,color .2s}
 nav button:hover{color:var(--ink)}
-nav button.on{background:#2a2a2a;color:var(--ink)}
+nav button.on{background:var(--on);color:var(--ink)}
 .help{color:var(--mute);text-decoration:none}.help:hover{color:var(--ink)}
-.btn{border-radius:999px;background:#161616;border-color:var(--line);padding:10px 18px;transition:background .2s,border-color .2s,transform .2s var(--ease)}
-.btn:hover{background:#1f1f1f;border-color:#333}.btn:active{transform:scale(.97)}
-.btn.primary{background:var(--ink);color:#0a0a0a;border-color:var(--ink)}.btn.primary:hover{background:#fff}
+.btn{border-radius:999px;background:var(--s1);border-color:var(--line);padding:10px 18px;transition:background .2s,border-color .2s,transform .2s var(--ease)}
+.btn:hover{background:var(--s2);border-color:var(--line2)}.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}.btn.primary:hover{opacity:.9}
 .btn.danger{background:transparent}
-input[type=search],select,textarea{background:#151515;border-color:var(--line)}
+input[type=search],select,textarea{background:var(--s1);border-color:var(--line)}
 input[type=search]{border-radius:999px;padding:11px 18px}select{border-radius:14px}textarea{border-radius:16px}
-.chip{background:#151515;border-color:var(--line);color:var(--mute);transition:background .2s,color .2s}
+.chip{background:var(--s1);border-color:var(--line);color:var(--mute);transition:background .2s,color .2s}
 .chip:hover{color:var(--ink)}
-.chip.on{background:#2a2a2a;color:var(--ink);border-color:#3a3a3a}
-.seg{border-radius:999px;background:#151515;padding:3px;gap:2px;border-color:var(--line)}
-.seg button{background:none;border-radius:999px;color:var(--mute)}.seg button.on{background:#2a2a2a;color:var(--ink)}
+.chip.on{background:var(--on);color:var(--ink);border-color:var(--line2)}
+.seg{border-radius:999px;background:var(--s1);padding:3px;gap:2px;border-color:var(--line)}
+.seg button{background:none;border-radius:999px;color:var(--mute)}.seg button.on{background:var(--on);color:var(--ink)}
 .panel{background:var(--panel);border:0;border-radius:var(--r3);padding:24px}
 .panel h2{font-size:22px;letter-spacing:-.015em}
 .dash{gap:18px}
-.stats div,.browse button,.card,.slot.full{background:#101010;border-color:var(--line);border-radius:16px}
-.note{background:#181818;border-radius:14px}
-.tag{background:#1f1f1f}
-.film{border-color:#1c1c1c;border-radius:14px;padding-top:8px;padding-bottom:8px;transition:background .2s}
-.film:hover{background:#151515}
-.film.sel{background:#1c1c1c;color:var(--ink);box-shadow:inset 3px 0 0 var(--accent)}
+.stats div,.browse button,.card,.slot.full{background:var(--s0);border-color:var(--line);border-radius:16px}
+.note{background:var(--s2);border-radius:14px}
+.tag{background:var(--s2)}
+.film{border-color:var(--line);border-radius:14px;padding-top:8px;padding-bottom:8px;transition:background .2s}
+.film:hover{background:var(--s1)}
+.film.sel{background:var(--on);color:var(--ink);box-shadow:inset 3px 0 0 var(--accent)}
 .film.sel .t small{color:var(--mute);opacity:1}
 .film.sel .star.on{color:var(--star)}
 .film .box{box-shadow:none}
-.shelfh{background:rgba(10,10,10,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-aside{background:#0f0f0f;border-left-color:var(--line)}
-.dfoot{background:#0f0f0f;border-top-color:var(--line)}
+.shelfh{background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+aside{background:var(--s0);border-left-color:var(--line)}
+.dfoot{background:var(--s0);border-top-color:var(--line)}
 .dhead{border-bottom-color:var(--line)}
-dialog{background:#141414;border-color:rgba(255,255,255,.07);border-radius:var(--r3);box-shadow:0 40px 100px -20px rgba(0,0,0,.8)}
+dialog{background:var(--panel);border-color:var(--hair);border-radius:var(--r3);box-shadow:0 40px 100px -20px rgba(0,0,0,.8)}
 dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
-.toast{background:var(--ink);color:#0a0a0a;border-radius:999px;font-weight:600}
+.toast{background:var(--ink);color:var(--bg);border-radius:999px;font-weight:600}
 .strip>*{border-radius:12px}
 .ph{border-radius:18px}
 #onb{background:var(--bg)}
 .ob h2{font-size:34px;letter-spacing:-.025em;line-height:1.05}
-.ob .foot{background:rgba(10,10,10,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top-color:var(--line)}
-#gcard{background:#161616}
+.ob .foot{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top-color:var(--line)}
+#gcard{background:var(--s1)}
 .counter{font-weight:500}
 @media (min-width:900px){body[data-tab=shelf] main{border-right-color:var(--line)}body[data-tab=shelf] aside{background:var(--bg)}.dfoot{background:var(--bg)}}
 @media (max-width:640px){
-  nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;padding:4px;border-radius:24px;background:rgba(20,20,20,.72);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border:1px solid rgba(255,255,255,.08);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;padding:4px;border-radius:24px;background:var(--glass);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border:1px solid var(--hair);box-shadow:0 10px 30px rgba(0,0,0,.5)}
   nav button{border-top:0;margin-top:0;border-radius:20px;padding:8px 2px 7px}
   main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
   .panel{padding:18px}
 }
+:root[data-theme=light]{color-scheme:light;--bg:#f3f3f1;--panel:#fff;--ink:#161616;--mute:#5f5f5c;--line:#dbdbd8;--accent:#c8102e;--ok:#2e7d4f;--warn:#a86200;--chip:#e8e8e5;--star:#a87400;--s0:#f7f7f5;--s1:#fff;--s2:#ecece9;--on:#e0e0dc;--line2:#bdbdb9;--glass:rgba(243,243,241,.82);--hair:rgba(0,0,0,.09)}
+:root[data-theme=light] .panel{box-shadow:0 0 0 1px var(--line)}
+:root[data-theme=light] dialog{box-shadow:0 30px 80px -20px rgba(0,0,0,.3)}
+h1 a{color:inherit;text-decoration:none}
+#theme{margin-left:0;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:0}#theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;pointer-events:none}
 </style>
 </head>
 <body>
 <header>
-  <div class="top"><h1>Film Store</h1><span class="count" id="count"></span><button class="help" id="cam"></button><button class="help" id="help" style="margin-left:0">How it works</button></div>
+  <div class="top"><h1><a id="homelink" href="../" title="Film Store home page">Film Store</a></h1><span class="count" id="count"></span><button class="help" id="cam"></button><button class="help" id="theme"></button><button class="help" id="help" style="margin-left:0">Help</button></div>
   <nav aria-label="Sections">
     <button data-tab="home" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="9" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="15.5" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></button>
     <button data-tab="shelf"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Films</span></button>
     <button data-tab="roll"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/></svg><span>Roll</span><span class="pill" id="rollpill" hidden></span></button>
     <button data-tab="bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Camera bag</span><span class="pill" id="bagpill" hidden></span></button>
-    <button data-tab="fcam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l1.5-2.5h5L16 7"/></svg><span>Film cameras</span></button>
+    <button data-tab="fcam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l1.5-2.5h5L16 7"/></svg><span>Shoot film</span></button>
   </nav>
 </header>
 <main>
@@ -566,6 +572,11 @@ const FACET={fam:FAM,iso:ISOS,era:ERAS,st:STS,look:LOOKS};
 const COLS=[['@fits','Works on my camera'],['@fav','Favourites'],['Brown & Black skin tones','Brown & Black skin tones'],['Class of 1984','Class of 1984'],['Cinema','Cinema'],['@current','Still made'],['@discontinued','Discontinued'],['@nofile','No file yet']];
 const mq=matchMedia('(min-width:900px)'), wide=()=>mq.matches;
 let fopen=false;
+const SUN='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>', MOON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+function setTheme(t,save){const light=t==='light', b=document.getElementById('theme'); if(light)document.documentElement.dataset.theme='light'; else delete document.documentElement.dataset.theme;
+  const m=document.querySelector('meta[name=theme-color]'); if(m)m.content=light?'#f3f3f1':'#0a0a0a';
+  if(b){b.innerHTML=light?MOON:SUN; b.setAttribute('aria-label',light?'Switch to the dark theme':'Switch to the light theme'); b.title=light?'Dark theme':'Light theme'}
+  if(save)store.set('theme',light?'light':'dark')}
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let S=null, bag=[], recent=[], tab='home', open=null, lastOpen=null, rollPick=null;
 try{bag=JSON.parse(store.get('bag')||'[]');recent=JSON.parse(store.get('recent')||'[]')}catch(e){}
@@ -699,7 +710,7 @@ function onboard(tour){
   if(cam) bags[keyOf(cam)]=bag;
   const first=!kit.length&&!tour;
   ob={step:0,kit:kit.map(c=>({...c})),subjects:[...prefs.subjects],mode:prefs.mode,brand:cam?cam.brand:'Nikon',first,tour:!!tour,full:false,tab:'why',look:'',tried:new Set(),dev:false,shots:0,bagi:0,vf:{a:4,s:4,px:0,py:0,did:{c:false,n:false,f:false}},
-    flow:tour?['s0','s1','s2','s3','s4','l0','l1','l2','l3','l4']:first?['s0','s1','s2','s3','s4','cams','shoot','l0','l1','l2','l3','l4','bags']:['cams','shoot','bags']};
+    flow:tour?['s0','s1','s2','s3','s4','l0','l1','l2','l3','l4']:first?['s0','s1','s2','s3','s4','cams','shoot','bags']:['cams','shoot','bags']};
   $('#onb').hidden=false; $('main').inert=$('header').inert=true; document.body.style.overflow='hidden'; renderOnb();
 }
 function closeOnb(){ob=null;$('#onb').hidden=true;$('main').inert=$('header').inert=false;document.body.style.overflow=''}
@@ -830,13 +841,13 @@ function renderOnb(){
     foot=back+(!ob.tour&&!last?'<button class="help" data-ojump="bags">Skip the tour</button>':'')+`<button class="btn primary" id="${last?'oskip':'onext'}">${last?'Done':'Continue'}</button>`;
   }else if(st==='cams'){
     const C=CAMS[ob.brand];
-    h=`${head('Your cameras')}<h2 id="onbt">Which cameras do you shoot with?</h2><p class="sub">Choose every camera you use. Each one gets its own bag, set up for the way that camera loads a look, and the tour that follows is written for them.</p>
+    h=`${head('Your cameras')}<h2 id="onbt">Which cameras do you shoot with?</h2><p class="sub">Choose every camera you use. Each one gets its own bag, set up for the way that camera loads a look.</p>
       <h3>Brand</h3><div class="chips">${Object.keys(CAMS).map(b=>chip('obrand',b,b,b===ob.brand)).join('')}</div>
       <h3>Model</h3>${C.models?`<div class="chips">${Object.keys(C.models).map(m=>chip('omodel',m,m,has({brand:ob.brand,model:m}))).join('')}</div>`
         :`<div class="row"><input type="search" id="omodel" aria-label="Model" placeholder="Model (optional)" maxlength="40" style="flex:1;min-width:160px"><button class="btn" id="oadd">Add camera</button></div>
           <div class="note">${C.how} Film Store gives you each film as a LUT file instead, to apply when you edit.</div>`}
       <h3>Your cameras</h3>${ob.kit.length?ob.kit.map(c=>`<div class="kitrow"><span class="t"><b>${esc(nameOf(c))}</b><small>${PROTO[tierOf(c)]}</small></span><button class="x" data-orm="${esc(keyOf(c))}" aria-label="Remove ${esc(nameOf(c))}">×</button></div>`).join(''):'<p class="sub">None yet. Pick a model above.</p>'}
-      ${ob.first?'<div class="note" style="margin-top:16px">Only shooting film, on a Kodak Ektar or a Pentax 17? You do not need any of this. <button class="help" id="ofilm" style="padding:0">Go to film cameras</button></div>':''}`;
+      ${ob.first?'<div class="note" style="margin-top:16px">Only shooting film, on a Kodak Ektar or a Pentax 17? You do not need any of this. <button class="help" id="ofilm" style="padding:0">Go to Shoot film</button></div>':''}`;
     foot=`${ob.first?back:''}<button class="help" id="oskip">${ob.first?'Skip for now':'Cancel'}</button><button class="btn primary" id="onext" ${ob.kit.length?'':'disabled'}>Continue</button>`;
   }else if(st==='shoot'){
     h=`${head('Your shooting')}<h2 id="onbt">What do you shoot?</h2><p class="sub">Film Store uses this to put a starter set of films in each bag. You can change every film later.</p>
@@ -907,6 +918,7 @@ function index(){
 function saveBag(){if(cam){bags[keyOf(cam)]=bag;store.set('bags',JSON.stringify(bags))}else store.set('bag',JSON.stringify(bag))}
 
 function render(){
+  const hl=$('#homelink'); if(hl&&!S.web)hl.removeAttribute('href'); if(!$('#theme').firstChild)setTheme(store.get('theme'));
   const ready=S.films.filter(f=>f.has_np3).length;
   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
   ['home','shelf','roll','bag','fcam'].forEach(t=>$('#'+t).hidden=t!==tab);
@@ -922,7 +934,7 @@ function render(){
 
 // ---- dashboard: what is loaded, what you use most, and ways into the catalog
 function renderHome(){
-  const FCP=`<div class="panel"><h2>Film cameras</h2><p class="sub">Shooting real film on a Kodak Ektar H35, H35N or Pentax 17? See which light works with which film, and try it on the phone before the camera comes out.</p><div class="row"><button class="btn" data-go="#/cameras">Open film cameras</button></div></div>`;
+  const FCP=`<div class="panel"><h2>Shoot film</h2><p class="sub">Shooting real film on a Kodak Ektar H35, H35N or Pentax 17? See which light works with which film, and try it on the phone before the camera comes out.</p><div class="row"><button class="btn" data-go="#/cameras">Open Shoot film</button></div></div>`;
   const r=S.roll, f=r&&film(r.film), favs=S.favs.map(film).filter(Boolean), seen=recent.map(film).filter(Boolean), H=S.history;
   const tile=x=>`<button class="tile" data-film="${x.id}" title="${esc(x.look)}">${box(x,'mid')}<b>${esc(x.name)}</b><small>${esc(x.brand)}</small></button>`;
   const more=(hash,label)=>`<button class="more" data-go="${hash}">${label}</button>`;
@@ -943,7 +955,7 @@ function renderHome(){
   $('#home').innerHTML=`<div class="dash">
     ${fresh&&cam?`<div class="panel"><h2>Start here</h2><p class="sub">Photography begins long before we press the shutter. Film Store is for that part: choosing a film, learning how it sees, and loading it in your camera. Three steps:</p>
       <ol class="steps"><li><b>Pick films.</b> Browse the catalog and star the ones you like.</li><li><b>Fill the camera bag</b> with up to ${cap()}, or load a single film as a roll.</li><li><b>Prepare the card</b> and load the looks in the camera.</li></ol>
-      <div class="row"><button class="btn primary" data-go="#/films">Browse the films</button><button class="btn" id="help2">How it works</button></div></div>`:''}
+      <div class="row"><button class="btn primary" data-go="#/films">Browse the films</button><button class="btn" id="help2">Show me around</button></div></div>`:''}
     ${store.get('filmonly')?FCP:''}
     ${camPanel()}
     <div class="panel c5"><h2>Roll${r?more('#/roll','Open'):''}</h2>
@@ -958,7 +970,7 @@ function renderHome(){
     <div class="panel"><h2>Favourites<small>${favs.length||''}</small>${more('#/films','All films')}</h2>
       ${favs.length?`<div class="tiles">${favs.map(tile).join('')}</div>`:'<p class="sub">Star a film with ☆ and it shows up here.</p>'}</div>
     ${deck.length?`<div class="panel"><h2>Discover<small>today's pick</small></h2><p class="sub">Swipe sideways to look through them. Slide a film up, or tap ☆, to add it to your favourites.</p><div class="deck" id="deck">${deck.map(card).join('')}</div></div>`:''}
-    <div class="panel"><h2>Why Film Store exists</h2><p class="pull" style="margin:10px 0 14px">What if we could use today’s technology to teach the philosophy of yesterday’s photography?</p><div class="row"><button class="btn" id="story">Read the story</button><button class="btn" id="tour">Take the tour</button></div></div>
+    <div class="panel"><h2>Why Film Store exists</h2><p class="pull" style="margin:10px 0 14px">What if we could use today’s technology to teach the philosophy of yesterday’s photography?</p><div class="row"><button class="btn" id="story">Read the story</button></div></div>
     ${store.get('filmonly')?'':FCP}
     ${seen.length?`<div class="panel"><h2>Recently viewed</h2><div class="tiles">${seen.map(tile).join('')}</div></div>`:''}
     <div class="panel c6"><h2>Browse<small>${S.fresh.length} films</small></h2><div class="browse">${browse.map(([k,v,l,c])=>`<button data-browse="${k}" data-v="${esc(v)}">${esc(l)}<small>${c}</small></button>`).join('')}</div></div>
@@ -1010,7 +1022,7 @@ function renderShelf(){
     others=list.filter(f=>!favs.includes(f.id)).sort(by||((a,b)=>brands.indexOf(a.brand)-brands.indexOf(b.brand))), cut=others.slice(0,Math.max(0,limit-starred.length));
   const groups=[['Favourites',starred,starred.length],...(by?[[SORTS.find(x=>x[0]===FLT.sort)[1],cut,others.length]]:[...new Set(cut.map(f=>f.brand))].map(b=>[b,cut.filter(f=>f.brand===b),others.filter(f=>f.brand===b).length]))].filter(g=>g[1].length);
   const left=others.length-cut.length;
-  const intro=store.get('intro')?'':`<div class="intro"><div><b>New here?</b> Pick films, put them on your memory card, then load them in the camera.<br><button class="btn small" id="help2">How it works</button></div><button class="x" id="introx" aria-label="Dismiss">×</button></div>`;
+  const intro=store.get('intro')?'':`<div class="intro"><div><b>New here?</b> Pick films, put them on your memory card, then load them in the camera.<br><button class="btn small" id="help2">Show me around</button></div><button class="x" id="introx" aria-label="Dismiss">×</button></div>`;
   $('#grid').innerHTML=intro+(groups.map(([name,fs,n])=>`<h2 class="shelfh">${esc(name)}<small>${n}</small></h2>${fs.map(row).join('')}`).join('')+(left>0?`<p class="empty"><button class="btn" id="morefilms">Show ${Math.min(PAGE,left)} more</button><br><small>${left} more films in this list</small></p>`:'')
     ||'<p class="empty">No films match those filters.<br><br><button class="btn" id="request2">Request this film</button></p>');
 }
@@ -1211,7 +1223,7 @@ const guide=(()=>{
     {go:'#/bag',sel:'nav [data-tab=bag]',t:'The camera bag',p:(usesLut()?'The films you packed. From here you get the LUT files':'The films you packed. From here you prepare the card')+' and the cheat sheet with what to set on the camera by hand.'},
     {go:'#/cameras',sel:'nav [data-tab=fcam]',t:'Real film cameras',p:'Shooting actual film? Pick a camera such as the Kodak Ektar H35 and the film you loaded.'},
     {sel:'#fcam .fcrow',t:'Which light works',p:'For each kind of light you see whether that camera and film will cope, what the picture will look like, and what to do when they will not. Tap one to try it live on the phone.'},
-    {go:'#/',sel:'#help',t:'That is the walk',p:'Take it again any time from How it works. Now go and choose a film.',end:true}]};
+    {go:'#/',sel:'#help',t:'That is the walk',p:'Take it again any time from Help. Now go and choose a film.',end:true}]};
   function place(){
     const s=steps[i]; if(!s) return; const el=[...document.querySelectorAll(s.sel)].find(x=>x.getClientRects().length), h=$('#ghole'), c=$('#gcard'), vw=innerWidth, vh=innerHeight;
     if(el&&!el.closest('nav,header')) el.scrollIntoView({block:'center'});
@@ -1427,7 +1439,7 @@ function route(){
   render();
   if(open&&open!==want) history.replaceState(history.state,'','#/films/'+open);  // wide layout picked a film itself
   const f=open&&film(open);
-  document.title=(tab==='roll'?'Roll · ':tab==='bag'?'Camera bag · ':tab==='fcam'?'Film cameras · ':f?f.brand+' '+f.name+' · ':'')+'Film Store';
+  document.title=(tab==='roll'?'Roll · ':tab==='bag'?'Camera bag · ':tab==='fcam'?'Shoot film · ':f?f.brand+' '+f.name+' · ':'')+'Film Store';
   if(!wide()){
     if(want&&want!==prev&&$('#closed')) $('#closed').focus();
     if(want&&!store.get('swipe')&&matchMedia('(pointer:coarse)').matches){store.set('swipe','1');toast('Swipe left or right for the next film. Swipe up on the bottom bar to favourite it.')}
@@ -1476,7 +1488,7 @@ function sheet(title,body,actions,close){
 }
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 function help(){
-  sheet('How Film Store works',`<p class="sub">Film Store is about what happens before the shutter: choosing a film and learning how it sees. <button class="help" id="walk" style="padding:0">Walk through the app</button> · <button class="help" id="tour" style="padding:0">Take the tour</button> · <button class="help" id="story" style="padding:0">Read the story</button></p><ol class="steps">
+  sheet('Help',`<p class="sub">Film Store is about what happens before the shutter: choosing a film and learning how it sees.</p><div class="row" style="margin:12px 0 18px"><button class="btn primary" id="walk">Walk through the app</button><button class="btn" id="tour">The five lessons</button><button class="btn" id="story">Read the story</button></div><h3>How it works</h3><ol class="steps">
     <li><b>Pick films.</b> Open a film to see sample photos and its recipe. Add up to ${cap()} to the camera bag, or load a single one as a roll.</li>
     <li><b>Put them on the memory card.</b> In Camera bag, choose Prepare package. ${S.web?(S.can_write?'This browser can write the files straight to the card; you can also download them as a zip.':'The files download as a zip that you unpack and copy to the card, with a card reader if you are on a phone.'):'On a computer the files go straight to the card or into a folder. On a phone they download as a zip that you copy with a card reader.'}</li>
     <li><b>Load them in the camera.</b> ${LOAD}. Grain, white balance and ISO are set by hand; the cheat sheet that comes with every package lists them.</li></ol>
@@ -1539,16 +1551,18 @@ document.addEventListener('click',async e=>{
     if(t.dataset.lp){live.push(+t.dataset.lp);return}
     if(t.dataset.lt){live.tab(t.dataset.lt);return}
     if(t.id==='dlgx'){dlg.close();return}
+    if(t.id==='theme'){setTheme(document.documentElement.dataset.theme==='light'?'dark':'light',true);return}
     if(t.id==='gnext'){guide.next();return}
     if(t.id==='gback'){guide.back();return}
     if(t.id==='gskip'){guide.stop();return}
     if(t.id==='gmore'){guide.stop();help();return}
-    if(t.id==='help'||t.id==='help2'||t.id==='walk'){if(dlg.open)dlg.close();guide.start();return}
+    if(t.id==='help'){help();return}
+    if(t.id==='help2'||t.id==='walk'){if(dlg.open)dlg.close();guide.start();return}
     if(t.dataset.fcam){fc.cam=t.dataset.fcam;fcSave();render();return}
     if(t.dataset.fcsw){const k=t.dataset.fcsw;fc[k]=!fc[k];if(fc[k]&&k==='bulb')fc.flash=false;if(fc[k]&&k==='flash')fc.bulb=false;fcSave();if(live.on)live.input();else render();return}
     if(t.id==='fclive'||t.dataset.fclive){live.open(fcFilm().id,t.dataset.fclive||true);return}
     if(t.id==='tofcam'){fc.film=film(open).of||open;fcSave();go('#/cameras');return}
-    if(t.id==='tour'||t.id==='story'){if(dlg.open)dlg.close();onboard(true);if(t.id==='story'){ob.full=true;renderOnb()}return}
+    if(t.id==='tour'||t.id==='story'){if(dlg.open)dlg.close();onboard(true);if(t.id==='story')ob.full=true;else ob.step=ob.flow.indexOf('l0');renderOnb();return}
     if(t.id==='cam'||t.id==='cam2'){camSheet();return}
     if(t.id==='lutagain'&&lastLut){lutPackage(lastLut.title,lastLut.ids,lastLut.frames,lastLut.t);return}
     if(t.dataset.lut){const f=film(t.dataset.lut);LUT.save(new TextEncoder().encode(LUT.cube(f)),LUT.names([f])[f.id]+'.cube','text/plain');toast('LUT downloaded.');return}
@@ -1583,7 +1597,7 @@ document.addEventListener('click',async e=>{
       if(t.id==='oskip'){const walk=!ob.tour&&!store.get('guided');store.set('onboarded','1');closeOnb();if(walk)guide.start();return}
       if(t.id==='ofull'){ob.full=true;renderOnb();$('#onb').scrollTop=0;return}
       if(t.id==='odone'){finishOnb();return}
-      if(t.id==='ofilm'){store.set('onboarded','1');store.set('filmonly','1');closeOnb();go('#/cameras');toast('How it works, at the top, walks you through the rest.');return}
+      if(t.id==='ofilm'){store.set('onboarded','1');store.set('filmonly','1');closeOnb();go('#/cameras');toast('Help, at the top, walks you through the rest.');return}
       return;
     }
     if(t.id==='introx'){store.set('intro','1');renderShelf();return}
