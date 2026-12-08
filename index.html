@@ -407,7 +407,8 @@ details.nik{margin-top:18px;border-top:1px solid var(--line)}details.nik summary
 body{background:var(--bg);-webkit-font-smoothing:antialiased;font-size:16px}
 header{background:none;border-bottom:1px solid rgba(255,255,255,.06);padding-bottom:12px}
 header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(10,10,10,.72);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px)}
-h1{font-size:17px;letter-spacing:.2em}
+h1{font-size:21px;letter-spacing:.2em}
+h1::before{width:13px;height:13px}
 nav{gap:4px;padding:4px;border-radius:999px;background:#141414;border:1px solid var(--line);width:max-content;max-width:100%}
 nav button{border:0;border-radius:999px;padding:9px 16px;color:var(--mute);transition:background .2s,color .2s}
 nav button:hover{color:var(--ink)}
@@ -424,10 +425,9 @@ input[type=search]{border-radius:999px;padding:11px 18px}select{border-radius:14
 .chip.on{background:#2a2a2a;color:var(--ink);border-color:#3a3a3a}
 .seg{border-radius:999px;background:#151515;padding:3px;gap:2px;border-color:var(--line)}
 .seg button{background:none;border-radius:999px;color:var(--mute)}.seg button.on{background:#2a2a2a;color:var(--ink)}
-.panel{background:var(--panel);border:1px solid rgba(255,255,255,.05);border-radius:var(--r3);padding:24px;position:relative;overflow:hidden}
+.panel{background:var(--panel);border:0;border-radius:var(--r3);padding:24px}
 .panel h2{font-size:22px;letter-spacing:-.015em}
 .dash{gap:18px}
-.dash .panel::before{content:"";position:absolute;inset:auto -30% -60% -30%;height:70%;background:radial-gradient(50% 50% at 50% 50%,rgba(255,77,94,.07),transparent 70%);pointer-events:none}
 .stats div,.browse button,.card,.slot.full{background:#101010;border-color:var(--line);border-radius:16px}
 .note{background:#181818;border-radius:14px}
 .tag{background:#1f1f1f}
@@ -449,7 +449,7 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 #onb{background:var(--bg)}
 .ob h2{font-size:34px;letter-spacing:-.025em;line-height:1.05}
 .ob .foot{background:rgba(10,10,10,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top-color:var(--line)}
-#gcard{background:#161616;border:1px solid rgba(255,255,255,.07)}
+#gcard{background:#161616}
 .counter{font-weight:500}
 @media (min-width:900px){body[data-tab=shelf] main{border-right-color:var(--line)}body[data-tab=shelf] aside{background:var(--bg)}.dfoot{background:var(--bg)}}
 @media (max-width:640px){
