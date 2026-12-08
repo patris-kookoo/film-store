@@ -10,8 +10,16 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>Film Store</title>
 <meta name="description" content="Choose a film before you shoot. Over a thousand film looks to browse, see live through your phone, and load into your camera. Works with film cameras too.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Film Store">
 <meta property="og:title" content="Film Store">
 <meta property="og:description" content="Choose a film before you shoot. Browse film looks, see them live through your phone, and load them into your camera.">
+<meta property="og:url" content="https://patris-kookoo.github.io/film-store/app/">
+<meta property="og:image" content="https://patris-kookoo.github.io/film-store/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23ff4d5a'/%3E%3C/svg%3E">
 <!--fonts-->
 <style>
 /* Design system
@@ -361,9 +369,9 @@ nav button{font:600 14px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppe
 .mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);padding:6px 0 10px}
 .mq div{display:flex;width:max-content;animation:mq 46s linear infinite}.mq div.r{animation-direction:reverse;animation-duration:58s}@keyframes mq{to{transform:translateX(-50%)}}
 .mq:hover div,.mq.stop div{animation-play-state:paused}.mq button{flex:none;border:0;background:none;padding:0;margin-right:10px;cursor:pointer;transition:transform .2s}.mq button.on{transform:scale(1.08) rotate(-3deg)}.mq .box{--w:66px;width:var(--w);font-size:calc(var(--w)/10)}
-.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:26px 10px;margin-top:10px}.slot{position:relative;aspect-ratio:4/5;border:1.5px dashed var(--line);border-radius:6px}
-.slot small{position:absolute;left:0;right:0;bottom:-17px;text-align:center;font:600 11px/1 var(--mono);color:var(--mute)}.slots{padding-bottom:18px}
-.slot .box{position:absolute;inset:0;width:auto;font-size:6.4px;animation:drop .5s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*120ms + .3s)}@keyframes drop{from{opacity:0;transform:translateY(-34px) rotate(-10deg) scale(.8)}}
+.toy .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:26px 10px;margin-top:10px}.toy .slot{position:relative;aspect-ratio:4/5;border:1.5px dashed var(--line);border-radius:6px;padding:0;min-height:0}
+.toy .slot small{position:absolute;left:0;right:0;bottom:-17px;text-align:center;font:600 11px/1 var(--mono);color:var(--mute)}.toy .slots{padding-bottom:18px}
+.toy .slot .box{position:absolute;inset:0;width:auto;font-size:6.4px;animation:drop .5s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*120ms + .3s)}@keyframes drop{from{opacity:0;transform:translateY(-34px) rotate(-10deg) scale(.8)}}
 .rollt{text-align:center}.rs{overflow:hidden;background:#1b1b1b;padding:14px 0;border-radius:5px;position:relative}
 .rs::before,.rs::after{content:"";position:absolute;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--bg) 0 8px,transparent 8px 16px);opacity:.85}.rs::before{top:4px}.rs::after{bottom:4px}
 .rf{display:flex;gap:6px;padding-left:calc(50% - 39px);transition:transform .45s cubic-bezier(.3,1.2,.5,1)}.rf i{flex:none;width:78px;height:52px;border-radius:2px;background:#3a3a39 var(--im) no-repeat;background-size:0 0}.rf i.x{background-size:260% auto;animation:fadein .5s}
@@ -1047,7 +1055,7 @@ function renderRoll(){
   }
   if(!r){
     const pick=rollPick&&film(rollPick)?rollPick:'';
-    h+=`<div class="panel"><h2>Load a roll</h2><p class="sub">One film, a fixed number of frames. No changing until the counter runs out.</p>
+    h+=`<div class="panel"><h2>Load a roll</h2><p class="sub">Choose a film and a length. No changing until the counter runs out.</p>
       <div class="row"><select id="rfilm" aria-label="Film for the roll"><option value="">Choose a film…</option>${pick&&film(pick).expired?`<option value="${pick}" selected>${esc(film(pick).brand)} — ${esc(film(pick).name)}</option>`:''}${[...new Set(S.fresh.map(f=>f.brand))].map(b=>`<optgroup label="${esc(b)}">${S.fresh.filter(f=>f.brand===b).map(f=>`<option value="${f.id}" ${f.id===pick?'selected':''}>${esc(f.name)}${f.has_np3?'':' (no file yet)'}</option>`).join('')}</optgroup>`).join('')}</select>
       <select id="rframes" aria-label="Number of frames"><option value="36">36 frames</option><option value="24">24 frames</option><option value="12">12 frames</option></select></div>
       ${usesLut()?'':`<div style="margin:12px 0">${cardPicker('rcard')}</div>`}

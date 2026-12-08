@@ -1,5 +1,7 @@
 # Film Store
 
+**Try it in the browser: https://patris-kookoo.github.io/film-store/** (nothing to install, no account; everything stays on your device).
+
 Film-simulation library. Nikon Z cameras get Picture Control files on the memory card; Lumix cameras and every other brand get each film as a LUT file.
 
 ## Start
