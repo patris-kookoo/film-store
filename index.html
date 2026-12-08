@@ -385,7 +385,7 @@ details.nik{margin-top:18px;border-top:1px solid var(--line)}details.nik summary
 .fcv{display:inline-block;border-radius:999px;padding:4px 10px;font:600 12px/1 var(--cond);letter-spacing:.09em;text-transform:uppercase}
 .fcv.good{background:#177a41;color:#fff}.fcv.use{background:#e0a100;color:#111}.fcv.no{background:#c0392b;color:#fff}
 .fcfilm{display:flex;gap:14px;align-items:center;margin:8px 0 12px}.fcfilm .box{--w:64px;flex:none}.fcfilm select{width:100%;max-width:100%}
-.fcp .spec{width:100%;border-collapse:collapse;margin:10px 0 4px}.fcp .spec td{font-size:13px}.fcp .spec th{white-space:normal}.fcp .chips{margin-top:10px}
+.fcp .spec{width:100%;border-collapse:collapse;margin:10px 0 4px}.fcp .spec td{font-size:13px}.fcp .spec th{white-space:normal}.fcp .chips{margin-top:10px}#fcq{width:100%;font-size:16px}
 .lrig{display:flex;flex-direction:column;gap:8px;align-items:center;font:12px/1.2 var(--mono)}.lrig[hidden]{display:none}.lrig .seg{display:flex}.lrig .seg button{padding:8px 12px;font-size:12px}
 .lbot label[hidden]{display:none}
 #lframe{position:absolute;left:50%;top:36%;transform:translate(-50%,-50%);aspect-ratio:17/24;height:min(50vh,calc(84vw*24/17));border:1.5px solid #fffc;border-radius:4px;box-shadow:0 0 0 100vmax #0008;pointer-events:none}#lframe[hidden]{display:none}
@@ -934,7 +934,7 @@ function render(){
 
 // ---- dashboard: what is loaded, what you use most, and ways into the catalog
 function renderHome(){
-  const FCP=`<div class="panel"><h2>Shoot film</h2><p class="sub">Shooting real film on a Kodak Ektar H35, H35N or Pentax 17? See which light works with which film, and try it on the phone before the camera comes out.</p><div class="row"><button class="btn" data-go="#/cameras">Open Shoot film</button></div></div>`;
+  const FCP=`<div class="panel"><h2>Shoot film</h2><p class="sub">Shooting real film? Search for your camera, from a Kodak Ektar H35 to a Canon AE-1, see which light works with which film, and try it on the phone before the camera comes out.</p><div class="row"><button class="btn" data-go="#/cameras">Open Shoot film</button></div></div>`;
   const r=S.roll, f=r&&film(r.film), favs=S.favs.map(film).filter(Boolean), seen=recent.map(film).filter(Boolean), H=S.history;
   const tile=x=>`<button class="tile" data-film="${x.id}" title="${esc(x.look)}">${box(x,'mid')}<b>${esc(x.name)}</b><small>${esc(x.brand)}</small></button>`;
   const more=(hash,label)=>`<button class="more" data-go="${hash}">${label}</button>`;
@@ -1128,12 +1128,99 @@ function hideDetail(){open=null;const a=$('#detail');a.classList.remove('open');
 // ---- live preview: the camera through a film's LUT. It only shows; nothing here can take or keep a picture.
 // ---- film cameras: what a real film camera does with a film in a given light
 const FCAMS=[
-  {id:'h35',brand:'Kodak',name:'Ektar H35',lens:'22mm, two acrylic elements',ap:'f/9.5, fixed',sh:'1/100, fixed',focus:'Fixed: sharp from 1 m to infinity',N:9.5,t:1/100,sw:['flash'],
+  {id:'h35',brand:'Kodak',name:'Ektar H35',mode:'fixed',fmt:'half',lens:'22mm, two acrylic elements',ap:'f/9.5, fixed',sh:'1/100, fixed',focus:'Fixed: sharp from 1 m to infinity',N:9.5,t:1/100,sw:['flash'],
    note:'No meter and nothing to set: every picture is f/9.5 at 1/100. The film you load and the flash are the only choices, so the film has to match the light.'},
-  {id:'h35n',brand:'Kodak',name:'Ektar H35N',lens:'22mm, one glass and one acrylic element',ap:'f/11, or f/8 with the flash on',sh:'1/100, fixed, plus bulb',focus:'Fixed: sharp from 1 m to infinity',N:11,Nf:8,t:1/100,sw:['flash','star','bulb'],
+  {id:'h35n',brand:'Kodak',name:'Ektar H35N',mode:'fixed',fmt:'half',lens:'22mm, one glass and one acrylic element',ap:'f/11, or f/8 with the flash on',sh:'1/100, fixed, plus bulb',focus:'Fixed: sharp from 1 m to infinity',N:11,Nf:8,t:1/100,sw:['flash','star','bulb'],
    note:'Like the H35, with a sharper lens, a star filter and a bulb setting for long exposures on a tripod.'},
-  {id:'p17',brand:'Pentax',name:'17',lens:'25mm f/3.5, like 37mm on full frame',ap:'Set by the camera',sh:'4 s to 1/350, set by the camera',focus:'Six zones you set by hand: 0.25, 0.5, 1.2, 1.7, 3 m and infinity',auto:true,gn:6,sw:['flash'],
-   note:'The camera meters the light and sets the exposure itself. You set the film speed (ISO 50 to 3200) and the focus zone.'}];
+  {id:'p17',brand:'Pentax',name:'17',aka:'Pentax 17 half frame',mode:'auto',fmt:'half',No:3.5,Nc:16,ts:4,tf:1/350,iso:[50,3200],lens:'25mm f/3.5, like 37mm on full frame',ap:'Set by the camera',sh:'4 s to 1/350, set by the camera',focus:'Six zones you set by hand: 0.25, 0.5, 1.2, 1.7, 3 m and infinity',gn:6,sw:['flash'],
+   note:'The camera meters the light and sets the exposure itself. You set the film speed (ISO 50 to 3200) and the focus zone.'},
+/*CAMS*/
+  {id:'m35',brand:'Kodak',name:'M35',aka:'',mode:'fixed',fmt:'35',lens:'31mm, plastic',focus:'Fixed, 1 m to infinity',No:10,Nc:10,ts:1/120,tf:1/120,sw:['flash']},
+  {id:'m38',brand:'Kodak',name:'M38',aka:'',mode:'fixed',fmt:'35',lens:'31mm, plastic',focus:'Fixed, 1 m to infinity',No:10,Nc:10,ts:1/120,tf:1/120,sw:['flash']},
+  {id:'f9',brand:'Kodak',name:'Ultra F9',aka:'',mode:'fixed',fmt:'35',lens:'31mm, plastic',focus:'Fixed, 1 m to infinity',No:9,Nc:9,ts:1/120,tf:1/120,sw:['flash']},
+  {id:'snapic',brand:'Kodak',name:'Snapic A1',aka:'',mode:'fixed',fmt:'35',lens:'25mm, three glass elements',focus:'Two zones',No:9.5,Nc:9.5,ts:1/100,tf:1/100,sw:['flash'],gn:8},
+  {id:'sprite',brand:'Ilford',name:'Sprite 35-II',aka:'',mode:'fixed',fmt:'35',lens:'31mm, plastic',focus:'Fixed, 1 m to infinity',No:9,Nc:9,ts:1/120,tf:1/120,sw:['flash']},
+  {id:'ez35',brand:'Harman',name:'EZ-35',aka:'',mode:'fixed',fmt:'35',lens:'31mm',focus:'Fixed',No:11,Nc:11,ts:1/100,tf:1/100,sw:['flash']},
+  {id:'simpleuse',brand:'Lomography',name:'Simple Use',aka:'',mode:'fixed',fmt:'35',lens:'31mm, plastic',focus:'Fixed, 1 m to infinity',No:9,Nc:9,ts:1/120,tf:1/120,sw:['flash']},
+  {id:'uws',brand:'Reto',name:'Ultra Wide & Slim',aka:'',mode:'fixed',fmt:'35',lens:'22mm, plastic',focus:'Fixed',No:11,Nc:11,ts:1/125,tf:1/125,sw:[]},
+  {id:'funsaver',brand:'Kodak',name:'FunSaver',aka:'disposable single use',mode:'fixed',fmt:'35',lens:'30mm, plastic',focus:'Fixed, 1.2 m to infinity',No:10,Nc:10,ts:1/100,tf:1/100,sw:['flash']},
+  {id:'quicksnap',brand:'Fujifilm',name:'QuickSnap Flash',aka:'disposable single use',mode:'fixed',fmt:'35',lens:'32mm, plastic',focus:'Fixed, 1 m to infinity',No:10,Nc:10,ts:1/140,tf:1/140,sw:['flash']},
+  {id:'holga',brand:'Holga',name:'120N',aka:'',mode:'fixed',fmt:'6x6',lens:'60mm, plastic',focus:'Four zones',No:13,Nc:20,ts:1/100,tf:1/100,sw:[]},
+  {id:'diana',brand:'Lomography',name:'Diana F+',aka:'',mode:'fixed',fmt:'6x6',lens:'75mm, plastic',focus:'Three zones',No:11,Nc:22,ts:1/60,tf:1/60,sw:[]},
+  {id:'lca',brand:'Lomo',name:'LC-A',aka:'LC-A+ Lomography',mode:'auto',fmt:'35',lens:'32mm f/2.8 Minitar',focus:'Four zones',No:2.8,Nc:16,ts:120,tf:1/500,iso:[25,400],sw:[]},
+  {id:'show',brand:'Dubblefilm',name:'Show',aka:'',mode:'fixed',fmt:'35',lens:'32mm',focus:'Fixed, 1 m to infinity',No:8,Nc:8,ts:1/125,tf:1/125,sw:['flash']},
+  {id:'penee3',brand:'Olympus',name:'Pen EE-3',aka:'Pen EE',mode:'auto',fmt:'half',lens:'28mm f/3.5',focus:'Fixed',No:3.5,Nc:22,ts:1/40,tf:1/200,iso:[25,400],sw:[]},
+  {id:'penft',brand:'Olympus',name:'Pen FT',aka:'Pen F',mode:'manual',fmt:'half',lens:'38mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:1,tf:1/500,iso:[25,400],sw:[]},
+  {id:'trip35',brand:'Olympus',name:'Trip 35',aka:'',mode:'auto',fmt:'35',lens:'40mm f/2.8',focus:'Four zones',No:2.8,Nc:22,ts:1/40,tf:1/200,iso:[25,400],sw:[]},
+  {id:'mju2',brand:'Olympus',name:'mju-II',aka:'Stylus Epic mju 2',mode:'auto',fmt:'35',lens:'35mm f/2.8',focus:'Autofocus from 0.35 m',No:2.8,Nc:11,ts:4,tf:1/1000,iso:[50,3200],sw:['flash'],gn:11.5},
+  {id:'mju1',brand:'Olympus',name:'mju',aka:'Infinity Stylus mju-I mju 1',mode:'auto',fmt:'35',lens:'35mm f/3.5',focus:'Autofocus from 0.35 m',No:3.5,Nc:16,ts:1/15,tf:1/500,iso:[50,3200],sw:['flash'],gn:12},
+  {id:'xa',brand:'Olympus',name:'XA',aka:'',mode:'auto',fmt:'35',lens:'35mm f/2.8',focus:'Rangefinder',No:2.8,Nc:22,ts:10,tf:1/500,iso:[25,800],sw:[]},
+  {id:'xa2',brand:'Olympus',name:'XA2',aka:'',mode:'auto',fmt:'35',lens:'35mm f/3.5',focus:'Three zones',No:3.5,Nc:14,ts:2,tf:1/750,iso:[25,800],sw:[]},
+  {id:'t4',brand:'Yashica',name:'T4',aka:'Kyocera Slim T',mode:'auto',fmt:'35',lens:'35mm f/3.5 Tessar',focus:'Autofocus from 0.35 m',No:3.5,Nc:16,ts:1,tf:1/700,iso:[50,3200],sw:['flash']},
+  {id:'t2',brand:'Contax',name:'T2',aka:'',mode:'auto',fmt:'35',lens:'38mm f/2.8 Sonnar',focus:'Autofocus from 0.7 m',No:2.8,Nc:16,ts:1,tf:1/500,iso:[25,5000],sw:['flash']},
+  {id:'t3',brand:'Contax',name:'T3',aka:'',mode:'auto',fmt:'35',lens:'35mm f/2.8 Sonnar',focus:'Autofocus from 0.35 m',No:2.8,Nc:16,ts:16,tf:1/1200,iso:[25,5000],sw:['flash']},
+  {id:'l35af',brand:'Nikon',name:'L35AF',aka:'Pikaichi',mode:'auto',fmt:'35',lens:'35mm f/2.8',focus:'Autofocus from 0.8 m',No:2.8,Nc:17.5,ts:1/8,tf:1/430,iso:[50,1000],sw:['flash']},
+  {id:'af35m',brand:'Canon',name:'AF35M',aka:'Sure Shot Autoboy',mode:'auto',fmt:'35',lens:'38mm f/2.8',focus:'Autofocus from 0.9 m',No:2.8,Nc:16,ts:1/8,tf:1/500,iso:[25,400],sw:['flash'],gn:14},
+  {id:'c35',brand:'Konica',name:'C35',aka:'',mode:'auto',fmt:'35',lens:'38mm f/2.8 Hexanon',focus:'Rangefinder',No:2.8,Nc:14,ts:1/30,tf:1/650,iso:[25,400],sw:[]},
+  {id:'bigmini',brand:'Konica',name:'Big Mini',aka:'BM-201 BM-301',mode:'auto',fmt:'35',lens:'35mm f/3.5',focus:'Autofocus from 0.35 m',No:3.5,Nc:16,ts:3.6,tf:1/500,iso:[25,3200],sw:['flash']},
+  {id:'gr1',brand:'Ricoh',name:'GR1',aka:'GR1s GR1v',mode:'auto',fmt:'35',lens:'28mm f/2.8',focus:'Autofocus from 0.35 m',No:2.8,Nc:22,ts:2,tf:1/500,iso:[25,3200],sw:['flash']},
+  {id:'ql17',brand:'Canon',name:'Canonet QL17 G-III',aka:'Canonet GIII',mode:'auto',fmt:'35',lens:'40mm f/1.7',focus:'Rangefinder',No:1.7,Nc:16,ts:1/4,tf:1/500,iso:[25,800],sw:[]},
+  {id:'electro35',brand:'Yashica',name:'Electro 35 GSN',aka:'GTN GS GT',mode:'auto',fmt:'35',lens:'45mm f/1.7',focus:'Rangefinder',No:1.7,Nc:16,ts:30,tf:1/500,iso:[25,1000],sw:[]},
+  {id:'rollei35',brand:'Rollei',name:'35',aka:'35S 35T',mode:'manual',fmt:'35',lens:'40mm f/3.5 Tessar',focus:'Scale focus, you guess the distance',No:3.5,Nc:22,ts:1/2,tf:1/500,iso:[25,1600],sw:[]},
+  {id:'rollei35af',brand:'Rollei',name:'35 AF',aka:'',mode:'auto',fmt:'35',lens:'35mm f/2.8',focus:'Autofocus from 0.7 m',No:2.8,Nc:16,ts:1,tf:1/500,iso:[25,3200],sw:['flash']},
+  {id:'m6',brand:'Leica',name:'M6',aka:'',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/2',focus:'Rangefinder',No:2,Nc:16,ts:1,tf:1/1000,iso:[6,6400],sw:[]},
+  {id:'ae1',brand:'Canon',name:'AE-1',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:2,tf:1/1000,iso:[25,3200],sw:[]},
+  {id:'ae1p',brand:'Canon',name:'AE-1 Program',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:22,ts:2,tf:1/1000,iso:[12,3200],sw:[]},
+  {id:'a1',brand:'Canon',name:'A-1',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:30,tf:1/1000,iso:[6,12800],sw:[]},
+  {id:'ftb',brand:'Canon',name:'FTb',aka:'',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:1,tf:1/1000,iso:[25,2000],sw:[]},
+  {id:'eos300',brand:'Canon',name:'EOS 300',aka:'Rebel 2000 EOS Kiss III',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for the 28-80mm f/3.5-5.6 kit zoom',focus:'Autofocus, SLR',No:3.5,Nc:22,ts:30,tf:1/2000,iso:[6,6400],sw:['flash'],gn:12},
+  {id:'k1000',brand:'Pentax',name:'K1000',aka:'',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/2',focus:'Manual, SLR',No:2,Nc:22,ts:1,tf:1/1000,iso:[20,3200],sw:[]},
+  {id:'mesuper',brand:'Pentax',name:'ME Super',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.7',focus:'Manual, SLR',No:1.7,Nc:22,ts:4,tf:1/2000,iso:[12,1600],sw:[]},
+  {id:'spotmatic',brand:'Pentax',name:'Spotmatic',aka:'SP Asahi',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 55mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:1,tf:1/1000,iso:[20,1600],sw:[]},
+  {id:'om1',brand:'Olympus',name:'OM-1',aka:'OM-1n',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:1,tf:1/1000,iso:[25,1600],sw:[]},
+  {id:'om10',brand:'Olympus',name:'OM-10',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:2,tf:1/1000,iso:[25,1600],sw:[]},
+  {id:'fm2',brand:'Nikon',name:'FM2',aka:'FM2n',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:22,ts:1,tf:1/4000,iso:[12,6400],sw:[]},
+  {id:'fe2',brand:'Nikon',name:'FE2',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:22,ts:8,tf:1/4000,iso:[12,4000],sw:[]},
+  {id:'fm',brand:'Nikon',name:'FM',aka:'',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:22,ts:1,tf:1/1000,iso:[12,3200],sw:[]},
+  {id:'fe',brand:'Nikon',name:'FE',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:22,ts:8,tf:1/1000,iso:[12,4000],sw:[]},
+  {id:'f3',brand:'Nikon',name:'F3',aka:'F3HP',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:22,ts:8,tf:1/2000,iso:[12,6400],sw:[]},
+  {id:'f100',brand:'Nikon',name:'F100',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Autofocus, SLR',No:1.8,Nc:22,ts:30,tf:1/8000,iso:[6,6400],sw:[]},
+  {id:'f80',brand:'Nikon',name:'F80',aka:'N80',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Autofocus, SLR',No:1.8,Nc:22,ts:30,tf:1/4000,iso:[6,6400],sw:['flash'],gn:12},
+  {id:'x700',brand:'Minolta',name:'X-700',aka:'',mode:'auto',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.7',focus:'Manual, SLR',No:1.7,Nc:22,ts:4,tf:1/1000,iso:[25,1600],sw:[]},
+  {id:'srt101',brand:'Minolta',name:'SRT-101',aka:'SR-T 101',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.7',focus:'Manual, SLR',No:1.7,Nc:16,ts:1,tf:1/1000,iso:[6,6400],sw:[]},
+  {id:'zenite',brand:'Zenit',name:'E',aka:'Zenit-E',mode:'manual',fmt:'35',lens:'58mm f/2 Helios-44-2',focus:'Manual, SLR',No:2,Nc:16,ts:1/30,tf:1/500,iso:[16,500],sw:[]},
+  {id:'mtl3',brand:'Praktica',name:'MTL 3',aka:'MTL 5 MTL5B',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.8',focus:'Manual, SLR',No:1.8,Nc:16,ts:1,tf:1/1000,iso:[12,1600],sw:[]},
+  {id:'fx3',brand:'Yashica',name:'FX-3',aka:'FX-3 Super 2000',mode:'manual',fmt:'35',lens:'Depends on the lens; worked out for a 50mm f/1.9',focus:'Manual, SLR',No:1.9,Nc:16,ts:1,tf:1/1000,iso:[12,1600],sw:[]},
+  {id:'500cm',brand:'Hasselblad',name:'500C/M',aka:'500CM 500C',mode:'manual',fmt:'6x6',lens:'Depends on the lens; worked out for the 80mm f/2.8 Planar',focus:'Manual, SLR',No:2.8,Nc:22,ts:1,tf:1/500,sw:[]},
+  {id:'rb67',brand:'Mamiya',name:'RB67',aka:'',mode:'manual',fmt:'6x7',lens:'Depends on the lens; worked out for the 90mm f/3.8',focus:'Manual, bellows',No:3.8,Nc:32,ts:1,tf:1/400,sw:[]},
+  {id:'m645',brand:'Mamiya',name:'M645 1000S',aka:'645',mode:'manual',fmt:'6x4.5',lens:'Depends on the lens; worked out for the 80mm f/2.8',focus:'Manual, SLR',No:2.8,Nc:22,ts:8,tf:1/1000,sw:[]},
+  {id:'p67',brand:'Pentax',name:'67',aka:'6x7',mode:'manual',fmt:'6x7',lens:'Depends on the lens; worked out for the 105mm f/2.4',focus:'Manual, SLR',No:2.4,Nc:22,ts:1,tf:1/1000,sw:[]},
+  {id:'mat124g',brand:'Yashica',name:'Mat-124G',aka:'Yashicamat',mode:'manual',fmt:'6x6',lens:'80mm f/3.5 Yashinon',focus:'Manual, twin lens',No:3.5,Nc:32,ts:1,tf:1/500,iso:[25,400],sw:[]},
+  {id:'rolleiflex',brand:'Rollei',name:'Rolleiflex 2.8F',aka:'',mode:'manual',fmt:'6x6',lens:'80mm f/2.8 Planar',focus:'Manual, twin lens',No:2.8,Nc:22,ts:1,tf:1/500,iso:[12,1600],sw:[]},
+  {id:'gw690',brand:'Fujifilm',name:'GW690',aka:'GW690II GW690III Texas Leica',mode:'manual',fmt:'6x9',lens:'90mm f/3.5',focus:'Rangefinder',No:3.5,Nc:32,ts:1,tf:1/500,sw:[]},
+/*END CAMS*/
+  {id:'anyfixed',brand:'',name:'A simple point-and-shoot',aka:'other any generic reusable disposable toy plastic',mode:'fixed',fmt:'35',lens:'About 30mm, plastic',focus:'Fixed: sharp from about 1 m to infinity',No:9.5,Nc:9.5,ts:1/120,tf:1/120,sw:['flash']},
+  {id:'anyauto',brand:'',name:'An automatic compact',aka:'other any generic point and shoot autofocus',mode:'auto',fmt:'35',lens:'About 35mm f/3.5',focus:'Autofocus',No:3.5,Nc:16,ts:1,tf:1/500,iso:[50,3200],sw:['flash']},
+  {id:'anyslr',brand:'',name:'A manual camera with a 50mm f/1.8',aka:'other any generic slr rangefinder',mode:'manual',fmt:'35',lens:'Worked out for a 50mm f/1.8',focus:'Manual',No:1.8,Nc:16,ts:1,tf:1/1000,iso:[25,3200],sw:[]}];
+const FPIC={half:'Half frame: 72 on a roll of 36, 48 on a roll of 24','35':'36 on a full roll, 24 on a short one','6x6':'Square: 12 on a roll of 120 film','6x7':'10 on a roll of 120 film','6x4.5':'15 on a roll of 120 film','6x9':'8 on a roll of 120 film'};
+const FAR={half:17/24,'35':1.5,'6x6':1,'6x7':1.25,'6x4.5':1.33,'6x9':1.5};
+const fsp=t=>t>=1?t+' s':'1/'+Math.round(1/t), fcName=c=>(c.brand?c.brand+' ':'')+c.name;
+// cameras from the table get their spec lines written from the numbers
+for(const c of FCAMS){ if(c.ap) continue; const fl=c.sw.includes('flash'), isos=c.iso?` It works with film from ISO ${c.iso[0]} to ${c.iso[1]}.`:'';
+  if(c.mode==='fixed'){c.N=c.No;c.t=c.tf;c.ap=`f/${c.No}, fixed`;c.sh=`${fsp(c.tf)}, fixed`;
+    c.note=`No meter and nothing to set: every picture is f/${c.No} at ${fsp(c.tf)}. The film you load ${fl?'and the flash are the only choices':'is the only choice'}, so the film has to match the light.`}
+  else if(c.mode==='auto'){c.ap=`f/${c.No} to f/${c.Nc}, set by the camera`;c.sh=`${fsp(c.ts)} to ${fsp(c.tf)}, set by the camera`;
+    c.note='The camera meters the light and sets the exposure itself.'+isos}
+  else{c.ap=`f/${c.No} to f/${c.Nc}, you set it`;c.sh=`${fsp(c.ts)} to ${fsp(c.tf)}, you set it`;
+    c.note='You set the aperture and the shutter. The light table gives a starting pair for each kind of light. '+(c.iso?'The meter in the camera has the last word.'+isos:'There is no light meter in the camera, so go by the table or a meter app on the phone.')}}
+const fcHay=c=>(c.brand+' '+c.name+' '+(c.aka||'')).toLowerCase().replace(/[^a-z0-9 ]/g,'');
+function fcFind(q){const ts=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(/\s+/).filter(Boolean); if(!ts.length) return [];
+  return FCAMS.filter(c=>{const h=fcHay(c), sq=h.replace(/ /g,'');return c.brand&&(ts.every(t=>h.includes(t))||sq.includes(ts.join('')))})}
+let fcq='';
+function fcRes(){const chip=x=>`<button class="chip ${x===fcCam()?'on':''}" data-fcam="${x.id}">${esc(fcName(x))}</button>`, q=fcq.trim();
+  if(!q){const c=fcCam(), xs=FCAMS.slice(0,3);return (xs.includes(c)?'':chip(c))+xs.map(chip).join('')}
+  const xs=fcFind(q); if(xs.length) return xs.slice(0,12).map(chip).join('')+(xs.length>12?`<span class="sub" style="margin:0">and ${xs.length-12} more: keep typing</span>`:'');
+  return `<p class="sub" style="margin:0 0 6px;flex-basis:100%">No camera by that name yet. Pick the kind that is closest:</p>`+FCAMS.filter(c=>!c.brand).map(chip).join('')}
 const FSC=[['sun','Bright sun',15],['cloud','Cloudy',13],['shade','Open shade',11],['in','Indoors, bright',8],['dim','Indoors, dim',6],['night','Street at night',4]];
 const FCSW={flash:'Flash',star:'Star filter',bulb:'Bulb'};
 const FCOMMON=['kodak-gold-200','kodak-colorplus-200','kodak-ultramax-400','kodak-portra-400','kodak-portra-800','kodak-ektar-100','fujifilm-superia-x-tra-400','cinestill-cinestill-800t','kodak-tri-x-400','ilford-hp5-plus-400','kodak-t-max-p3200','ilford-delta-3200'];
@@ -1144,20 +1231,21 @@ const fcSave=()=>store.set('fcam',JSON.stringify(fc));
 const fcCam=()=>FCAMS.find(c=>c.id===fc.cam)||FCAMS[0];
 const fcFilm=()=>{const f=film(fc.film);return f&&LUT.hasLut(f)?f:film('kodak-gold-200')||S.fresh.find(x=>LUT.hasLut(x))};
 const near=(v,a)=>a.reduce((b,x)=>Math.abs(Math.log(x/v))<Math.abs(Math.log(b/v))?x:b);
-const fnum=N=>'f/'+near(N,[3.5,4,5.6,8,9.5,11,16]), ftime=t=>t>=.75?(t<10?Math.round(t*2)/2:Math.round(t))+' s':'1/'+near(1/t,[2,4,8,15,30,60,100,125,250,350]);
-const fcSwitches=(c,cls)=>cls==='seg'?`<div class="seg">${c.sw.map(k=>`<button data-fcsw="${k}" class="${fc[k]?'on':''}" aria-pressed="${!!fc[k]}">${FCSW[k]}</button>`).join('')}</div>`
+const fnum=N=>'f/'+near(N,[1.4,1.8,2,2.8,3.5,4,5.6,8,9.5,11,13,16,22,32]), ftime=t=>t>=.75?(t<10?Math.round(t*2)/2:Math.round(t))+' s':'1/'+near(1/t,[2,4,8,15,30,60,100,125,250,350,500,1000,2000,4000,8000]);
+const fcSwitches=(c,cls)=>!c.sw.length?'':cls==='seg'?`<div class="seg">${c.sw.map(k=>`<button data-fcsw="${k}" class="${fc[k]?'on':''}" aria-pressed="${!!fc[k]}">${FCSW[k]}</button>`).join('')}</div>`
   :`<div class="chips">${c.sw.map(k=>`<button class="chip ${fc[k]?'on':''}" data-fcsw="${k}" aria-pressed="${!!fc[k]}">${FCSW[k]} ${fc[k]?'on':'off'}</button>`).join('')}</div>`;
 // the aperture and time the camera ends up with in a light of ev (as metered at ISO 100), how far off the film that is, and what to make of it
 function fcExpo(ev,c=fcCam(),f=fcFilm()){
-  const iso=f.iso||200, need=ev+Math.log2(iso/100), lat=LAT[f.kind]||LAT.neg, on=k=>c.sw.includes(k)&&fc[k], flash=on('flash'), bulb=on('bulb');
+  const iso=f.iso||200, need=ev+Math.log2(iso/100), lat=LAT[f.kind]||LAT.neg, has=k=>c.sw.includes(k), on=k=>has(k)&&fc[k], flash=on('flash'), bulb=on('bulb'), prog=c.mode!=='fixed', man=c.mode==='manual';
+  const camIso=c.iso&&!man?Math.min(c.iso[1],Math.max(c.iso[0],iso)):iso, want=ev+Math.log2(camIso/100);
   const reach=c.gn?` It reaches about ${+(c.gn*Math.sqrt(iso/100)/3.5).toFixed(1)} m with this film.`:' It only reaches a few steps.';
   let N,t;
-  if(c.auto){N=3.5;t=1/125;const e=Math.log2(N*N/t);
-    if(need>e){N=Math.min(16,3.5*2**((need-e)/2));const e2=Math.log2(N*N/t);if(need>e2+.01)t=Math.max(1/350,t/2**(need-e2))}
-    else t=Math.min(4,t*2**(e-need))}
+  if(prog){N=man?Math.min(c.Nc,Math.max(c.No,8)):c.No;t=Math.max(c.tf,1/125);const e=Math.log2(N*N/t);
+    if(want>e){N=Math.min(c.Nc,N*2**((want-e)/2));const e2=Math.log2(N*N/t);if(want>e2+.01)t=Math.max(c.tf,t/2**(want-e2))}
+    else{N=Math.max(c.No,N/2**((e-want)/2));const e2=Math.log2(N*N/t);if(want<e2-.01)t=Math.min(c.ts,t*2**(e2-want))}}
   else{N=flash&&c.Nf?c.Nf:c.N;t=bulb?Math.max(.5,N*N/2**need):c.t}
   const err=need-Math.log2(N*N/t), n=Math.abs(Math.round(err*2)/2), stops=n+(n===1?' stop':' stops'), slow=t>1/30+1e-6;
-  const std=[25,50,100,200,400,800,1600,3200], fix=c.auto?0:Math.log2(N*N/c.t)-ev;
+  const std=[25,50,100,200,400,800,1600,3200], fix=prog?0:Math.log2(N*N/c.t)-ev;
   const up=std.find(x=>x>=100*2**(fix+lat[0])*.99), down=[...std].reverse().find(x=>x<=100*2**(fix+lat[1])*1.01);
   let st,label,tip;
   if(bulb){
@@ -1165,14 +1253,15 @@ function fcExpo(ev,c=fcCam(),f=fcFilm()){
     else{st='use';label='Tripod only';tip=`Camera on a tripod, cable release in: hold the shutter open about ${ftime(t)}. Anything that moves will smear.`}}
   else if(err<lat[2]){
     if(flash){st='use';label='Flash only';tip='Too dark for the film alone. The flash lights what is close and everything behind goes black.'+reach}
-    else{st='no';label='Too dark';tip=c.auto?'Even four seconds is not enough. Use the flash for close subjects, or bulb on a tripod.'
-      :`About ${stops} short of light. `+(up?`Load ISO ${up}${up<3200?' or faster':''}, or turn on the flash for close subjects.`:'No film is fast enough: use the flash for close subjects'+(c.sw.includes('bulb')?', or bulb on a tripod.':'.'))}}
-  else if(err>lat[3]){st='no';label='Too bright';tip=c.auto?'More light than the camera can shut out with this film. Load a slower film.':`About ${stops} too much light. `+(down?`Load ISO ${down} or slower.`:'Find some shade.')}
-  else if(err<lat[0]){st='use';label='A bit dark';tip=`About ${stops} under: heavy shadows and more grain.`+(flash?' The flash helps with anything close.'+reach:' The flash helps up close.')}
+    else{st='no';label='Too dark';tip=prog?`Even ${fsp(c.ts)} at f/${c.No} is not enough. `+(has('flash')?'Use the flash for close subjects, or load a faster film.':'Load a faster film, or put the camera on a tripod for a longer exposure.')
+      :`About ${stops} short of light. `+(up?`Load ISO ${up}${up<3200?' or faster':''}${has('flash')?', or turn on the flash for close subjects':''}.`:'No film is fast enough'+(has('flash')?': use the flash for close subjects':'')+(has('bulb')?', or bulb on a tripod.':'.'))}}
+  else if(err>lat[3]){st='no';label='Too bright';tip=prog?'More light than the camera can shut out with this film. Load a slower film.':`About ${stops} too much light. `+(down?`Load ISO ${down} or slower.`:'Find some shade.')}
+  else if(err<lat[0]){st='use';label='A bit dark';tip=`About ${stops} under: heavy shadows and more grain.`+(flash?' The flash helps with anything close.'+reach:has('flash')?' The flash helps up close.':'')}
   else if(err>lat[1]){st='use';label='A bit bright';tip=`About ${stops} over: pale highlights and softer colour. ${f.kind==='slide'?'Slide film does not forgive this.':'Negative film copes.'}`}
-  else{st='good';label='Good to shoot';tip=c.auto?`The camera picks about ${fnum(N)} at ${ftime(t)}.`:err>1?'A little extra light, which negative film likes.':err<-.4?'Slightly dark, still fine.':'Right on.';if(flash)tip+=' Flash on: faces close by get a lift.'}
-  if(c.auto&&slow&&st!=='no'){st='use';if(flash){label='Flash';tip='The flash lights what is close; the background stays dark.'+reach}
-    else{label='Slow shutter';tip=`The camera holds the shutter open about ${ftime(t)}. Brace it on something, or turn on the flash.`}}
+  else{st='good';label='Good to shoot';tip=man?`Set ${fnum(N)} at ${ftime(t)}.`:prog?`The camera picks about ${fnum(N)} at ${ftime(t)}.`:err>1?'A little extra light, which negative film likes.':err<-.4?'Slightly dark, still fine.':'Right on.';if(flash)tip+=' Flash on: faces close by get a lift.'}
+  if(prog&&slow&&st!=='no'){st='use';if(flash){label='Flash';tip='The flash lights what is close; the background stays dark.'+reach}
+    else{label='Slow shutter';tip=man?`Set ${fnum(N)} at ${ftime(t)} and brace the camera on something, or use a tripod.`:`The camera holds the shutter open about ${ftime(t)}. Brace it on something, or ${has('flash')?'turn on the flash':'use a tripod'}.`}}
+  if(camIso!==iso&&st!=='no')tip+=` The camera only goes ${camIso<iso?'up':'down'} to ISO ${camIso}: set it there.`;
   if(on('star')&&st!=='no')tip+=' Star filter: lamps and reflections grow four-point stars.';
   return {N,t,err,st,label,tip,flashOnly:label==='Flash only'||label==='Flash'};
 }
@@ -1188,17 +1277,20 @@ function renderFcam(){
   $('#fcam').innerHTML=`<div class="dash fcp">
     <div class="panel"><p class="epi" style="margin:0">I have this camera and this film. Which light works, and what will I see?</p></div>
     <div class="panel c6"><h2>1 · The camera</h2>
-      <div class="chips">${FCAMS.map(x=>`<button class="chip ${x===c?'on':''}" data-fcam="${x.id}">${esc(x.brand+' '+x.name)}</button>`).join('')}</div>
-      <table class="spec"><tr><th>Lens</th><td>${c.lens}</td></tr><tr><th>Aperture</th><td>${c.ap}</td></tr><tr><th>Shutter</th><td>${c.sh}</td></tr><tr><th>Focus</th><td>${c.focus}</td></tr><tr><th>Pictures</th><td>Half frame: 72 on a roll of 36, 48 on a roll of 24</td></tr></table>
-      <p class="sub">${c.note}</p><h3 style="margin-top:14px">Its switches</h3>${fcSwitches(c)}</div>
+      <input type="search" id="fcq" value="${esc(fcq)}" placeholder="Search make or model, such as Canon AE-1" aria-label="Search film cameras by make or model" autocomplete="off" enterkeyhint="search">
+      <div class="chips" id="fcres" aria-live="polite">${fcRes()}</div><p class="sub" style="margin:8px 0 0">${FCAMS.filter(x=>x.brand).length} film cameras, from single-use to medium format.</p>
+      <h3 style="margin-top:14px">${esc(fcName(c))}</h3>
+      <table class="spec"><tr><th>Lens</th><td>${c.lens}</td></tr><tr><th>Aperture</th><td>${c.ap}</td></tr><tr><th>Shutter</th><td>${c.sh}</td></tr><tr><th>Focus</th><td>${c.focus}</td></tr><tr><th>Pictures</th><td>${FPIC[c.fmt]}</td></tr></table>
+      <p class="sub">${c.note}</p>${c.sw.length?`<h3 style="margin-top:14px">Its switches</h3>${fcSwitches(c)}`:''}</div>
     <div class="panel c6"><h2>2 · The film</h2>
       <div class="fcfilm">${box(f,'mid')}<div style="flex:1;min-width:0"><select id="fcfilm" aria-label="Film in the camera">${fcList()}</select><p class="sub" style="margin:8px 0 0">${f.iso?'ISO '+f.iso+' · ':''}${KIND[f.kind]||''}</p></div></div>
       <p class="sub">${esc(f.look)}</p><p class="sub">Any other film: open it under Films and choose <b>Try in a film camera</b>.</p>
       <h3 style="margin-top:14px">The recipe</h3><ol class="steps">
+        ${c.iso?`<li><b>Film speed:</b> set the camera to ISO ${Math.min(c.iso[1],Math.max(c.iso[0],f.iso||200))}${c.iso[1]<(f.iso||200)||c.iso[0]>(f.iso||200)?', the nearest it has to this film':''}. Cameras that read the film canister do this themselves.</li>`:''}
         <li><b>Shoot freely</b> in ${good.length?list(good):'no light at all with this pair'}.</li>
         ${use.length?`<li><b>With care</b> in ${list(use)}: read the note for each below.</li>`:''}
         ${no.length?`<li><b>Leave it</b> in ${list(no)}.</li>`:''}
-        <li>Held the normal way the camera takes upright pictures. Turn it on its side for a wide one.</li></ol>
+        ${c.fmt==='half'?'<li>Held the normal way the camera takes upright pictures. Turn it on its side for a wide one.</li>':''}</ol>
       <div class="row"><button class="btn primary" id="fclive">Try it on the phone</button></div></div>
     <div class="panel"><h2>3 · The light<small>tap one to see it live</small></h2>
       ${rows.map(r=>`<button class="fcrow" data-fclive="${r.k}"><span class="fcth ${r.x.flashOnly?'fl':''}" data-e="${(r.x.flashOnly?Math.max(r.x.err,-1):r.x.err).toFixed(2)}"></span><span class="t"><b>${r.l}</b><span class="fcv ${r.x.st}">${r.x.label}</span><small>${r.x.tip}</small></span></button>`).join('')}
@@ -1221,7 +1313,7 @@ const guide=(()=>{
     {sel:'#asroll',t:'Or commit to one',p:'Load a single film as a roll of 12, 24 or 36 frames. No switching until the roll is finished, just like film.'},
     {go:'#/roll',sel:'nav [data-tab=roll]',t:'The roll',p:'Your loaded roll lives here, with its frame counter. Finish it before you choose the next film.'},
     {go:'#/bag',sel:'nav [data-tab=bag]',t:'The camera bag',p:(usesLut()?'The films you packed. From here you get the LUT files':'The films you packed. From here you prepare the card')+' and the cheat sheet with what to set on the camera by hand.'},
-    {go:'#/cameras',sel:'nav [data-tab=fcam]',t:'Real film cameras',p:'Shooting actual film? Pick a camera such as the Kodak Ektar H35 and the film you loaded.'},
+    {go:'#/cameras',sel:'nav [data-tab=fcam]',t:'Real film cameras',p:'Shooting actual film? Search for your camera by make or model and pick the film you loaded.'},
     {sel:'#fcam .fcrow',t:'Which light works',p:'For each kind of light you see whether that camera and film will cope, what the picture will look like, and what to do when they will not. Tap one to try it live on the phone.'},
     {go:'#/',sel:'#help',t:'That is the walk',p:'Take it again any time from Help. Now go and choose a film.',end:true}]};
   function place(){
@@ -1367,8 +1459,8 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
     el('liso').textContent=`ISO ${ei()} · EV ${Math.round(meterEV())}${spot?' spot':''}`;
     for(const k of ['lapl','lshl','lpushl'])el(k).hidden=rig; el('lframe').hidden=el('lrig').hidden=!rig;
     el('lsub').textContent=rig?'Inside the frame is what the camera sees, roughly':'Preview only · tap the picture to meter a spot';
-    if(rig){const c=fcCam(); el('ladv').innerHTML=`<b>${rx.label}.</b> ${rx.tip}`; el('luse').hidden=true;
-      el('lrig').innerHTML=`<span>${esc(c.brand+' '+c.name)} · ${fnum(rx.N)} · ${ftime(rx.t)}</span>`+fcSwitches(c,'seg')}
+    if(rig){const c=fcCam(), ar=FAR[c.fmt]; el('lframe').style.aspectRatio=ar; el('lframe').style.height=`min(50vh,calc(84vw/${ar}))`; el('ladv').innerHTML=`<b>${rx.label}.</b> ${rx.tip}`; el('luse').hidden=true;
+      el('lrig').innerHTML=`<span>${esc(fcName(c))} · ${fnum(rx.N)} · ${ftime(rx.t)}</span>`+fcSwitches(c,'seg')}
     else{adv=advise(); el('ladv').innerHTML=adv.t; el('luse').hidden=adv.r.ap===set.ap&&adv.r.sh===set.sh&&adv.r.push===set.push}
     [...el('lpush').children].forEach(b=>b.className=+b.dataset.lp===set.push?'on':'');
     const sp=el('lspot'); sp.hidden=!spot; if(spot){sp.style.left=spot.x*100+'%';sp.style.top=spot.y*100+'%'}
@@ -1424,6 +1516,8 @@ void main(){vec2 u=(v-.5)*fit+.5;u.y=1.-u.y;if(flip>.5)u.x=1.-u.x;
 document.getElementById('live').addEventListener('input',()=>live.input());
 document.getElementById('ghole').addEventListener('click',()=>guide.next());
 document.getElementById('fcam').addEventListener('change',e=>{if(e.target.id==='fcfilm'){fc.film=e.target.value;fcSave();render()}});
+document.getElementById('fcam').addEventListener('input',e=>{if(e.target.id==='fcq'){fcq=e.target.value;$('#fcres').innerHTML=fcRes()}});
+document.getElementById('fcam').addEventListener('keydown',e=>{if(e.target.id==='fcq'&&e.key==='Enter'){const x=fcFind(fcq)[0];if(x){fc.cam=x.id;fcq='';fcSave();render()}}});
 document.getElementById('live').addEventListener('change',e=>{if(e.target.id==='lscene')live.input()});
 document.getElementById('live').addEventListener('contextmenu',e=>e.preventDefault());
 document.getElementById('lcv').addEventListener('click',e=>{const r=e.target.getBoundingClientRect();live.spot((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)});
@@ -1558,7 +1652,7 @@ document.addEventListener('click',async e=>{
     if(t.id==='gmore'){guide.stop();help();return}
     if(t.id==='help'){help();return}
     if(t.id==='help2'||t.id==='walk'){if(dlg.open)dlg.close();guide.start();return}
-    if(t.dataset.fcam){fc.cam=t.dataset.fcam;fcSave();render();return}
+    if(t.dataset.fcam){fc.cam=t.dataset.fcam;fcq='';fcSave();render();return}
     if(t.dataset.fcsw){const k=t.dataset.fcsw;fc[k]=!fc[k];if(fc[k]&&k==='bulb')fc.flash=false;if(fc[k]&&k==='flash')fc.bulb=false;fcSave();if(live.on)live.input();else render();return}
     if(t.id==='fclive'||t.dataset.fclive){live.open(fcFilm().id,t.dataset.fclive||true);return}
     if(t.id==='tofcam'){fc.film=film(open).of||open;fcSave();go('#/cameras');return}

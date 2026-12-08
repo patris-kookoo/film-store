@@ -102,7 +102,9 @@ The three photos in the onboarding are from Unsplash, used under the Unsplash li
 
 ## Shoot film (film cameras)
 
-For people shooting actual film. Pick a camera (Kodak Ektar H35, Ektar H35N, Pentax 17), set its switches (flash, star filter, bulb) and pick the film that is loaded. For each kind of light the page says whether that pair copes (good, with care, or not), shows roughly how light or dark the frame comes out, and says what to do instead. **Try it on the phone** opens the live preview locked to that camera: fixed aperture and shutter, half-frame lines, and the same verdict from the light meter.
+For people shooting actual film. Search for a camera by make or model (66 of them, from the Kodak Ektar H35 and Pentax 17 to the Canon AE-1 and Hasselblad 500C/M; three generic kinds cover anything not listed), set its switches (flash, star filter, bulb) and pick the film that is loaded. For each kind of light the page says whether that pair copes (good, with care, or not), shows roughly how light or dark the frame comes out, and says what to do instead. **Try it on the phone** opens the live preview locked to that camera: fixed aperture and shutter, half-frame lines, and the same verdict from the light meter.
+
+Each camera is a row of numbers in `FCAMS` in `index.html`: widest and smallest aperture, slowest and fastest shutter, the film speeds its meter takes, and whether it has a flash. Fixed cameras are judged at their one setting, automatic ones by a simple program inside their limits, and manual ones get a suggested aperture and shutter for each light. Cameras with interchangeable lenses are worked out for their usual standard lens.
 
 The Ektars are fixed at 1/100 s (f/9.5 on the H35; f/11, or f/8 with flash, on the H35N). The Pentax 17 sets exposure itself; its smallest aperture is assumed to be f/16. The verdicts use rule-of-thumb film latitude (colour negative about 1 stop under to 3 over), so treat them as guidance.
 
