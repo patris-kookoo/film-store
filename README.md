@@ -42,6 +42,14 @@ the NP3 files and the photo lists inside it. It needs no server and no account.
 To try it on this computer: `cd web && python3 -m http.server 8485`, then open
 http://127.0.0.1:8485/.
 
+## Public site
+
+`site/index.html` is the public homepage: a scroll scene that loads a film into a camera, the film looks
+running live on sample photos (`site/img/`, from Wikimedia Commons, credited in the page), and the whole catalog.
+`python3 build_site.py`, run after `build_web.py`, puts it in front of the app: the site at `web/index.html`,
+the app at `web/app/index.html`. Old links to the app (`…/#/films/…`) are sent on to `app/`. The publish
+workflow runs both. To preview locally: `python3 -m http.server`, then open http://127.0.0.1:8000/site/.
+
 ## Cameras and bags
 On first run the app asks which cameras you use, what you shoot and whether you edit your photos. Each camera then gets its own bag, filled with a starter set of films and sized for how that camera loads a look: 9 Picture Control slots on a Nikon, the LUT Library on a Lumix (39 on the S9, 10 assumed elsewhere), a LUT pack of up to 24 for cameras that cannot load a look. Switch cameras from the button at the top; "Edit cameras and preferences" reopens the setup.
 
